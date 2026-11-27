@@ -85,25 +85,11 @@ Mehr ist der Kreislauf nicht. Der Unterschied zu einem Ordner voller Dateien lie
 
 Dir ist wahrscheinlich aufgefallen: Du erklärst Claude in jedem Prompt aufs Neue, was `type` bedeutet oder wo `notizen/` liegt. Das muss nicht sein.
 
-Legt eine Datei namens **`CLAUDE.md`** im Vault-Root an, liest Claude Code sie automatisch bei **jeder** Session — ganz ohne Befehl, ganz ohne Prompt. Genau die Datei, die diesen ganzen Workshop hier steuert, ist so eine Datei; du hast sie die ganze Zeit im Hintergrund wirken sehen, ohne sie zu bemerken.
+Liegt eine Datei namens **`CLAUDE.md`** im Vault-Root, liest Claude Code sie automatisch bei **jeder** Session — ganz ohne Befehl, ganz ohne Prompt. In diesem Vault liegt schon eine: Öffne `CLAUDE.md` im Hauptordner. Sie hat die ganze Zeit im Hintergrund mitgewirkt, ohne dass du sie bemerkt hast.
 
-Ein einfacher Startpunkt für deinen eigenen Vault:
+**Übung, falls Zeit bleibt:** Ergänze in `CLAUDE.md` unter „Wie du mir helfen sollst" eine eigene Regel, z. B. „Antworte immer mit höchstens drei Sätzen." Starte dann eine neue Session und stell eine beliebige Frage — hält sich Claude daran, ohne dass du es im Prompt sagst?
 
-```markdown
-# Mein Second Brain
-
-## Konventionen
-- Jede Notiz bekommt im Frontmatter mindestens `type` (z. B. Projekt, Konzept, Präferenz).
-- Geprüfte Erkenntnisse zusätzlich `status: draft` oder `status: stable`.
-- Begriffsnotizen liegen in `notizen/`, verknüpft über `[[Wikilinks]]`.
-
-## Wie du mir helfen sollst
-- Beim Anlegen neuer Notizen: passenden `type` wählen, mit bestehenden Notizen verlinken, wo es inhaltlich passt.
-- Kombinierst du für eine Antwort mehrere Notizen: sag, welche.
-- Soll ein Ergebnis dauerhaft bleiben: leg dafür eine Notiz an, statt es nur im Chat zu sagen.
-```
-
-**Übung, falls Zeit bleibt:** Leg diese Datei an, dann frag in einer neuen Session „Was für Notiz-Typen gibt es in diesem Vault?" — ohne es vorher erklärt zu haben.
+Für deinen eigenen Vault kannst du die Datei einfach mitnehmen und anpassen.
 
 *Mehr zum Mechanismus dahinter (was Claude sonst noch automatisch mitschreibt): [[Claude Code Datenfluss]].*
 

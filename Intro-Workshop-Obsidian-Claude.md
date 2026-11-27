@@ -346,13 +346,17 @@ note: Firmenrechner: Kundendaten nur nach Rücksprache mit IT/Datenschutz.
 
 ## Heute
 
-1. **Installieren:** Obsidian + Vault, dann Claude Code + Claudian
-2. **Kennenlernen:** Markdown, Links, Graph-Ansicht
-3. **Erstes Nutzen:** Claudian fragt deinen Vault
+**Ziel:** Du stellst Claude eine Frage an deinen Vault – und prüfst die Antwort.
 
-Fragen? Sofort melden – in der Gruppe oder im Breakout-Raum.
+1. **Installation Teil A:** Obsidian + Vault
+2. **Installation Teil B:** Claude Code + Claudian (gleich auf **Safe** stellen)
+3. **Kapitel 4, Teil 1:** Übung 1 und 3
 
-note: Überleitung in den praktischen Teil.
+Installation läuft oder hängt? Kapitel 1 nebenbei. Alles andere: zu Hause oder im Nachfolgetermin.
+
+Kein Abo, oder die Installation klemmt? Sag Bescheid – es gibt Obsidian im Browser.
+
+note: Überleitung in den praktischen Teil. Plan B = Server-Instanzen u1/u2, Zugangsdaten nur per privatem Chat.
 
 ---
 

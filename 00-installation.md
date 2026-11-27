@@ -61,6 +61,8 @@ Damit ist Teil A abgeschlossen.
 
 In Kapitel 4 steuerst du Claude direkt aus Obsidian heraus. Dafür brauchst du drei Bausteine: ein Terminal, die Claude Code CLI und das Obsidian-Plugin Claudian.
 
+*Kein Claude-Abo, oder die Installation klemmt? Im Live-Workshop einfach Bescheid sagen – es gibt Obsidian im Browser zum Mitmachen.*
+
 ![[keine_panik.png]]
 
 ## Schritt 4: Terminal finden (nur Windows)

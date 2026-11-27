@@ -24,10 +24,21 @@ Auch wenn du nicht live dabei bist: Das Material hier ist so geschrieben, dass e
 
 **Workshop fürs eigene Team oder die eigene Gruppe?** Ich biete die Installationsparty auch als Vor-Ort-Training an — live, mit derselben Mischung aus Anleitung und Raum zum Selbst-Ausprobieren. Interesse? Meld dich über [LinkedIn](https://www.linkedin.com/in/patricia-ennenbach/).
 
+## Was du danach kannst
+
+- erklären, warum ein Vault einfach ein Ordner mit Textdateien ist
+- eine Notiz mit Frontmatter und Links anlegen
+- Claude eine Frage an deinen eigenen Vault stellen und die Antwort prüfen
+- sagen, welche Daten dabei deinen Rechner verlassen
+
 ## So nutzt du dieses Repo
 
-1. Starte bei [`00-installation.md`](./00-installation.md)
-2. Danach geht es im Ordner `01-obsidian-und-markdown` weiter
+**Der Weg für den Workshop-Termin:**
+
+1. [`00-installation.md`](./00-installation.md), Teil A und B
+2. Kapitel 4, Teil 1: [`04-ki-second-brain/1-plugin-setup-und-chat.md`](./04-ki-second-brain/1-plugin-setup-und-chat.md)
+
+Kapitel 1 passt gut in Wartezeiten während der Installation. Alles Weitere (Kapitel 2, 3, 4 ab Teil 2, Bonus-Kapitel) kannst du danach in deinem Tempo durcharbeiten.
 
 ## Herkunft & Community
 

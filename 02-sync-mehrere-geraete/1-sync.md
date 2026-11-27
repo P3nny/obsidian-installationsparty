@@ -1,8 +1,8 @@
 # Obsidian auf mehreren Geräten synchronisieren
 
-Dein Vault ist bisher nur auf einem Rechner. Wenn du auch am Handy oder einem zweiten Rechner darauf zugreifen willst, brauchst du eine Sync-Lösung. Und: Kein backup, kein Mitleid. Wenn jahrelange Notizen als Markdown-Dateien nur auf deinem Rechner leben, ist im schlimmsten Fall alles weg, wenn dein Rechner runterfällt.
+Dein Vault ist bisher nur auf einem Rechner. Wenn du auch am Handy oder einem zweiten Rechner darauf zugreifen willst, brauchst du eine Sync-Lösung. Und: Kein Backup, kein Mitleid. Wenn jahrelange Notizen als Markdown-Dateien nur auf deinem Rechner leben, ist im schlimmsten Fall alles weg, wenn dein Rechner runterfällt.
 
-Für Synchronisierung und Backup git es drei Wege, sortiert von einfach nach anspruchsvoll:
+Für Synchronisierung und Backup gibt es drei Wege, sortiert von einfach nach anspruchsvoll:
 
 ## Option 1: Obsidian Sync (offizieller Dienst)
 

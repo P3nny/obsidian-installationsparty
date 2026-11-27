@@ -1,6 +1,6 @@
 # Vaults & Graph-Ansicht
 
-Im Ordner **`notizen/`** liegen bereits fertige Notizen in deinem Vault. Fünf davon (`Obsidian.md`, `Zettelkasten.md`, `Second Brain.md`, `OKF.md`, `KI-Workflow.md`) sind schon teilweise untereinander verlinkt — die letzten drei Verbindungen baust du in diesem Kapitel selbst auf.
+Im Ordner **`notizen/`** liegen bereits fertige Notizen in deinem Vault. Fünf davon (`Obsidian.md`, `Zettelkasten.md`, `Second Brain.md`, `OKF.md`, `Second Brain KI-Workflow.md`) sind schon teilweise untereinander verlinkt — die letzten drei Verbindungen baust du in diesem Kapitel selbst auf.
 
 *So sieht ein Link im Rohtext aus: Ganz unten in `Zettelkasten.md` steht `Baut die Grundlage für das Prinzip des [[Second Brain]].` Schau ihn dir kurz an — genauso legst du gleich deine eigenen an.*
 
@@ -8,7 +8,7 @@ Im Ordner **`notizen/`** liegen bereits fertige Notizen in deinem Vault. Fünf d
 
 ## Kurzer Zwischenstopp: Was ist Frontmatter?
 
-Wenn Du  `strg` gedrückt hälst und dann auf einen Links klickst, öffnet ihn Obsidian in einem zweiten Tab. Öffne die Notiz [[Obsidian]] als zweiten Tab — ganz oben siehst du einen Block zwischen zwei `---`-Linien mit `type: Tool` drin. Das nennt man [[Frontmatter]] — die verlinkte Beispiel-Notiz erklärt es kurz. Sie ist übrigens gleich dein erstes Beispiel dafür, wie Verlinkung in diesem Vault funktioniert.
+Wenn du `Strg` (Mac: `Cmd`) gedrückt hältst und dann auf einen Link klickst, öffnet ihn Obsidian in einem zweiten Tab. Öffne die Notiz [[Obsidian]] als zweiten Tab — ganz oben siehst du einen Block zwischen zwei `---`-Linien mit `type: Tool` drin. Das nennt man [[Frontmatter]] — die verlinkte Beispiel-Notiz erklärt es kurz. Sie ist übrigens gleich dein erstes Beispiel dafür, wie Verlinkung in diesem Vault funktioniert.
 
 ## 1. Was ist ein Vault
 
@@ -21,7 +21,7 @@ Tippst du `[[`, schlägt Obsidian automatisch bestehende Notizen zum Verlinken v
 **Übung:** Die meisten Notizen sind schon untereinander verlinkt (`Zettelkasten.md` → `Second Brain.md` → `OKF.md` → `Obsidian.md`). Es fehlen genau drei Links — die setzt du selbst:
 
 - `Obsidian.md` → `Zettelkasten.md` und `Second Brain.md` (zwei Links in einem Satz)
-- `KI-Workflow.md` → `Obsidian.md` (Rückverlinkung!)
+- `Second Brain KI-Workflow.md` → `Obsidian.md` (Rückverlinkung!)
 
 Schreib die Links in einen ganzen Satz, nicht als nackte Klammern — z. B. „Baut auf der Methode des [[Zettelkasten]] auf."
 
@@ -41,9 +41,9 @@ Unten in jeder Notiz zeigt Obsidian an, wer *auf diese Notiz* verlinkt — das i
 
 ## Auflösungen
 
-3. **Graph-Ansicht:** Unter den fünf Beispiel-Notizen ist `Obsidian.md` am stärksten vernetzt — 2 ausgehende Links (zu Zettelkasten, Second Brain) plus 2 eingehende Links (von OKF, KI-Workflow) ergeben 4 Verbindungen. *Nebenbei fällt dir vielleicht auf, dass auch die Kapitel-Notizen selbst im Graphen auftauchen und z. B. auf [[Frontmatter]] verlinken — das Workshop-Material ist selbst ein kleines Second Brain.*
+3. **Graph-Ansicht:** Unter den fünf Beispiel-Notizen ist `Obsidian.md` am stärksten vernetzt — 2 ausgehende Links (zu Zettelkasten, Second Brain) plus 2 eingehende Links (von OKF, Second Brain KI-Workflow) ergeben 4 Verbindungen. *Nebenbei fällt dir vielleicht auf, dass auch die Kapitel-Notizen selbst im Graphen auftauchen und z. B. auf [[Frontmatter]] verlinken — das Workshop-Material ist selbst ein kleines Second Brain.*
 
-4. **Rückverweise-Panel:** In `Obsidian.md` zeigt das Rückverweise-Panel `OKF.md` und `KI-Workflow.md` — das sind die beiden Notizen, die auf `Obsidian.md` verlinken.
+4. **Rückverweise-Panel:** In `Obsidian.md` zeigt das Rückverweise-Panel `OKF.md` und `Second Brain KI-Workflow.md` — das sind die beiden Notizen, die auf `Obsidian.md` verlinken.
 
 Ready for AI? [[1-plugin-setup-und-chat]]
 Mehr dazu, was Obsidian auch ohne KI kann: [[1-power-usecase]]
