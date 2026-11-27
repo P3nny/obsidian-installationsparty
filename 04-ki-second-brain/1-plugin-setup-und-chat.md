@@ -16,7 +16,7 @@ Dieser erste Teil legt die Basis für alles Weitere.
 
 Claudian ist das Obsidian-Plugin, das Claude direkt in deinen Vault holt. Im Hintergrund nutzt es die **Claude Code CLI** — dieselbe Technik, mit der Entwicklerinnen Claude im Terminal steuern, nur eben eingebettet in Obsidian statt in einem separaten Fenster.
 
-*Häufige Frage an dieser Stelle: Werden meine Notizen fürs KI-Training verwendet, und warum weiß Obsidian nichts von früheren Chats? Beides beantwortet [[Claude Code Datenfluss]].*
+*Häufige Frage an dieser Stelle: Werden meine Notizen fürs KI-Training verwendet, und warum weiß Obsidian nichts von früheren Chats? Beides beantwortet [[Claude Code Datenfluss]]. Sorgen wie „Können Hacker darüber an meinen Rechner?“ beantwortet [[Claude Code Sicherheit]].*
 
 **Voraussetzung für dieses Kapitel:** Du solltest dein Terminal kennen und Claude Code CLI und Claudian müssen installiert sein. Falls Du das noch nicht hast, bitte erst zu [[00-installation#Teil B: Vor Kapitel 4 (KI-Second-Brain)|Installation, Teil B]]. 
 

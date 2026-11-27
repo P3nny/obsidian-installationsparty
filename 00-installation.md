@@ -190,7 +190,7 @@ Schalter: **unten rechts im Claudian-Chat-Fenster** (nicht in den Obsidian-Einst
 
 **Warum Safe zum Einstieg:** Du siehst, was passiert, bevor es passiert; kein Risiko für ungewollte Vault-Änderungen; du lernst nebenbei, welche Befehle Claude einsetzt. Später jederzeit auf YOLO umschaltbar.
 
-**Zusätzliches Sicherheitsnetz, ganz ohne Bonus-Kapitel Git:** Obsidian hat ein eingebautes Kern-Plugin **„Dateiwiederherstellung"** — prüfen, ob es unter Einstellungen → Obsidian-Erweiterungen aktiviert ist. Es speichert automatisch alle paar Minuten einen Schnappschuss jeder Notiz (7 Tage aufbewahrt). Hat Claude im Safe-Modus etwas verändert, das du im Nachhinein doch nicht wolltest: Befehlspalette → **„Dateiwiederherstellung: Lokalen Verlauf öffnen"**.
+**Zusätzliches Sicherheitsnetz, ganz ohne Bonus-Kapitel Git:** prüfen, ob unter Einstellungen → Obsidian-Erweiterungen die **[[Dateiwiederherstellung]]** aktiviert ist. Wie du damit eine frühere Fassung zurückholst, steht in der Notiz.
 
 **Modell-Empfehlung:** Reicht das Standardmodell nicht (z. B. bei Übung 1 in Kapitel 4, Teil 1, wo manche Modelle die Verbindung zwischen zwei Notizen übersehen), in Claudian per `/model` auf **Sonnet, Effort-Stufe „Medium"** wechseln — läuft in der Praxis sehr zuverlässig.
 
@@ -205,6 +205,8 @@ Schalter: **unten rechts im Claudian-Chat-Fenster** (nicht in den Obsidian-Einst
 Test: Artikelseite öffnen, Clipper-Symbol klicken, speichern — Notiz sollte in `Clippings/` auftauchen.
 
 **Adminrechte?** Normalerweise nicht nötig. Blockt die IT es doch: siehe [[Ohne Adminrechte]].
+
+*Claude später wieder loswerden? Siehe [[Claude wieder entfernen]].*
 
 **Weiter geht's:** Auf zu [[1-plugin-setup-und-chat|Kapitel 4]].
 

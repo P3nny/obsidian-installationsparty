@@ -22,7 +22,7 @@ progress: true
 
 Der Workshop ist kostenlos. 
 
-Wer trotzdem etwas dalassen möchte: 
+Wer trotzdem etwas da lassen möchte: 
 https://www.paypal.com/paypalme/moneyp3nny
 
 ---
@@ -32,6 +32,8 @@ https://www.paypal.com/paypalme/moneyp3nny
 - Wertschätzend
 - Fragen stellen, miteinander austauschen
 - Voraussetzungslos: Es ist ok, kein Grundwissen zu haben
+
+![[notizen/bilder/keine_panik.png|400]]
 
 ---
 
@@ -79,9 +81,65 @@ https://www.paypal.com/paypalme/moneyp3nny
 - weil Obsidian mit Markdown arbeitet
 	-  schon für Menschen wirklich hilfreich zu kennen 
 	- LLMs lieben Markdown (Markdown ist der kleinste gemeinsame Nenner zwischen Mensch und Maschine)
+
 ---
 
-## Warum Obsidian und Claude (bzw. überhaupt LLMs)
+## Dieselbe Einkaufsliste – so sieht sie die Maschine
+
+<split even gap="2">
+
+```
+%PDF-1.7  (einkaufsliste.pdf)
+4 0 obj << /Length 112 >>
+stream
+BT /F1 18 Tf 72 720 Td
+(Einkaufsliste) Tj ET
+BT /F2 11 Tf 80 690 Td
+(\225 Milch) Tj ET
+BT /F3 11 Tf 80 675 Td
+(\225 Brot) Tj ET
+endstream
+```
+
+```xml
+<!-- einkaufsliste.docx -->
+<w:p><w:pPr>
+ <w:pStyle w:val="Heading1"/>
+</w:pPr><w:r>
+ <w:t>Einkaufsliste</w:t>
+</w:r></w:p>
+<w:p><w:pPr><w:numPr>
+ <w:ilvl w:val="0"/>
+ <w:numId w:val="1"/>
+</w:numPr></w:pPr><w:r>
+ <w:t>Milch</w:t></w:r></w:p>
+<w:p>…<w:rPr><w:b/></w:rPr>
+ <w:t>Brot</w:t>…</w:p>
+```
+
+```markdown
+<!-- einkaufsliste.md -->
+# Einkaufsliste
+
+- Milch
+- **Brot**
+```
+
+</split>
+
+PDF: *wo* steht *welcher* Text in *welcher* Schrift · Word: Inhalt versteckt im XML · Markdown: **nur der Inhalt**
+
+Weniger Ballast heißt weniger Tokens und weniger Fehler
+
+note: PDF beschreibt nur Positionen und Schriftgrößen. Dass „Einkaufsliste“ eine Überschrift ist, muss die KI aus der Schriftgröße 18 erraten. Meist ist der Teil zusätzlich komprimiert, dann ist es reiner Zeichensalat. Eine .docx-Datei ist ein ZIP-Archiv; der Text steckt in word/document.xml, umgeben von Formatierungs-Tags (vereinfacht dargestellt). Markdown: die Datei *ist* der Text. Weniger Ballast heißt weniger Tokens und weniger Fehler. Ausführlicher Vergleich: Kapitel 4, Teil 1.
+
+---
+
+## Warum Obsidian und Claude?
+
+Erst ein Blick zurück: Was hat sich bei KI seit 2022 verändert?
+
+note: Dafür hole ich etwas aus
 
 ---
 
@@ -114,7 +172,7 @@ Der Koch **steht in der Küche** und benutzt Werkzeuge.
 
 ---
 
-## Veränderung 1: Ein Agent, der im Terminal arbeitet
+## Veränderung 1: Ein Agent im Terminal
 
 **Feb 2025: Claude Code** – von Anthropic als „erstes agentisches Coding-Werkzeug" vorgestellt. Es kann:
 
@@ -125,10 +183,17 @@ Der Koch **steht in der Küche** und benutzt Werkzeuge.
 
 Aufbau eines Agenten laut Anthropic: eine **Denk-Schleife** („was tue ich als Nächstes?") plus eine **Arbeitsumgebung** (Code, Dateisystem).
 
-<small>Quellen: [Anthropic: Claude 3.7 Sonnet & Claude Code](https://www.anthropic.com/news/claude-3-7-sonnet?id=Claude3.7Sonnet) · [Anthropic: Agenten mit Skills](https://claude.com/blog/building-agents-with-skills-equipping-agents-for-specialized-work)</small>
+<small>Quellen: [Anthropic: Claude 3.7 Sonnet & Claude Code](https://www.anthropic.com/news/claude-3-7-sonnet?id=Claude3.7Sonnet) · [Anthropic: Agenten mit Skills](https://claude.com/blog/building-agents-with-skills-equipping-agents-for-specialized-work)</small> 
 
-note:
-Claude Code lief zunächst in der Kommandozeile, also der Textkonsole, die Entwickler benutzen. Diese Funktion installieren wir heute . 
+---
+## Besondere Empfehlung 
+Claude Code lief zunächst in der Kommandozeile, also der Textkonsole, die Entwickler benutzen. Wir installieren heute Claude in deinem Terminal.
+
+Im Bonus-Kapitel zu "Command Line" lernst Du, wie dieses schwarze Hacker-Fenster funktioniert.
+
+Das hilft zu verstehen, wie Claude damit arbeitet. Da lernst du auch, wie man das Mariechen zum Tanzen bringt:
+
+![[marie_9.png|200]]
 
 ---
 
@@ -175,6 +240,15 @@ Beispiel: Claude erstellt **Excel-, PowerPoint-, Word- und PDF-Dateien**. Dafür
 
 ---
 
+## Kleine Übung: Vibe Coding 
+Im Browser: https://claude.ai/new 
+
+Beispiel-Prompt: Ich möchte eine HTML, CSS, JavaScript Seite, auf der ich Zutaten eingebe und mir ein weihnachtliches Kochrezept vorgeschlagen wird
+
+note: Auf den Pfeil draufklicken und sehen, wie Claude arbeitet 
+
+---
+
 ## ⚠️ Realitätscheck
 
 - **METR-Studie (Jul 2025):** Erfahrene Entwickler brauchten mit KI **19 % länger**, glaubten aber, sie seien **20 % schneller** (Werkzeuge vom Frühjahr 2025)
@@ -187,26 +261,98 @@ Beispiel: Claude erstellt **Excel-, PowerPoint-, Word- und PDF-Dateien**. Dafür
 
 ---
 
-## Kleine Übung: Vibe Coding 
-Im Browser: https://claude.ai/new 
+## Warum Obsidian + Claude?
 
-Beispiel-Prompt: Ich möchte eine HTML, CSS, JavaScript Seite in der ich Zutaten eingebe und mir ein weihnachtliches Kochrezept vorgeschlagen wird
+Ein Agent braucht eine **Arbeitsumgebung**. Ein Vault ist genau das:
 
-note: Auf den Pfeil draufklicken und sehen, wie Claude arbeitet 
+<split left="3" right="1" gap="2">
+
+- **ein normaler Ordner** mit Textdateien → Claude Code kann ihn lesen und bearbeiten, ohne Schnittstelle
+- **Markdown** → Mensch und KI lesen dieselbe Datei, ohne Umwandlung
+- **Links, Frontmatter, Ordner** → Struktur, an der sich die KI orientiert
+- **lokal und offen** → kein Anbieter-Lock-in, Claude ist austauschbar, die Notizen bleiben
+
+![[notizen/bilder/vault.png|220]]
+
+</split>
+
+note: Rückgriff auf die Folie „Veränderung 1“: Denk-Schleife + Arbeitsumgebung. Obsidian liefert die Arbeitsumgebung, Claude die Denk-Schleife.
 
 ---
 
-## Warum Claude und Obsidian
-- Weil Obsidian gut geeignet ist, um Wissen zu speichern und zu organisieren
-- Weil Obsidian bei der mühseligen Arbeit helfen kann, Wissen zu speichern und zu organisieren
-- Agenten wie Claude Code / Claudian können **Dateien lesen und bearbeiten**
+## Was das praktisch bringt
 
-**Heute: Installatieren, Kennenlernen und erstes nutzen**
+**Der Engpass ist nicht das Lesen, sondern die Fleißarbeit danach** (Tom Liu)
 
-<small>Quelle: [Anthropic: Claude Code](https://www.anthropic.com/news/claude-3-7-sonnet?id=Claude3.7Sonnet)</small>
+| Schritt (Karpathy) | Wer macht's? |
+|---|---|
+| Material sammeln (Web Clipper) | du |
+| Zusammenfassen, verlinken, einsortieren | Claude |
+| Fragen ans eigene Wissen | du fragst, Claude sucht im Vault |
+| Antwort als neue Notiz ablegen | Claude, du prüfst |
 
-note: 
-Überleitung in den praktischen Teil. 
+Heute im Vault: *„Wann mache ich mit Frau Sarnowski den Kickoff?“* – die Antwort steht in **keiner** Notiz allein.
+
+<small>Quellen: Beiträge von Andrej Karpathy und Tom Liu, im Vault unter `Clippings/`</small>
+
+note: Lotos-Beispiel = Kapitel 4, Teil 1, Übung 1. Ohne Vault: generische Antwort. Mit Vault: konkreter Termin + Begründung.
+
+---
+
+## Claudian: Claude in Obsidian
+
+- **Plugin** in Obsidian (Community-Plugin, kein offizielles Anthropic-Produkt)
+- nutzt im Hintergrund die **Claude Code CLI** → deshalb installieren wir heute beides
+- Chat in der Seitenleiste, sieht deinen **ganzen Vault**
+- Oberfläche auf Englisch
+- Zwei Modi: **Safe** (fragt vor jeder Änderung) · **YOLO** (macht einfach)
+
+→ **Direkt nach der Installation auf „Safe“ stellen** (Installation Teil B, Schritt 7)
+
+note: Schalter unten rechts im Claudian-Chatfenster. Voraussetzung: Pro/Max-Abo oder API-Key, Free reicht nicht.
+
+---
+
+## Sicherheitsnetz: Was Claude Code darf
+
+Claude Code läuft **auf deinem Rechner, mit deinen Rechten**. Es kann Dateien lesen, ändern, löschen und Befehle ausführen.
+
+Darum gilt:
+
+- **Nur im Vault-Ordner starten** – nie im ganzen Benutzerordner. Die Frage „Trust this folder?“ nur dort mit Ja beantworten
+- **Rückfragen lesen**, nicht wegklicken. Im Zweifel **Nein**
+- **„Don't ask again“ vermeiden**, solange du nicht weißt, was der Befehl tut
+- **Esc** bricht eine laufende Aktion ab
+
+→ Häufige Sorgen (Hacker, Löschen, USA): [[Claude Code Sicherheit]]
+
+note: Bezug Realitätscheck: Replit-Agent hat trotz Anweisung eine Datenbank gelöscht. Rückfragen sind die Bremse.
+
+---
+
+## Sicherheitsnetz: Bevor etwas schiefgeht
+
+- **Installationsbefehl nur aus der Anleitung kopieren** (offizielle Adresse claude.ai) – nie aus Foren oder Chats
+- **Keine Passwörter, API-Keys oder sensiblen Kundendaten** in Vault oder Chat
+- **Fremde Texte** (Web-Clips) können versteckte Anweisungen an die KI enthalten → Safe-Modus hilft
+- **Trainings-Schalter prüfen:** claude.ai/settings/data-privacy-controls
+- **Rückgängig machen:** Obsidian-Plugin [[Dateiwiederherstellung]], später [[Git]]
+
+→ Details: [[Claude Code Datenfluss]] · Wieder deinstallieren: [[Claude wieder entfernen]]
+
+note: Firmenrechner: Kundendaten nur nach Rücksprache mit IT/Datenschutz.
+
+---
+
+## Heute
+
+1. **Installieren:** Obsidian + Vault, dann Claude Code + Claudian
+2. **Kennenlernen:** Markdown, Links, Graph-Ansicht
+3. **Erstes Nutzen:** Claudian fragt deinen Vault
+
+Fragen? Sofort melden – in der Gruppe oder im Breakout-Raum.
+
+note: Überleitung in den praktischen Teil.
 
 ---
 
