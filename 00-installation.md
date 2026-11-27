@@ -2,7 +2,7 @@
 
 ## Worum geht es hier?
 
-Willkommen zur Obsidian Installationsparty! Versteht es als Party, nicht als Prüfung: Quatschen und lachen ist ausdrücklich gewünscht, Übungen sind freiwillig, überfliegen ist ok. Wir arbeiten zu viert in Breakout-Rooms, im Idealfall mit einer Mentorin pro drei Teilnehmerinnen. Der Inhalt hier ist ein sehr reichhaltiges Buffet, ihr entscheidet, wonach auch Euch ist, wie viel ihr wollt und was ihr euch vielleicht für später einpackt. 
+Willkommen zur Obsidian Installationsparty! Versteht es als Party, nicht als Prüfung: Quatschen und lachen ist ausdrücklich gewünscht, Übungen sind freiwillig, überfliegen ist ok. Nach einem Intro als Vortrag arbeiten wir zu viert in Breakout-Rooms, im Idealfall mit einer Mentorin pro drei Teilnehmerinnen. Der Inhalt hier ist ein sehr reichhaltiges Buffet, ihr entscheidet, wonach auch Euch ist, wie viel ihr wollt und was ihr euch vielleicht für später einpackt. 
 
 Was der Workshop insgesamt bietet, steht im [[README]] — hier geht's direkt an die Installation.
 

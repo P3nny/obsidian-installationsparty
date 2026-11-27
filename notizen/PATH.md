@@ -4,6 +4,8 @@ type: Konzept
 
 Eine Liste von Ordnern, in denen dein [[Terminal]] nach Programmen sucht, wenn du einen Befehl tippst. Tippst du `claude`, schaut das Terminal ausschließlich in diesen Ordnern nach — nirgendwo sonst.
 
+**Beispiel: `%USERPROFILE%\.local\bin`** — kein Befehl, sondern eine Ordner-Adresse. `%USERPROFILE%` ist ein Platzhalter für deinen Benutzerordner (z. B. `C:\Users\Anna`), `.local\bin` der Unterordner, in dem der Installer `claude.exe` ablegt. Weil der Ordner dir gehört, braucht weder Installieren noch Eintragen Adminrechte. Auf Mac/Linux heißt derselbe Ordner `~/.local/bin`.
+
 Ein Installer trägt seinen Programm-Ordner normalerweise selbst dort ein. Zwei Dinge gehen dabei häufig schief:
 
 - **Ein bereits offenes Terminal-Fenster liest die PATH-Liste nicht neu ein.** Lösung: Fenster komplett schließen, neues öffnen.

@@ -8,7 +8,7 @@ Schritt für Schritt zum eigenen Second Brain — mit Obsidian, Markdown, Open K
 
 Dieses Repository ist das Begleitmaterial zu einer "Obsidian Installationsparty" — einem Workshop, in dem wir gemeinsam ein persönliches, KI-gestütztes Wissenssystem aufbauen: von der Installation von Obsidian über Markdown-Grundlagen bis zu einem Kreislauf, in dem Claude rohe Notizen und geclippte Artikel zu verknüpftem, wiederauffindbarem Wissen verdichtet.
 
-Der Workshop ist Teil eines größeren Vorhabens: Frauen* genug Data- und Coding-Literacy zu vermitteln, damit sie die KI-Transformation aktiv mitgestalten können. Dieses Repo ist der erste öffentliche Baustein davon.
+Der Workshop ist Teil eines größeren Vorhabens: Frauen\* genug Data- und Coding-Literacy zu vermitteln, damit sie die KI-Transformation aktiv mitgestalten können. Dieses Repo ist der erste öffentliche Baustein davon.
 
 ## Für wen ist das?
 
@@ -31,7 +31,7 @@ Auch wenn du nicht live dabei bist: Das Material hier ist so geschrieben, dass e
 
 ## Herkunft & Community
 
-Dieser Workshop ist aus dem Kurs ["AI Done Right"](https://www.skool.com/aidoneright) von Barbara Lampl entstanden. Wer nach dem Kurs dranbleiben wollte, hat sich der [Skool-Community](https://www.skool.com/aidoneright) akna "the Gäng"  angeschlossen — aus dieser Community heraus ist diese ehrenamtlich organisierte Session entstanden.
+Dieser Workshop ist aus dem Kurs ["AI Done Right"](https://www.skool.com/aidoneright) von Barbara Lampl entstanden. Wer nach dem Kurs dranbleiben wollte, hat sich der [Skool-Community](https://www.skool.com/aidoneright) akna "the Gäng" angeschlossen — aus dieser Community heraus ist diese ehrenamtlich organisierte Session entstanden.
 
 ## Über die Organisatorin
 
@@ -51,7 +51,7 @@ Teile des Command-Line- und Git-Materials orientieren sich am [Django Girls Tuto
 
 ## Transparenzhinweis: Einsatz von KI
 
-Große Teile der Texte, Übungen und Beispielnotizen in diesem Repository sind mit Unterstützung von Claude (Anthropic) entstanden — recherchiert, formuliert und redigiert im Zusammenspiel mit der Organisatorin, die Auswahl, Prüfung und finale Freigabe liegen bei ihr. Das gilt fürs gesamte Material, nicht nur für einzelne Dateien.
+Große Teile der Texte, Übungen und Beispielnotizen in diesem Repository sind mit Unterstützung von Claude Sonnet.5.5(Anthropic) entstanden — recherchiert, formuliert und redigiert im Zusammenspiel mit der Organisatorin, die Auswahl, Prüfung und finale Freigabe liegen bei ihr. Das gilt fürs gesamte Material, nicht nur für einzelne Dateien.
 
 ## Feedback
 
