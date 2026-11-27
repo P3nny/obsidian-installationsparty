@@ -15,8 +15,15 @@ progress: true
 
 - 10:00 Uhr: Ankommen, kurzes Kennenlernen
 - 10:15 Uhr: Input Penny zu Obsidian und Claude
-- 10:45 Uhr: Start in Gruppen
+- ca 11:00 Uhr: Start in Gruppen
 - Zeit bis 13:00 Uhr 
+
+---
+
+Der Workshop ist kostenlos. 
+
+Wer trotzdem etwas dalassen möchte: 
+https://www.paypal.com/paypalme/moneyp3nny
 
 ---
 
@@ -73,6 +80,7 @@ progress: true
 	-  schon für Menschen wirklich hilfreich zu kennen 
 	- LLMs lieben Markdown (Markdown ist der kleinste gemeinsame Nenner zwischen Mensch und Maschine)
 ---
+
 ## Warum Obsidian und Claude (bzw. überhaupt LLMs)
 
 ---
@@ -179,19 +187,27 @@ Beispiel: Claude erstellt **Excel-, PowerPoint-, Word- und PDF-Dateien**. Dafür
 
 ---
 
-## Der Übertrag: Von der KI-Veränderung zu Markdown
+## Kleine Übung: Vibe Coding 
+Im Browser: https://claude.ai/new 
 
-- Obsidian speichert Notizen als **einfache Textdateien (Markdown)**
+Beispiel-Prompt: Ich möchte eine HTML, CSS, JavaScript Seite in der ich Zutaten eingebe und mir ein weihnachtliches Kochrezept vorgeschlagen wird
+
+note: Auf den Pfeil draufklicken und sehen, wie Claude arbeitet 
+
+---
+
+## Warum Claude und Obsidian
+- Weil Obsidian gut geeignet ist, um Wissen zu speichern und zu organisieren
+- Weil Obsidian bei der mühseligen Arbeit helfen kann, Wissen zu speichern und zu organisieren
 - Agenten wie Claude Code / Claudian können **Dateien lesen und bearbeiten**
-- Deine Notizen sind für einen Agenten direkt lesbar und änderbar
-- Diese Folien sind selbst eine Markdown-Notiz
 
-**Heute: Installation, Kennenlernen und erste Nutzung**
+**Heute: Installatieren, Kennenlernen und erstes nutzen**
 
 <small>Quelle: [Anthropic: Claude Code](https://www.anthropic.com/news/claude-3-7-sonnet?id=Claude3.7Sonnet)</small>
 
-note:
+note: 
 Überleitung in den praktischen Teil. 
+
 ---
 
 ## Quellen
