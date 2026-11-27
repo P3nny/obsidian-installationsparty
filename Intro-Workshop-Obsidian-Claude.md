@@ -348,15 +348,36 @@ note: Firmenrechner: Kundendaten nur nach Rücksprache mit IT/Datenschutz.
 
 **Ziel:** Du stellst Claude eine Frage an deinen Vault – und prüfst die Antwort.
 
-1. **Installation Teil A:** Obsidian + Vault
-2. **Installation Teil B:** Claude Code + Claudian (gleich auf **Safe** stellen)
-3. **Kapitel 4, Teil 1:** Übung 1 und 3
+<split even gap="3">
 
-Installation läuft oder hängt? Kapitel 1 nebenbei. Alles andere: zu Hause oder im Nachfolgetermin.
+<div>
 
-Kein Abo, oder die Installation klemmt? Sag Bescheid – es gibt Obsidian im Browser.
+**Weg 1: Auf deinem Rechner**
 
-note: Überleitung in den praktischen Teil. Plan B = Server-Instanzen u1/u2, Zugangsdaten nur per privatem Chat.
+1. Installation Teil A: Obsidian + Vault
+2. Installation Teil B: Claude Code + Claudian (gleich auf **Safe**)
+3. Kapitel 4, Teil 1: Übung 1 und 3
+
+</div>
+
+<div>
+
+**Weg 2: Obsidian im Browser**
+
+Kein Abo, Firmenrechner oder die Installation klemmt?
+
+1. Sag Bescheid – du bekommst Adresse und Zugangsdaten
+2. Direkt mit Kapitel 4, Teil 1 loslegen
+
+*Nur 2 Plätze*
+
+</div>
+
+</split>
+
+Wartezeit bei der Installation? Kapitel 1 nebenbei. Alles andere: zu Hause oder im Nachfolgetermin.
+
+note: Überleitung in den praktischen Teil. Weg 2 = Server-Instanzen u1/u2. Adressen und Befehl für die Zugangsdaten: ~/workshop-morgen-erinnerung.md. Zugangsdaten nur per privatem Chat. Jede Adresse nur eine Person.
 
 ---
 
