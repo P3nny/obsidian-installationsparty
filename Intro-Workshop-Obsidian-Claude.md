@@ -354,6 +354,8 @@ note: Firmenrechner: Kundendaten nur nach Rücksprache mit IT/Datenschutz.
 
 **Weg 1: Auf deinem Rechner**
 
+Anleitung: **[obsidian-installationsparty.netlify.app](https://obsidian-installationsparty.netlify.app)**
+
 1. Installation Teil A: Obsidian + Vault
 2. Installation Teil B: Claude Code + Claudian (gleich auf **Safe**)
 3. Kapitel 4, Teil 1: Übung 1 und 3
