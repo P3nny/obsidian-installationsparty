@@ -1,0 +1,9 @@
+# Installations-Kurs: installation-interaktiv/index.html. Veröffentlicht wird das Repo-Root,
+# damit der Kurs die Bilder aus notizen/bilder/ ohne Kopien nutzen kann.
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/installation-interaktiv/"
+  status = 301

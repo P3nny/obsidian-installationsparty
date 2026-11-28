@@ -7,7 +7,8 @@ Live-Workshop (Zoom + Breakout-Rooms) für eine technisch heterogene, überwiege
 ## Aktuelle Struktur (Stand: siehe Ordner)
 
 ```
-00-installation.md      Pflichtteil: A=Obsidian+Vault (vor Kap. 1), B=Terminal/Claude-Code-CLI/Claudian (vor Kap. 4)
+00-installation.md      Kurzseite: Link zum Kurs + Tabelle „Was wird wann gebraucht?"
+installation-interaktiv/ Pflichtteil A+B als interaktiver HTML/CSS/JS-Kurs (Netlify, netlify.toml im Root). Fragt OS/Admin/KI-Zugang ab, zeigt nur passende Befehle. Schritt-IDs A1–A3, B0, B4, B5, B5b (PATH, regulär nötig), B6, B7, B7b; Anker #B5, Vorbelegung ?os=win&shell=cmd&admin=nein&ki=abo
 00-installation-bonus.md Optionale Teile: C=Kern-Plugins+Cron (vor Power-Usecase), D=Command-Line-Werkzeuge, E=Git — bewusst getrennt gehalten, damit Teilnehmerinnen, die nur A+B brauchen, nicht durch die Bonus-Schritte scrollen müssen
 01-obsidian-und-markdown/
 02-sync-mehrere-geraete/
@@ -27,17 +28,17 @@ bonus-git/                  Git-Grundlagen + Plugin „Obsidian Git"
 Jede Änderung soll so wenig Tokens wie möglich kosten — beim Schreiben *und* bei allen künftigen Änderungen.
 
 - **Eine Information gehört an genau eine Stelle.** Vor dem Schreiben prüfen: Steht das schon irgendwo? Wenn ja, dorthin verlinken statt wiederholen. Was an drei Stellen steht, muss später dreimal geändert werden — und wird garantiert irgendwo vergessen.
-- **Verweise statt Kopien.** Das Konzept in die Begriffsnotiz (`notizen/`), das Kapitel verlinkt nur `[[Begriff]]`. Installationsschritte gehören ausschließlich in `00-installation.md`/`00-installation-bonus.md`; Kapitel verweisen auf „Teil B, Schritt 7b" statt die Anleitung zu wiederholen. Wiederkehrende Konzepte (z. B. PATH) gehören in eine eigene Notiz statt an mehreren Installationsschritten neu erklärt zu werden — siehe [[PATH]].
+- **Verweise statt Kopien.** Das Konzept in die Begriffsnotiz (`notizen/`), das Kapitel verlinkt nur `[[Begriff]]`. Installationsschritte A+B gehören ausschließlich in `installation-interaktiv/kurs.js`, Bonus C–E in `00-installation-bonus.md`; Kapitel verweisen auf `[[00-installation#Teil B: …]]` mit „Schritt B7b" (Kurs-URL steht nur in `00-installation.md`) statt die Anleitung zu wiederholen. Wiederkehrende Konzepte (z. B. PATH) gehören in eine eigene Notiz statt an mehreren Installationsschritten neu erklärt zu werden — siehe [[PATH]].
 - **Installations-Texte extra knapp halten.** Teilnehmerinnen lesen hier kaum Fließtext, sie springen von Codeblock zu Codeblock. Hintergrunderklärungen (das "Warum") gehören ins Kapitel oder in eine Notiz, nicht in die Installationsanleitung — dort zählt nur die nötige Handlung plus der Fehlerfall.
 - **Beim Ändern nur den betroffenen Absatz anfassen**, nicht ganze Dateien neu schreiben. Gezielte Edits statt Komplett-Neufassungen.
 - **Diese Datei sind die Autorinnen-Regeln** und liegt bewusst in `.claude/`, damit sie nicht in die Vaults der Teilnehmerinnen kopiert wird (Server-Abgleich mit `--exclude '.claude'`). Die `CLAUDE.md` im Vault-Root gehört den Teilnehmerinnen (Übung in Kapitel 4, Teil 3) — dort keine Autorinnen-Regeln eintragen.
-- **Vorsicht bei Redundanz-Fallen** in diesem Repo: Kapitelstruktur steht in `README.md`, `.claude/CLAUDE.md` und der Tabelle in `00-installation.md`; Werkzeug-Listen in `README.md` und `00-installation.md`. Beim Umbauen alle drei prüfen — oder besser: nicht noch eine vierte Stelle schaffen.
+- **Vorsicht bei Redundanz-Fallen** in diesem Repo: Kapitelstruktur steht in `README.md`, `.claude/CLAUDE.md` und der Tabelle in `00-installation.md`; Werkzeug-Listen in `README.md` und `00-installation.md`; Antwortoptionen OS/Admin/KI-Zugang in `installation-interaktiv/kurs.js` (LABELS) und `anmeldeformular-entwurf.md`. Beim Umbauen alle drei prüfen — oder besser: nicht noch eine vierte Stelle schaffen.
 - **Erst lesen, was nötig ist.** Gezielt greppen statt ganze Ordner einlesen.
 
 ## Werkzeug-Entscheidungen (aktueller Stand)
 
 - **Claudian** ist das einzige KI-Plugin, das genutzt wird — kein Ollama, kein Copilot-Plugin, kein Dataview (alles bewusst rausgeworfen nach Praxistests)
-- **Obsidian Web Clipper** (offizielle Browser-Erweiterung) als optionaler Install in Teil B, Schritt 7b. Bewusst optional: Firmenrechner erlauben oft nur freigegebene Erweiterungen. Fallback sind die zwei fertigen Clips in `Clippings/`, mit denen alle Übungen funktionieren.
+- **Obsidian Web Clipper** (offizielle Browser-Erweiterung) als optionaler Install in Teil B, Schritt B7b. Bewusst optional: Firmenrechner erlauben oft nur freigegebene Erweiterungen. Fallback sind die zwei fertigen Clips in `Clippings/`, mit denen alle Übungen funktionieren.
 - Inhaltliche Grundlage für den Second-Brain-Kreislauf sind die zwei Clippings (Karpathy: ingest → compile → Q&A → zurückfilen → linting; Tom Liu: der Engpass ist die Fleißarbeit nach dem Lesen).
 - Claude Code CLI wird über den **nativen Installer** eingerichtet (kein Node.js/npm nötig): `curl -fsSL https://claude.ai/install.sh | bash` (Mac/Linux) bzw. `irm https://claude.ai/install.ps1 | iex` (Windows).
 - **Bases** (nativ, kein Plugin) statt Dataview für Datenbank-Ansichten.
@@ -67,6 +68,7 @@ Bei externen Quellen (Blogposts, Doku): paraphrasieren, nicht wörtlich überneh
 ## Offene Punkte (siehe auch „Offene Punkte"-Listen in den einzelnen Dateien)
 
 - `bonus-git/1-git.md` ausgearbeitet (Videospiel-Speicherpunkt-Analogie, eigenes Repo, Auth über Git Credential Manager / `gh`, PAT nur als Notfall, danach Plugin „Obsidian Git"). Offene Punkte stehen in der Datei.
-- Diverse Screenshots/GIFs noch nicht erstellt (in `00-installation.md` gelistet).
+- Diverse Screenshots/GIFs noch nicht erstellt (u. a. Shell-Vergleich PS/cmd, Claudian-Safe-Schalter für den Kurs).
+- Netlify-Site anlegen/mit Repo verbinden; URL in `00-installation.md` ist bis dahin ein Platzhalter.
 - Zeitbudget für Teil A der Installation nur grob geschätzt, nicht live getestet.
 - Frontmatter-Verlinkung als Pilot eingeführt — bei Bedarf auf weitere Begriffe ausweiten (z. B. Vault, Terminal, Agentische KI als eigene Konzept-Notizen).

@@ -13,7 +13,7 @@ Die echten Risiken liegen woanders – und gegen alle hilft dasselbe:
 
 | Risiko | Was passiert | Was schützt |
 |---|---|---|
-| **Gefälschter Installationsbefehl** | Ein Befehl aus Forum oder Chat installiert etwas anderes | Nur den Befehl aus [[00-installation#Schritt 5: Claude Code CLI installieren\|Schritt 5]] kopieren |
+| **Gefälschter Installationsbefehl** | Ein Befehl aus Forum oder Chat installiert etwas anderes | Nur den Befehl aus [[00-installation#Teil B: Vor Kapitel 4 (KI-Second-Brain)\|Installation, Schritt B5]] kopieren |
 | **Versteckte Anweisungen** in Texten, die Claude liest (Webseiten, Web-Clips, fremde Dateien) | Claude versucht, „eingeschmuggelte“ Befehle auszuführen | Rückfragen lesen, im Zweifel **Nein**; Claudian im **Safe-Modus** |
 | **Erweiterungen aus unbekannter Quelle** (Plugins, MCP-Server) | Fremder Code bekommt Zugriff | Nur installieren, was du kennst und brauchst |
 

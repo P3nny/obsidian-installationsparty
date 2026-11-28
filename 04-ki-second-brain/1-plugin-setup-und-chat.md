@@ -97,7 +97,7 @@ Schau in der Dateiliste nach — die Notiz ist wirklich da, ganz ohne dass du se
 | Ablauf | eine Antwort, fertig | plant, handelt, prüft das Ergebnis, bessert nach |
 | Beispiel hier | „So könnte deine Notiz aussehen: ..." | Notiz existiert tatsächlich im Vault |
 
-Dafür nutzt Claudian im Hintergrund dieselbe Kommandozeile, die du in der Installation ([[00-installation#Schritt 5: Claude Code CLI installieren|Schritt 5]]) mit `claude --version` kurz angetestet hast — nur eben automatisiert statt von dir selbst getippt.
+Dafür nutzt Claudian im Hintergrund dieselbe Kommandozeile, die du in der Installation ([[00-installation#Teil B: Vor Kapitel 4 (KI-Second-Brain)|Teil B, Schritt B5]]) mit `claude --version` kurz angetestet hast — nur eben automatisiert statt von dir selbst getippt.
 
 **Neugierig, was da im Hintergrund wirklich passiert?** Genau darum geht's im **Bonus-Kapitel [[1-command-line]]**.
 

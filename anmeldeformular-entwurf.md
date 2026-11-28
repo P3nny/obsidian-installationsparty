@@ -1,6 +1,6 @@
 # Anmeldung Obsidian-Installationsparty
 
-_(Entwurf zum Copy-Paste in CryptPad-Formular oder ein vergleichbares Tool)_
+_(Entwurf zum Copy-Paste in CryptPad-Formular oder ein vergleichbares Tool. Antwortoptionen 3–5 sind identisch mit dem Profil im Installations-Kurs `installation-interaktiv/kurs.js` – bei Änderungen beide anpassen.)_
 
 ---
 
@@ -16,20 +16,26 @@ _(Entwurf zum Copy-Paste in CryptPad-Formular oder ein vergleichbares Tool)_
 
 **2. E-Mail-Adresse** _(Pflichtfeld, Freitext)_
 
-**4. Welches Betriebssystem nutzt du?** _(Einfachauswahl)_
+**3. Welches Betriebssystem nutzt du?** _(Einfachauswahl)_
 
 - Windows
 - macOS
 - Linux
 
-**5. Hast du Adminrechte auf dem Rechner, den du mitbringst?** _(Einfachauswahl)_
+**4. Hast du Adminrechte auf dem Rechner, den du mitbringst?** _(Einfachauswahl)_
 
 - Ja
 - Nein (z. B. Firmenrechner mit eingeschränkten Rechten)
 - Weiß ich nicht
 
-6. Welche KI nutzt Du? MIt welchem Account? Claude pro? Claude Api Key? Langdock?
- > Textfeld
+**5. Welchen KI-Zugang hast du?** _(Einfachauswahl)_ — Für Claude in Obsidian braucht es ein Claude-Pro/Max-Abo oder einen API-Key, der kostenlose Tarif reicht nicht.
+
+- Claude Pro/Max
+- Eigener API-Key
+- Andere KI (z. B. Langdock)
+- Keinen
+
+**5a. Welche andere KI?** _(optional, Freitext)_
 
 **6. Wie viel Vorerfahrung bringst du mit?** _(Einfachauswahl)_
 

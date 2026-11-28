@@ -307,7 +307,7 @@ note: Lotos-Beispiel = Kapitel 4, Teil 1, Übung 1. Ohne Vault: generische Antwo
 - Oberfläche auf Englisch
 - Zwei Modi: **Safe** (fragt vor jeder Änderung) · **YOLO** (macht einfach)
 
-→ **Direkt nach der Installation auf „Safe“ stellen** (Installation Teil B, Schritt 7)
+→ **Direkt nach der Installation auf „Safe“ stellen** (Installation Teil B, Schritt B7)
 
 note: Schalter unten rechts im Claudian-Chatfenster. Voraussetzung: Pro/Max-Abo oder API-Key, Free reicht nicht.
 

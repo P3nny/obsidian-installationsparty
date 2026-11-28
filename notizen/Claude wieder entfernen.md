@@ -78,4 +78,4 @@ rm -f ~/.claude.json
 ## 6. Reste, die nicht stören
 
 - **[[PATH]]-Eintrag** `.local\bin` bzw. `~/.local/bin`: kann bleiben, zeigt nur auf einen leeren Ordner.
-- **Web Clipper** (Schritt 7b): im Browser unter Erweiterungen entfernen, falls gewünscht.
+- **Web Clipper** (Schritt B7b): im Browser unter Erweiterungen entfernen, falls gewünscht.
