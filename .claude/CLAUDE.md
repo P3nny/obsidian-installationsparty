@@ -69,6 +69,5 @@ Bei externen Quellen (Blogposts, Doku): paraphrasieren, nicht wörtlich überneh
 
 - `bonus-git/1-git.md` ausgearbeitet (Videospiel-Speicherpunkt-Analogie, eigenes Repo, Auth über Git Credential Manager / `gh`, PAT nur als Notfall, danach Plugin „Obsidian Git"). Offene Punkte stehen in der Datei.
 - Diverse Screenshots/GIFs noch nicht erstellt (u. a. Shell-Vergleich PS/cmd, Claudian-Safe-Schalter für den Kurs).
-- Netlify-Site anlegen/mit Repo verbinden; URL in `00-installation.md` ist bis dahin ein Platzhalter.
 - Zeitbudget für Teil A der Installation nur grob geschätzt, nicht live getestet.
 - Frontmatter-Verlinkung als Pilot eingeführt — bei Bedarf auf weitere Begriffe ausweiten (z. B. Vault, Terminal, Agentische KI als eigene Konzept-Notizen).
