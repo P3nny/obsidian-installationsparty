@@ -140,7 +140,8 @@ note: Jede arbeitet mit eigenem Konto, damit am Ende alle ein funktionierendes F
 
 1. Laptops offen lassen
 2. 5 Minuten herumgehen und die anderen Seiten anschauen
-3. Runde: Stell dich mit deiner Seite in 1 Minute vor. Was hat dich an Claudes Arbeit überrascht?
+3. Runde: Stell dich mit deiner Seite in 1 Minute vor
+4. Hat Dich etwas an Claudes Arbeit überrascht?
 
 note: Nach den 10 Min. Bauzeit. Rundgang 5 Min., Runde ca. 12 Min.
 
@@ -170,7 +171,7 @@ note: Quellen: Anthropic, Agent Skills (claude.com/blog/skills) und Claude Docs,
 
 1. Ändern: „Verdopple die Mengen.“
 2. Herunterladen und öffnen
-3. Umwandeln: „Mach daraus ein PDF.“
+3. Umwandeln: „Mach daraus ein PDF zum Ausdrucken auf A4.“
 4. Vergleicht mit eurer Nachbarin: Ist eure Tabelle gleich?
 
 ⏱ 15 Minuten
@@ -204,7 +205,7 @@ Um besser zu verstehen, wie Claude auf eurem Rechner arbeitet, lernen wir jetzt 
 
 ⏱ 30 Minuten
 
-note: Abschnitt 6 „Befehle einschätzen“ kommt nach der Mittagspause bei Sicherheit (Block 6). Die übrigen Abschnitte sind zum Nachlesen. Das Mariechen-GIF ist ein Extra in 02-command-line/1-command-line.md, im Workshop nicht, weil es ImageMagick braucht.
+note: Abschnitt 6 „Befehle einschätzen“ kommt nach der Mittagspause bei Sicherheit (Block 6). Die übrigen Abschnitte sind zum Nachlesen.
 
 ---
 
@@ -224,7 +225,7 @@ note: Diese Folie nur kurz zeigen, dann weiter: Die nächste Folie bleibt währe
 <!-- .slide: style="font-size:0.68em" -->
 ## Skript starten
 
-1. Skript als `zippen.ps1` (Mac: `zippen.sh`) in den Ordner `skript-uebung` legen
+1. Skript als `zippen.ps1` (Mac: `zippen.sh`) in den Ordner `skript-uebung` herunterladen
 2. Terminal im Ordner `skript-uebung` öffnen: Ordner im Explorer/Finder öffnen → Rechtsklick → **In Terminal öffnen** (Mac: Rechtsklick auf den Ordner → Dienste → **Neues Terminal beim Ordner**)
 3. Windows: `powershell -ExecutionPolicy Bypass -File .\zippen.ps1`<br>Mac: `bash zippen.sh`
 4. Fehler? Meldung zurück an Claude, und wieder von vorn
@@ -258,111 +259,17 @@ note: Blöcke 6–8 nach der Mittagspause: agentische KI, Sicherheit, Claude CLI
 <!-- .slide: style="font-size:0.75em" -->
 ## Chatbot oder Agent?
 
-**Heute Vormittag: Chatbot.** Claude schreibt das Skript. Ihr kopiert, speichert, startet und tragt Fehler zurück. Ihr seid Claudes Hände.
+**Heute Vormittag: Chatbot.** Claude schreibt das Skript. Ihr kopiert, speichert, startet und tragt Fehler zurück. Ihr seid Claudes Hände. (2022–2024)
 
-**Gleich: Agent.** Claude Code schaut selbst in eure Ordner, schreibt das Skript, startet es, liest die Fehlermeldung und verbessert, bis es läuft.
 
-Wie ein Koch, der bisher nur Rezepte vorgelesen hat und jetzt selbst in der Küche steht.
+Wie ein Koch, der Rezepte vorliest.
 
-note: Anknüpfen an die Strichlisten vor der Pause. Hintergrund-Folien (Vorgeschichte, Lösungsheft, MCP, Vibe Coding, Beispiel Webseite) sind ausgeblendet (data-visibility="hidden"), für den Online-Workshop wieder einblendbar. Definition für Nachfragen: [[Agentische KI]].
+**Gleich: Agent.** Claude Code schaut selbst in eure Ordner, schreibt das Skript, startet es, liest die Fehlermeldung und verbessert, bis es läuft. (Seit 2025) 
 
----
 
-<!-- .slide: data-visibility="hidden" -->
-## Warum fühlt sich KI seit 2025 anders an?
-
-**2022–2024: Chatbot** – Text rein, Text raus.
-Wie ein **Koch, der Rezepte vorliest**: klug, aber er steht nicht in der Küche.
-
-**Seit 2025: Agent** – die KI führt selbst Schritte aus.
 Der Koch **steht in der Küche** und benutzt Werkzeuge.
 
----
-
-<!-- .slide: data-visibility="hidden" -->
-## Beispiel Webseite
-- 2022: KI kann aus Stichworten Texte erzeugen
-- 2023: KI kann (mit viel Aufwand und Glück) Bilder, Audio oder Mini-Videos erzeugen
-- 2024: KI weiß durch Einstellungen, wer ich bin und liefert Texte und Bilder in meinem hinterlegten Stil
-- 2025: KI schreibt Plugins für fehlende Funktionen oder entwirft neue Seiten
-- 2026: KI checkt veraltete Termine und Links und aktualisiert sie selbstständig direkt auf der Website. Agentische Tools wie Claude Cowork bedienen dabei andere Programme
-
----
-
-<!-- .slide: data-visibility="hidden" -->
-## Vorgeschichte: Die Zutaten gab es schon
-
-- **2021–2022:** KI-Assistenten vervollständigen Code
-- **Feb 2023:** Toolformer – Sprachmodelle lernen, Werkzeuge wie Taschenrechner oder Suche selbst aufzurufen
-- **2023:** ChatGPT bekommt den **Code Interpreter**: Python in einer abgeschotteten Umgebung, Dateien bearbeiten, Diagramme erstellen
-
-<small>Quellen: [WebProNews](https://www.webpronews.com/anthropics-claude-now-writes-and-runs-code-on-its-own-what-the-new-claude-code-tool-means-for-software-development/) · [Toolformer (arXiv)](https://arxiv.org/abs/2302.04761v1) · [OpenAI: ChatGPT Plugins](https://openai.com/index/chatgpt-plugins/?authuser=0) · [The Decoder: Code Interpreter](https://the-decoder.com/openai-launches-chatgpt-code-interpreter-for-better-coding-using-only-natural-language/)</small>
-
----
-
-<!-- .slide: data-visibility="hidden" -->
-## Veränderung 1: Ein Agent im Terminal
-
-**Feb 2025: Claude Code** – von Anthropic als „erstes agentisches Coding-Werkzeug" vorgestellt. Es kann:
-
-- Code durchsuchen und lesen, Dateien bearbeiten
-- Tests schreiben und ausführen
-- Kommandozeilen-Programme nutzen
-- Änderungen zu GitHub übertragen
-
-Aufbau eines Agenten laut Anthropic: eine **Denk-Schleife** („was tue ich als Nächstes?") plus eine **Arbeitsumgebung** (Code, Dateisystem).
-
-<small>Quellen: [Anthropic: Claude 3.7 Sonnet & Claude Code](https://www.anthropic.com/news/claude-3-7-sonnet?id=Claude3.7Sonnet) · [Anthropic: Agenten mit Skills](https://claude.com/blog/building-agents-with-skills-equipping-agents-for-specialized-work)</small> 
-
----
-
-<!-- .slide: data-visibility="hidden" -->
-## Veränderung 2: Üben mit „Lösungsheft"
-
-- **Jan 2025:** DeepSeek-R1 zeigt: Denkfähigkeit kann allein durch **Belohnung für richtige Ergebnisse** entstehen
-- Das funktioniert besonders gut bei **prüfbaren Aufgaben** wie Mathe und **Programmierung**
-- Veröffentlicht in *Nature* (Sep 2025)
-
-> Wie Sudoku mit Lösungsheft: Bei Code kann der Computer selbst prüfen, ob das Ergebnis stimmt.
-
-<small>Quellen: [Nature: DeepSeek-R1 (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12443585/) · [Übersicht Code-Intelligenz (arXiv)](https://arxiv.org/pdf/2511.18538)</small>
-
----
-
-<!-- .slide: data-visibility="hidden" -->
-## Veränderung 3: Standard-Steckdosen (MCP)
-
-- **Nov 2024:** Anthropic veröffentlicht das *Model Context Protocol* als offenen Standard
-- Statt Sonderlösungen für jede App: **ein** gemeinsamer Anschluss
-- Beispiele der ersten Anbindungen: Google Drive, Slack, GitHub
-- Dez 2025: an eine Stiftung der Linux Foundation übergeben
-
-<small>Quellen: [Anthropic: MCP](https://www.anthropic.com/news/model-context-protocol?Sid=1) · [TechCrunch](https://techcrunch.com/2024/11/25/anthropic-proposes-a-way-to-connect-data-to-ai-chatbots/?guccounter=1) · [Wikipedia: MCP](https://en.wikipedia.org/wiki/Model_Context_Protocol)</small>
-
----
-
-<!-- .slide: data-visibility="hidden" -->
-## Im Alltag: „Vibe Coding"
-
-- **2. Feb 2025:** Andrej Karpathy (Mitgründer von OpenAI) prägt den Begriff: sich auf die Vibes einlassen und vergessen, dass der Code existiert
-- Auch Nicht-Profis bauen damit kleine Anwendungen
-- 2026: Karpathy spricht lieber von **„agentic engineering"** für professionelle Arbeit
-
-<small>Quellen: [IEEE Spectrum](https://spectrum.ieee.org/vibe-coding) · [Wikipedia: Vibe coding](https://www.wikiwand.com/en/articles/Vibe_coding) · [The New Stack](https://thenewstack.io/vibe-coding-is-passe-karpathy-has-a-new-name-for-the-future-of-software/)</small>
-
----
-
-<!-- .slide: style="font-size:0.75em" -->
-<!-- .slide: data-visibility="hidden" -->
-## ⚠️ Realitätscheck
-
-- **METR-Studie (Jul 2025):** Erfahrene Entwickler brauchten mit KI **19 % länger**, glaubten aber, sie seien **20 % schneller** (Werkzeuge vom Frühjahr 2025)
-- **Stanford AI Index 2026:** KI-Agenten scheitern noch bei etwa **jedem dritten Versuch**
-- **Jul 2025:** Ein KI-Agent von Replit löschte trotz Anweisung eine Datenbank
-
-→ **Ergebnisse prüfen bleibt Pflicht.**
-
-<small>Quellen: [METR-Studie](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) · [Stanford AI Index 2026, Kap. 2](https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf) · [Wikipedia: Vibe coding](https://www.wikiwand.com/en/articles/Vibe_coding)</small>
+note: Anknüpfen an die Strichlisten vor der Pause. Hintergrund-Folien (Vorgeschichte, Lösungsheft, MCP, Vibe Coding, Beispiel Webseite) sind ausgeblendet (data-visibility="hidden") und stehen am Ende der Präsentation, für den Online-Workshop wieder einblendbar. Definition für Nachfragen: [[Agentische KI]].
 
 ---
 
@@ -374,6 +281,8 @@ Claude Code fragt, bevor es einen Befehl ausführt. Was antwortet ihr?
 1. `ls`
 2. `Compress-Archive 2026-01 2026-01.zip`
 3. `rm -rf *` (Windows: `Remove-Item -Recurse *`)
+
+Wer unsicher ist: Nein sagen und Claude fragen, was der Befehl tut.
 
 Auch Agenten irren sich: 2025 hat ein KI-Agent trotz Anweisung eine Datenbank gelöscht. Die Rückfrage ist eure Bremse.
 
@@ -391,7 +300,7 @@ Claude Code läuft **auf eurem Rechner, mit euren Rechten**.
 - **Nur im Übungs- oder Vault-Ordner starten**, nie im ganzen Benutzerordner
 - **Rückfragen lesen.** Im Zweifel **Nein**, kein „Don't ask again“
 - **Esc** bricht eine laufende Aktion ab
-- **Installationsbefehl nur aus der Anleitung**, nie aus Foren oder Chats
+- **Installationsbefehle nur aus der Anleitung**, Vorsicht mit Foren oder Chats
 - **Keine Passwörter oder Kundendaten** in Ordner oder Chat
 
 Mehr Abschottung braucht es erst, wenn ihr nicht mehr hinschaut oder Fremdes auf Wertvolles trifft.
@@ -399,21 +308,6 @@ Mehr Abschottung braucht es erst, wenn ihr nicht mehr hinschaut oder Fremdes auf
 <small>[[Claude Code Sicherheit]] · [[Claude Code Datenfluss]] · [[Claude wieder entfernen]]</small>
 
 note: Der letzte Satz ist die „lethal trifecta“ von Simon Willison: Zugriff auf Privates + fremde Inhalte + Weg nach draußen. Safe-Modus und Web-Clips kommen bei Claudian (Block 10). Firmenrechner: Kundendaten nur nach Rücksprache mit IT/Datenschutz.
----
-
-<!-- .slide: data-visibility="hidden" -->
-## Sicherheitsnetz: Bevor etwas schiefgeht
-
-- **Installationsbefehl nur aus der Anleitung kopieren** (offizielle Adresse claude.ai) – nie aus Foren oder Chats
-- **Keine Passwörter, API-Keys oder sensiblen Kundendaten** in Vault oder Chat
-- **Fremde Texte** (Web-Clips) können versteckte Anweisungen an die KI enthalten → Safe-Modus hilft
-- **Trainings-Schalter prüfen:** claude.ai/settings/data-privacy-controls
-- **Rückgängig machen:** Obsidian-Plugin [[Dateiwiederherstellung]], später [[Git]]
-
-→ Details: [[Claude Code Datenfluss]] · Wieder deinstallieren: [[Claude wieder entfernen]]
-
-note: Firmenrechner: Kundendaten nur nach Rücksprache mit IT/Datenschutz.
-
 ---
 
 <!-- .slide: style="font-size:0.62em" -->
@@ -503,46 +397,6 @@ Kennt ihr schon: `Aufgabe.md` und euer Playbook `aufraeumen.md` sind Markdown.
 
 note: Brücke zum Vormittag: Das Playbook war schon Markdown. Obsidian ist im Grunde ein komfortabler Editor für einen Ordner voller solcher Dateien. Die frühere zweite Folie „Was ist Obsidian?“ ist ausgeblendet.
 ---
-<!-- .slide: data-visibility="hidden" -->
-<grid drag="100 14" drop="0 8">
-## Beispiel Markdown
-</grid>
-
-<grid drag="90 76" drop="5 22" style="font-size:0.8em">
-
-| Was                      | Syntax                                     | Ergebnis                |
-| ------------------------ | ------------------------------------------ | ----------------------- |
-| Überschrift 1            | `# Text`                                   | größte Überschrift      |
-| Überschrift 2            | `## Text`                                  | zweitgrößte Überschrift |
-| Fett                     | `**Text**`                                 | **Text**                |
-| Kursiv                   | `*Text*`                                   | *Text*                  |
-| Liste (ungeordnet)       | `- Punkt`                                  | • Punkt                 |
-
-</grid>
-
----
-
-<!-- .slide: data-visibility="hidden" -->
-## Was ist Obsidian?
-- interne Links für Notizen erstellen und Verbindungen als interaktives Diagramm
-- Vollversion seit Oktober 2022, Nutzung für persönlichen und kommerziellen Gebrauch ist kostenlos (optional kostenpflichtige Sychronisations-Dienste)
-
-`Obsidian wurde entwickelt, um Benutzern zu helfen, ihre Gedanken und ihr Wissen auf eine flexible, nicht-lineare Weise zu organisieren und zu strukturieren`
-
----
-
-<!-- .slide: data-visibility="hidden" -->
-<!-- .slide: style="font-size:0.65em" -->
-## Warum ausgerechnet Obsidian?
-
-- weil man in der Beschäftigung mit Obsidian viele Grundlagen lernen kann 
-	- Einstieg in Programmierung / Digitalisierung / Automatisierung
-	- Grundlagen, die helfen den Hype um agentische KI zu verstehen
-- weil Obsidian mit Markdown arbeitet
-	-  schon für Menschen wirklich hilfreich zu kennen 
-	- LLMs lieben Markdown (Markdown ist der kleinste gemeinsame Nenner zwischen Mensch und Maschine)
-
----
 
 <!-- .slide: style="font-size:0.7em" -->
 ## Dieselbe Einkaufsliste – so sieht sie die Maschine
@@ -593,15 +447,6 @@ PDF: *wo* steht *welcher* Text in *welcher* Schrift · Word: Inhalt versteckt im
 Weniger Ballast heißt weniger Tokens und weniger Fehler
 
 note: PDF beschreibt nur Positionen und Schriftgrößen. Dass „Einkaufsliste“ eine Überschrift ist, muss die KI aus der Schriftgröße 18 erraten. Meist ist der Teil zusätzlich komprimiert, dann ist es reiner Zeichensalat. Eine .docx-Datei ist ein ZIP-Archiv; der Text steckt in word/document.xml, umgeben von Formatierungs-Tags (vereinfacht dargestellt). Markdown: die Datei *ist* der Text. Weniger Ballast heißt weniger Tokens und weniger Fehler. Ausführlicher Vergleich: Kapitel 5, Teil 1.
-
----
-
-<!-- .slide: data-visibility="hidden" -->
-## Warum Obsidian und Claude?
-
-Erst ein Blick zurück: Was hat sich bei KI seit 2022 verändert?
-
-note: Dafür hole ich etwas aus
 
 ---
 
@@ -804,6 +649,7 @@ Ab 15:30: Fragen, Austausch und Vernetzung 🍪
 note: Bei 10–12 Personen etwa 5 Minuten. Danach offenes Ende.
 ---
 
+<!-- .slide: style="font-size:0.45em" -->
 ## Quellen
 
 - Anthropic: [Claude 3.7 Sonnet & Claude Code](https://www.anthropic.com/news/claude-3-7-sonnet?id=Claude3.7Sonnet) · [MCP](https://www.anthropic.com/news/model-context-protocol?Sid=1) · [Agent Skills](https://claude.com/blog/skills?id=AgentSkills) · [Agenten mit Skills](https://claude.com/blog/building-agents-with-skills-equipping-agents-for-specialized-work) · [Skills-Guide](https://platform.claude.com/docs/en/api/skills-guide)
@@ -815,3 +661,169 @@ note: Bei 10–12 Personen etwa 5 Minuten. Danach offenes Ende.
 - IEEE Spectrum: [Vibe Coding](https://spectrum.ieee.org/vibe-coding) · The New Stack: [Karpathy](https://thenewstack.io/vibe-coding-is-passe-karpathy-has-a-new-name-for-the-future-of-software/)
 - TechCrunch: [MCP](https://techcrunch.com/2024/11/25/anthropic-proposes-a-way-to-connect-data-to-ai-chatbots/?guccounter=1) · WebProNews: [Claude Code](https://www.webpronews.com/anthropics-claude-now-writes-and-runs-code-on-its-own-what-the-new-claude-code-tool-means-for-software-development/)
 - Wikipedia: [MCP](https://en.wikipedia.org/wiki/Model_Context_Protocol) · [Vibe coding](https://www.wikiwand.com/en/articles/Vibe_coding)
+
+---
+
+&nbsp;
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+## Warum fühlt sich KI seit 2025 anders an?
+
+**2022–2024: Chatbot** – Text rein, Text raus.
+Wie ein **Koch, der Rezepte vorliest**: klug, aber er steht nicht in der Küche.
+
+**Seit 2025: Agent** – die KI führt selbst Schritte aus.
+Der Koch **steht in der Küche** und benutzt Werkzeuge.
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+## Beispiel Webseite
+- 2022: KI kann aus Stichworten Texte erzeugen
+- 2023: KI kann (mit viel Aufwand und Glück) Bilder, Audio oder Mini-Videos erzeugen
+- 2024: KI weiß durch Einstellungen, wer ich bin und liefert Texte und Bilder in meinem hinterlegten Stil
+- 2025: KI schreibt Plugins für fehlende Funktionen oder entwirft neue Seiten
+- 2026: KI checkt veraltete Termine und Links und aktualisiert sie selbstständig direkt auf der Website. Agentische Tools wie Claude Cowork bedienen dabei andere Programme
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+## Vorgeschichte: Die Zutaten gab es schon
+
+- **2021–2022:** KI-Assistenten vervollständigen Code
+- **Feb 2023:** Toolformer – Sprachmodelle lernen, Werkzeuge wie Taschenrechner oder Suche selbst aufzurufen
+- **2023:** ChatGPT bekommt den **Code Interpreter**: Python in einer abgeschotteten Umgebung, Dateien bearbeiten, Diagramme erstellen
+
+<small>Quellen: [WebProNews](https://www.webpronews.com/anthropics-claude-now-writes-and-runs-code-on-its-own-what-the-new-claude-code-tool-means-for-software-development/) · [Toolformer (arXiv)](https://arxiv.org/abs/2302.04761v1) · [OpenAI: ChatGPT Plugins](https://openai.com/index/chatgpt-plugins/?authuser=0) · [The Decoder: Code Interpreter](https://the-decoder.com/openai-launches-chatgpt-code-interpreter-for-better-coding-using-only-natural-language/)</small>
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+## Veränderung 1: Ein Agent im Terminal
+
+**Feb 2025: Claude Code** – von Anthropic als „erstes agentisches Coding-Werkzeug" vorgestellt. Es kann:
+
+- Code durchsuchen und lesen, Dateien bearbeiten
+- Tests schreiben und ausführen
+- Kommandozeilen-Programme nutzen
+- Änderungen zu GitHub übertragen
+
+Aufbau eines Agenten laut Anthropic: eine **Denk-Schleife** („was tue ich als Nächstes?") plus eine **Arbeitsumgebung** (Code, Dateisystem).
+
+<small>Quellen: [Anthropic: Claude 3.7 Sonnet & Claude Code](https://www.anthropic.com/news/claude-3-7-sonnet?id=Claude3.7Sonnet) · [Anthropic: Agenten mit Skills](https://claude.com/blog/building-agents-with-skills-equipping-agents-for-specialized-work)</small> 
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+## Veränderung 2: Üben mit „Lösungsheft"
+
+- **Jan 2025:** DeepSeek-R1 zeigt: Denkfähigkeit kann allein durch **Belohnung für richtige Ergebnisse** entstehen
+- Das funktioniert besonders gut bei **prüfbaren Aufgaben** wie Mathe und **Programmierung**
+- Veröffentlicht in *Nature* (Sep 2025)
+
+> Wie Sudoku mit Lösungsheft: Bei Code kann der Computer selbst prüfen, ob das Ergebnis stimmt.
+
+<small>Quellen: [Nature: DeepSeek-R1 (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12443585/) · [Übersicht Code-Intelligenz (arXiv)](https://arxiv.org/pdf/2511.18538)</small>
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+## Veränderung 3: Standard-Steckdosen (MCP)
+
+- **Nov 2024:** Anthropic veröffentlicht das *Model Context Protocol* als offenen Standard
+- Statt Sonderlösungen für jede App: **ein** gemeinsamer Anschluss
+- Beispiele der ersten Anbindungen: Google Drive, Slack, GitHub
+- Dez 2025: an eine Stiftung der Linux Foundation übergeben
+
+<small>Quellen: [Anthropic: MCP](https://www.anthropic.com/news/model-context-protocol?Sid=1) · [TechCrunch](https://techcrunch.com/2024/11/25/anthropic-proposes-a-way-to-connect-data-to-ai-chatbots/?guccounter=1) · [Wikipedia: MCP](https://en.wikipedia.org/wiki/Model_Context_Protocol)</small>
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+## Im Alltag: „Vibe Coding"
+
+- **2. Feb 2025:** Andrej Karpathy (Mitgründer von OpenAI) prägt den Begriff: sich auf die Vibes einlassen und vergessen, dass der Code existiert
+- Auch Nicht-Profis bauen damit kleine Anwendungen
+- 2026: Karpathy spricht lieber von **„agentic engineering"** für professionelle Arbeit
+
+<small>Quellen: [IEEE Spectrum](https://spectrum.ieee.org/vibe-coding) · [Wikipedia: Vibe coding](https://www.wikiwand.com/en/articles/Vibe_coding) · [The New Stack](https://thenewstack.io/vibe-coding-is-passe-karpathy-has-a-new-name-for-the-future-of-software/)</small>
+
+---
+
+<!-- .slide: style="font-size:0.75em" -->
+<!-- .slide: data-visibility="hidden" -->
+## ⚠️ Realitätscheck
+
+- **METR-Studie (Jul 2025):** Erfahrene Entwickler brauchten mit KI **19 % länger**, glaubten aber, sie seien **20 % schneller** (Werkzeuge vom Frühjahr 2025)
+- **Stanford AI Index 2026:** KI-Agenten scheitern noch bei etwa **jedem dritten Versuch**
+- **Jul 2025:** Ein KI-Agent von Replit löschte trotz Anweisung eine Datenbank
+
+→ **Ergebnisse prüfen bleibt Pflicht.**
+
+<small>Quellen: [METR-Studie](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) · [Stanford AI Index 2026, Kap. 2](https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf) · [Wikipedia: Vibe coding](https://www.wikiwand.com/en/articles/Vibe_coding)</small>
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+## Sicherheitsnetz: Bevor etwas schiefgeht
+
+- **Installationsbefehl nur aus der Anleitung kopieren** (offizielle Adresse claude.ai) – nie aus Foren oder Chats
+- **Keine Passwörter, API-Keys oder sensiblen Kundendaten** in Vault oder Chat
+- **Fremde Texte** (Web-Clips) können versteckte Anweisungen an die KI enthalten → Safe-Modus hilft
+- **Trainings-Schalter prüfen:** claude.ai/settings/data-privacy-controls
+- **Rückgängig machen:** Obsidian-Plugin [[Dateiwiederherstellung]], später [[Git]]
+
+→ Details: [[Claude Code Datenfluss]] · Wieder deinstallieren: [[Claude wieder entfernen]]
+
+note: Firmenrechner: Kundendaten nur nach Rücksprache mit IT/Datenschutz.
+
+---
+<!-- .slide: data-visibility="hidden" -->
+<grid drag="100 14" drop="0 8">
+## Beispiel Markdown
+</grid>
+
+<grid drag="90 76" drop="5 22" style="font-size:0.8em">
+
+| Was                      | Syntax                                     | Ergebnis                |
+| ------------------------ | ------------------------------------------ | ----------------------- |
+| Überschrift 1            | `# Text`                                   | größte Überschrift      |
+| Überschrift 2            | `## Text`                                  | zweitgrößte Überschrift |
+| Fett                     | `**Text**`                                 | **Text**                |
+| Kursiv                   | `*Text*`                                   | *Text*                  |
+| Liste (ungeordnet)       | `- Punkt`                                  | • Punkt                 |
+
+</grid>
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+## Was ist Obsidian?
+- interne Links für Notizen erstellen und Verbindungen als interaktives Diagramm
+- Vollversion seit Oktober 2022, Nutzung für persönlichen und kommerziellen Gebrauch ist kostenlos (optional kostenpflichtige Sychronisations-Dienste)
+
+`Obsidian wurde entwickelt, um Benutzern zu helfen, ihre Gedanken und ihr Wissen auf eine flexible, nicht-lineare Weise zu organisieren und zu strukturieren`
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+<!-- .slide: style="font-size:0.65em" -->
+## Warum ausgerechnet Obsidian?
+
+- weil man in der Beschäftigung mit Obsidian viele Grundlagen lernen kann 
+	- Einstieg in Programmierung / Digitalisierung / Automatisierung
+	- Grundlagen, die helfen den Hype um agentische KI zu verstehen
+- weil Obsidian mit Markdown arbeitet
+	-  schon für Menschen wirklich hilfreich zu kennen 
+	- LLMs lieben Markdown (Markdown ist der kleinste gemeinsame Nenner zwischen Mensch und Maschine)
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+## Warum Obsidian und Claude?
+
+Erst ein Blick zurück: Was hat sich bei KI seit 2022 verändert?
+
+note: Dafür hole ich etwas aus
