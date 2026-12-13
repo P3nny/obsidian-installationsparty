@@ -55,14 +55,17 @@ note: .
 
 ---
 
+<!-- .slide: style="font-size:0.8em" -->
 ## Los geht's: claude.ai öffnen
 
 Claude **Free oder Pro**: Für den Vormittag reicht beides.
 Falls noch kein Konto: Jetzt eines machen.
 
+<small>Ab Mittag arbeitet Claude auf eurem Rechner. Dafür braucht es Pro/Max oder einen Workshop-Key.</small>
+
 <p style="font-size:1.6em; margin-top:1em;"><strong>https://claude.ai/new</strong></p>
 
-note: Wer noch kein Konto hat, legt es jetzt an. Zeige ich im Browser.
+note: Wer noch kein Konto hat, legt es jetzt an. Zeige ich im Browser. Handzeichen: Wer hat Pro/Max? Wer nicht, bekommt mittags einen Workshop-Key oder einen der 5 Plätze im Browser (Weg 2). Jetzt schon notieren, wer was braucht.
 
 ---
 
@@ -149,11 +152,14 @@ note:
 
 ---
 
+<!-- .slide: style="font-size:0.8em" -->
 ## Code als Universalwerkzeug
 
-**Artefakte**: Claude erstellt **Excel-, PowerPoint-, Word- und PDF-Dateien oder HTML-Webseiten und Anwendungen**. Dafür schreibt Claude sich im Hintergrund das passende Programm und führt es in einer geschützten Umgebung aus (Code-Execution-Tool).
+Claude kann nicht nur Text: Es baut euch **Excel-, PowerPoint-, Word- und PDF-Dateien** und Webseiten wie eure Steckbriefe. Diese Ergebnisse heißen **Artefakte**.
 
-<small>Quellen: [Anthropic: Agent Skills](https://claude.com/blog/skills?id=AgentSkills) · [Claude Docs: Skills-Guide](https://platform.claude.com/docs/en/api/skills-guide)</small>
+Der Trick: Claude schreibt sich im Hintergrund ein kleines Programm, das die Datei baut, und führt es in einer abgeschotteten Umgebung aus.
+
+note: Quellen: Anthropic, Agent Skills (claude.com/blog/skills) und Claude Docs, Skills-Guide (platform.claude.com/docs/en/api/skills-guide). Das „kleine Programm“ ist der rote Faden: Nach der Tabellen-Übung lassen wir Claude selbst ein Programm schreiben.
 
 ---
 
@@ -347,6 +353,7 @@ Aufbau eines Agenten laut Anthropic: eine **Denk-Schleife** („was tue ich als 
 ---
 
 <!-- .slide: style="font-size:0.75em" -->
+<!-- .slide: data-visibility="hidden" -->
 ## ⚠️ Realitätscheck
 
 - **METR-Studie (Jul 2025):** Erfahrene Entwickler brauchten mit KI **19 % länger**, glaubten aber, sie seien **20 % schneller** (Werkzeuge vom Frühjahr 2025)
@@ -359,17 +366,20 @@ Aufbau eines Agenten laut Anthropic: eine **Denk-Schleife** („was tue ich als 
 
 ---
 
+<!-- .slide: style="font-size:0.68em" -->
 ## Erlauben oder nicht?
 
 Claude Code fragt, bevor es einen Befehl ausführt. Was antwortet ihr?
 
 1. `ls`
 2. `Compress-Archive 2026-01 2026-01.zip`
-3. `rm -rf *`
+3. `rm -rf *` (Windows: `Remove-Item -Recurse *`)
+
+Auch Agenten irren sich: 2025 hat ein KI-Agent trotz Anweisung eine Datenbank gelöscht. Die Rückfrage ist eure Bremse.
 
 <small>Mehr Beispiele für Wartezeiten: `kommandozeile-interaktiv.html`, Abschnitt 6 „Befehle einschätzen“</small>
 
-note: Per Handzeichen abstimmen. (1) liest nur, ja. (2) legt eine ZIP-Datei im Übungsordner an, ja, genau das wollen wir nachher. (3) löscht alles im aktuellen Ordner ohne Rückfrage: Nein! Wer unsicher ist: Nein sagen und Claude fragen, was der Befehl tut.
+note: Per Handzeichen abstimmen. Windows-Rechner ohne Git Bash zeigen PowerShell-Befehle, darum steht Remove-Item daneben. Datenbank-Beispiel: Replit, Juli 2025 (Realitätscheck-Folie ist ausgeblendet). (1) liest nur, ja. (2) legt eine ZIP-Datei im Übungsordner an, ja, genau das wollen wir nachher. (3) löscht alles im aktuellen Ordner ohne Rückfrage: Nein! Wer unsicher ist: Nein sagen und Claude fragen, was der Befehl tut.
 
 ---
 
@@ -388,7 +398,7 @@ Mehr Abschottung braucht es erst, wenn ihr nicht mehr hinschaut oder Fremdes auf
 
 <small>[[Claude Code Sicherheit]] · [[Claude Code Datenfluss]] · [[Claude wieder entfernen]]</small>
 
-note: Bezug Realitätscheck: Der Replit-Agent hat trotz Anweisung eine Datenbank gelöscht, Rückfragen sind die Bremse. Der letzte Satz ist die „lethal trifecta“ von Simon Willison: Zugriff auf Privates + fremde Inhalte + Weg nach draußen. Safe-Modus und Web-Clips kommen bei Claudian (Block 10). Firmenrechner: Kundendaten nur nach Rücksprache mit IT/Datenschutz.
+note: Der letzte Satz ist die „lethal trifecta“ von Simon Willison: Zugriff auf Privates + fremde Inhalte + Weg nach draußen. Safe-Modus und Web-Clips kommen bei Claudian (Block 10). Firmenrechner: Kundendaten nur nach Rücksprache mit IT/Datenschutz.
 ---
 
 <!-- .slide: data-visibility="hidden" -->
@@ -493,6 +503,7 @@ Kennt ihr schon: `Aufgabe.md` und euer Playbook `aufraeumen.md` sind Markdown.
 
 note: Brücke zum Vormittag: Das Playbook war schon Markdown. Obsidian ist im Grunde ein komfortabler Editor für einen Ordner voller solcher Dateien. Die frühere zweite Folie „Was ist Obsidian?“ ist ausgeblendet.
 ---
+<!-- .slide: data-visibility="hidden" -->
 <grid drag="100 14" drop="0 8">
 ## Beispiel Markdown
 </grid>
@@ -520,6 +531,7 @@ note: Brücke zum Vormittag: Das Playbook war schon Markdown. Obsidian ist im Gr
 
 ---
 
+<!-- .slide: data-visibility="hidden" -->
 <!-- .slide: style="font-size:0.65em" -->
 ## Warum ausgerechnet Obsidian?
 
@@ -601,7 +613,7 @@ Ein Agent braucht eine **Arbeitsumgebung**. Ein Vault ist genau das:
 <split left="3" right="1" gap="2">
 
 - **ein normaler Ordner** mit Textdateien → Claude Code kann ihn lesen und bearbeiten, ohne Schnittstelle
-- **Markdown** → Mensch und KI lesen dieselbe Datei, ohne Umwandlung
+- **Markdown** → Mensch und KI lesen dieselbe Datei, ohne Umwandlung. LLMs lieben Markdown
 - **Links, Frontmatter, Ordner** → Struktur, an der sich die KI orientiert
 - **lokal und offen** → kein Anbieter-Lock-in, Claude ist austauschbar, die Notizen bleiben
 
@@ -637,6 +649,26 @@ note: Lotos-Beispiel = Kapitel 5, Teil 1, Übung 1. Ohne Vault: generische Antwo
 
 ---
 
+<grid drag="100 14" drop="0 8">
+## Drei Wege zu Claude
+</grid>
+
+<grid drag="90 70" drop="5 26" style="font-size:0.7em">
+
+| | Wo? | Was braucht ihr? |
+|---|---|---|
+| **claude.ai** | im Browser, Chat und Artefakte | Free reicht |
+| **Claude Code** | im Terminal, arbeitet in einem Ordner | Pro/Max oder Key |
+| **Claudian** | in Obsidian, arbeitet im Vault | Claude Code im Hintergrund |
+
+Dahinter steckt jedes Mal dasselbe Modell. Der Unterschied: Wo darf Claude arbeiten?
+
+</grid>
+
+note: Für Einsteigerinnen die größte Verwechslungsgefahr des Tages. Claudians „Safe“-Modus = die Rückfragen, die ihr mittags in Claude Code gesehen habt.
+
+---
+
 <!-- .slide: style="font-size:0.75em" -->
 ## Claudian: Claude in Obsidian
 
@@ -665,7 +697,7 @@ note: Schalter unten rechts im Claudian-Chatfenster. Voraussetzung: Pro/Max-Abo 
 
 Kurs: **obsidian-installationsparty.netlify.app**
 
-1. Schritte **A2 und A3**: Obsidian installieren, den Workshop-Ordner vom Vormittag als Vault öffnen
+1. Schritte **A2 und A3**: Obsidian installieren, den Workshop-Ordner vom Vormittag als Vault öffnen: den Ordner, in dem `01-claude-im-browser` liegt
 2. Schritt **B7**: Claudian installieren und gleich auf **Safe** stellen
 
 </div>
@@ -693,7 +725,8 @@ note: Workshop-Key-Nutzerinnen: in B7 „Mit Workshop-Key“ aufklappen (Claudia
 2. `notizen/Agentische KI` öffnen, einen Link anklicken
 3. **Graph-Ansicht**: Strg + G (Mac: Cmd + G)
 4. **Rückverweise** in der rechten Seitenleiste: Wer verlinkt auf diese Notiz?
-5. Claudian öffnen (Symbol in der linken Leiste) und fragen: „Was steht in diesem Vault?“
+5. Oben in der Notiz stehen **Eigenschaften**, z. B. `type: Konzept`. Das nennt sich **Frontmatter**: Steckbrief-Daten für die Notiz
+6. Claudian öffnen (Symbol in der linken Leiste) und fragen: „Was steht in diesem Vault?“
 
 ⏱ 10 Minuten
 

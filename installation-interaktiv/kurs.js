@@ -93,7 +93,7 @@ const STEPS = [
   { id: "A3", part: "Teil A · Obsidian", title: "Vault in Obsidian öffnen", body: () => `
     <ol>
       <li>Im Startdialog <b>nicht</b> auf „Schnellstart“, sondern auf <b>„Ordner als Vault öffnen“</b>.</li>
-      <li>Den entpackten Ordner aus Schritt A1 auswählen.</li>
+      <li>Den entpackten Ordner aus Schritt A1 auswählen: den, in dem <code>01-claude-im-browser</code> liegt. Unter Windows steckt er oft noch einmal in einem gleichnamigen Ordner.</li>
       <li>Links siehst du jetzt die Kapitel-Ordner.</li>
     </ol>
     <img src="${IMG}vault.png" alt="Obsidian mit geöffnetem Workshop-Vault">
