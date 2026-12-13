@@ -700,6 +700,36 @@ note: Workshop-Key-Nutzerinnen: in B7 „Mit Workshop-Key“ aufklappen (Claudia
 note: Live am Beamer vormachen, alle machen mit. Bei 5 prüfen, ob der Schalter auf Safe steht. Ab hier Block 11: Kapitel 5, Teil 1.
 ---
 
+<!-- .slide: style="font-size:0.75em" -->
+## Fragt euren Vault
+
+**1.** In Claudian: *„Wann könnte ich mit Frau Sarnowski einen Termin für den Kickoff von Phase 2 machen?“*<br>
+Nennt die Antwort einen Zeitraum **und** begründet ihn? Die Antwort steht in keiner Notiz allein.
+
+**2.** Dieselbe Frage an Claudian **und** an claude.ai im Browser: *„Was weißt du über das Kundenprojekt Lotos?“*
+
+**Schneller fertig?** Notiz mit eurem Eindruck vom Workshop anlegen und Claudian danach fragen.
+
+⏱ 15 Minuten
+
+note: Details: 05-ki-second-brain/1-plugin-setup-und-chat.md. Übung 1 braucht Kundenprojekt-Lotos.md und Arbeitspräferenzen.md (keine Termine vor 10 Uhr, freitags keine Workshops). Übung 3: claude.ai kennt Lotos nicht, das Projekt ist erfunden. Bonus = Übung 2 „Live-Wachstum“: Das Gedächtnis wächst ohne Training mit.
+
+---
+
+<!-- .slide: style="font-size:0.7em" -->
+## Aus roh wird Wissen
+
+`notizen/Rohnotiz-Telefonat-Lotos.md` öffnen, dann die Graph-Ansicht: ein einsamer Punkt. In Claudian nacheinander:
+
+1. *„Ergänze in Rohnotiz-Telefonat-Lotos.md ein Frontmatter mit type und status, passend zum Inhalt. Lass den Text unverändert.“*
+2. *„Welche bestehenden Notizen im Vault passen inhaltlich dazu? Setz passende Links im Text.“*
+3. *„Diese Notiz enthält zwei verschiedene Gedanken. Trenn sie in zwei Notizen und verlinke sie miteinander.“*
+
+Graph-Ansicht nochmal öffnen: Der Punkt hängt jetzt am Netz. ⏱ 15 Minuten
+
+note: Details: 05-ki-second-brain/2-wissen-reinholen.md und 3-verdichten-und-wiederfinden.md. Safe-Modus: Claudian fragt vor jeder Änderung, das ist gewollt. Bei 2 sollte es Kundenprojekt-Lotos und Arbeitspräferenzen finden. Bei 3: Die Angebots-Idee hat mit dem Telefonat nichts zu tun. Das ist Luhmanns Prinzip, ein Gedanke pro Notiz, nur automatisiert.
+---
+
 ## Quellen
 
 - Anthropic: [Claude 3.7 Sonnet & Claude Code](https://www.anthropic.com/news/claude-3-7-sonnet?id=Claude3.7Sonnet) · [MCP](https://www.anthropic.com/news/model-context-protocol?Sid=1) · [Agent Skills](https://claude.com/blog/skills?id=AgentSkills) · [Agenten mit Skills](https://claude.com/blog/building-agents-with-skills-equipping-agents-for-specialized-work) · [Skills-Guide](https://platform.claude.com/docs/en/api/skills-guide)
