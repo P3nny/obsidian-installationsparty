@@ -205,7 +205,7 @@ Um besser zu verstehen, wie Claude auf eurem Rechner arbeitet, lernen wir jetzt 
 
 ⏱ 30 Minuten
 
-note: Abschnitt 6 „Befehle einschätzen“ kommt nach der Mittagspause bei Sicherheit (Block 6). Die übrigen Abschnitte sind zum Nachlesen.
+note: Abschnitt 7 „Befehle einschätzen“ kommt nach der Mittagspause bei Sicherheit (Block 6). Die übrigen Abschnitte sind zum Nachlesen.
 
 ---
 
@@ -311,7 +311,7 @@ Wer unsicher ist: Nein sagen und Claude fragen, was der Befehl tut.
 
 Auch Agenten irren sich: 2025 hat ein KI-Agent trotz Anweisung eine Datenbank gelöscht. Die Rückfrage ist eure Bremse.
 
-<small>Mehr Beispiele für Wartezeiten: `kommandozeile-interaktiv.html`, Abschnitt 6 „Befehle einschätzen“</small>
+<small>Mehr Beispiele für Wartezeiten: `kommandozeile-interaktiv.html`, Abschnitt 7 „Befehle einschätzen“</small>
 
 note: Per Handzeichen abstimmen. Windows-Rechner ohne Git Bash zeigen PowerShell-Befehle, darum steht Remove-Item daneben. Datenbank-Beispiel: Replit, Juli 2025 (Realitätscheck-Folie ist ausgeblendet). (1) liest nur, ja. (2) legt eine ZIP-Datei im Übungsordner an, ja, genau das wollen wir nachher. (3) löscht alles im aktuellen Ordner ohne Rückfrage: Nein! Wer unsicher ist: Nein sagen und Claude fragen, was der Befehl tut.
 
@@ -364,7 +364,7 @@ Kein Abo, Firmenrechner oder die Installation klemmt? Sagt Bescheid, ihr bekommt
 
 </split>
 
-⏱ 30 Minuten · Wartezeit? `kommandozeile-interaktiv.html`, Abschnitt 6
+⏱ 30 Minuten · Wartezeit? `kommandozeile-interaktiv.html`, Abschnitt 7
 
 note: Weg 2 = Hetzner-Instanzen (Einrichtung offen, siehe Plan). Zugangsdaten nur per privater Nachricht, eine Person pro Instanz. Wer nach 15 Minuten noch hängt: auf Weg 2 wechseln statt warten. Teil A (Obsidian) und B7 (Claudian) kommen erst in Block 10, im Kurs einfach überspringen.
 ---

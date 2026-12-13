@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kommandozeile Schritt für Schritt</title>
 <style>
-/* Layout: schmale Lesespalte. Reihenfolge: Auswahl, Spielplatz zum Ausprobieren, Befehle lesen lernen, Nachschlagen, Einschätzen. */
+/* Layout: schmale Lesespalte. Reihenfolge: Auswahl, Spielplatz zum Ausprobieren, nützliche Tasten, Ausblick, Befehle lesen lernen, Einschätzen, Nachschlagen. */
 :root {
   --paper: #f3f6f8; --card: #ffffff; --ink: #1b2a30; --muted: #5a6b73; --line: #d5dee3;
   --accent: #0f766e; --accent-ink: #ffffff; --code-bg: #12232a; --code-ink: #e6f4f1;
@@ -117,8 +117,37 @@ ol.plain, ul.plain { margin: 0; padding-left: 1.2rem; display: flex; flex-direct
     <div class="cards" id="play"></div>
   </section>
 
+  <section aria-labelledby="s7">
+    <h2 id="s7">4. Nützlich im Terminal und in Claude Code</h2>
+    <div class="panel">
+      <ul class="plain">
+        <li><strong>Tab</strong> ergänzt Ordner- und Dateinamen.</li>
+        <li><strong>Pfeil nach oben</strong> holt den letzten Befehl zurück.</li>
+        <li><strong>Strg + C</strong> bricht einen laufenden Befehl ab. Das hilft auch, wenn Claude Code etwas tut, das du nicht wolltest.</li>
+        <li><code>exit</code> schließt das Terminal.</li>
+        <li>In Claude Code zeigt <code>/help</code> die Befehle, die mit einem Schrägstrich beginnen. Mit <code>/model</code> wechselst du das Modell. Weicht deine Version ab, gilt ihre eigene Hilfe.</li>
+        <li>Im Safe-Modus ("manual") fragt Claude Code vor schreibenden Aktionen. Lies den Befehl, bevor du freigibst.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="s8">
+    <h2 id="s8">5. Ausblick: Wozu das alles?</h2>
+    <p>Du musst keine Entwicklerin werden. Aber wer die Konsole ein bisschen versteht, kann kleine, langweilige Aufgaben in einer Zeile erledigen, die sonst eine halbe Stunde Klicken kosten. Und du verstehst, was Claude Code tut, wenn es für dich arbeitet. Drei kleine Beispiele zum Ausprobieren, im Übungsordner <code>02-command-line/ausblick-uebung</code>. Dort liegen fünf Notizen (<code>.md</code>) und vier Textdateien (<code>.txt</code>).</p>
+    <p><strong>Erst in den Übungsordner:</strong> Im Explorer bzw. Finder den Ordner <code>ausblick-uebung</code> öffnen und dort per Rechtsklick ein neues Terminal öffnen, wie in Abschnitt 1. Dann der Reihe nach: zählen, umbenennen, nochmal zählen, sichern.</p>
+    <div class="cards" id="outlook"></div>
+    <p class="hint" id="outlook-hint">Wähle oben dein System und deine Shell, dann erscheinen hier die passenden Befehle.</p>
+    <div class="panel">
+      <h3>Zum Weiterlesen</h3>
+      <ul class="plain">
+        <li><a href="https://automatetheboringstuff.com/" target="_blank" rel="noopener"><em>Automate the Boring Stuff with Python</em></a> von Al Sweigart, kostenlos online lesbar (Lizenz CC BY-NC-SA). Es zeigt, wie kleine Programme Dateien kopieren, umbenennen und packen, Tabellen und PDFs bearbeiten, Webseiten auslesen und E-Mails verschicken. Eigene Programme schreibst du dort in Python, einer Programmiersprache. Du brauchst dafür keine Vorkenntnisse.</li>
+        <li><a href="https://dpunkt.de/produkt/produktiv-auf-der-linux-kommandozeile/" target="_blank" rel="noopener"><em>Produktiv auf der Linux-Kommandozeile</em></a> von Daniel J. Barrett (dpunkt/O'Reilly, 2022). Es zeigt, wie du einfache Befehle zu mächtigen kombinierst, Textdateien umbaust und abfragst wie eine Datenbank und lästige Aufgaben automatisierst. Es richtet sich an Linux und die bash-Shell, die Ideen gelten aber auch auf dem Mac und in Git Bash.</li>
+      </ul>
+    </div>
+  </section>
+
   <section aria-labelledby="s4">
-    <h2 id="s4">4. Befehle lesen lernen</h2>
+    <h2 id="s4">6. Befehle lesen lernen</h2>
     <p>Ein Befehl sieht kryptisch aus, ist aber immer ähnlich gebaut: <strong>Programm</strong>, dann <strong>Optionen</strong> (beginnen mit <code>-</code>), dann das <strong>Ziel</strong>. Klicke dich durch ein paar Beispiele.</p>
     <div class="choices" id="anat-pick" role="group" aria-label="Beispiel wählen"></div>
     <div class="panel" id="anat"></div>
@@ -171,14 +200,8 @@ ol.plain, ul.plain { margin: 0; padding-left: 1.2rem; display: flex; flex-direct
     </div>
   </section>
 
-  <section aria-labelledby="s5" id="cmd-section" hidden>
-    <h2 id="s5">5. Zum Nachschlagen</h2>
-    <div class="tabs" id="tabs" role="tablist" aria-label="Themen"></div>
-    <div class="cards" id="cards" role="tabpanel"></div>
-  </section>
-
   <section aria-labelledby="s6">
-    <h2 id="s6">6. Befehle einschätzen</h2>
+    <h2 id="s6">7. Befehle einschätzen</h2>
     <p>Claude Code zeigt dir im Safe-Modus den Befehl, bevor es etwas ändert. Jetzt kannst du ihn lesen. Stell dir drei Fragen:</p>
     <ol class="plain">
       <li>Liest er nur, oder ändert, löscht oder installiert er etwas?</li>
@@ -190,35 +213,14 @@ ol.plain, ul.plain { margin: 0; padding-left: 1.2rem; display: flex; flex-direct
       <span><span class="dot mid"></span>ändert etwas</span>
       <span><span class="dot bad"></span>heikel: löscht, installiert, schickt weg oder zeigt Geheimes</span>
     </div>
-    <p class="hint">Bei jedem Befehl stehen die Bausteine dabei, so wie in Abschnitt 4. Ein Abzeichen zeigt, ob du den Befehl im Spielplatz selbst ausprobiert hast.</p>
+    <p class="hint">Bei jedem Befehl stehen die Bausteine dabei, so wie in Abschnitt 6. Ein Abzeichen zeigt, ob du den Befehl im Spielplatz selbst ausprobiert hast.</p>
     <div class="quiz" id="quiz"></div>
   </section>
 
-  <section aria-labelledby="s7">
-    <h2 id="s7">7. Nützlich im Terminal und in Claude Code</h2>
-    <div class="panel">
-      <ul class="plain">
-        <li><strong>Tab</strong> ergänzt Ordner- und Dateinamen.</li>
-        <li><strong>Pfeil nach oben</strong> holt den letzten Befehl zurück.</li>
-        <li><strong>Strg + C</strong> bricht einen laufenden Befehl ab. Das hilft auch, wenn Claude Code etwas tut, das du nicht wolltest.</li>
-        <li><code>exit</code> schließt das Terminal.</li>
-        <li>In Claude Code zeigt <code>/help</code> die Befehle, die mit einem Schrägstrich beginnen. Mit <code>/model</code> wechselst du das Modell. Weicht deine Version ab, gilt ihre eigene Hilfe.</li>
-        <li>Im Safe-Modus ("manual") fragt Claude Code vor schreibenden Aktionen. Lies den Befehl, bevor du freigibst.</li>
-      </ul>
-    </div>
-  </section>
-  <section aria-labelledby="s8">
-    <h2 id="s8">8. Ausblick: Wozu das alles?</h2>
-    <p>Du musst keine Entwicklerin werden. Aber wer die Konsole ein bisschen versteht, kann kleine, langweilige Aufgaben in einer Zeile erledigen, die sonst eine halbe Stunde Klicken kosten. Und du verstehst, was Claude Code tut, wenn es für dich arbeitet. Drei kleine Beispiele für deinen Vault, zum Ausprobieren in einer <strong>Kopie</strong> (nicht im Original):</p>
-    <div class="cards" id="outlook"></div>
-    <p class="hint" id="outlook-hint">Wähle oben dein System und deine Shell, dann erscheinen hier die passenden Befehle.</p>
-    <div class="panel">
-      <h3>Zum Weiterlesen</h3>
-      <ul class="plain">
-        <li><a href="https://automatetheboringstuff.com/" target="_blank" rel="noopener"><em>Automate the Boring Stuff with Python</em></a> von Al Sweigart, kostenlos online lesbar (Lizenz CC BY-NC-SA). Es zeigt, wie kleine Programme Dateien kopieren, umbenennen und packen, Tabellen und PDFs bearbeiten, Webseiten auslesen und E-Mails verschicken. Eigene Programme schreibst du dort in Python, einer Programmiersprache. Du brauchst dafür keine Vorkenntnisse.</li>
-        <li><a href="https://dpunkt.de/produkt/produktiv-auf-der-linux-kommandozeile/" target="_blank" rel="noopener"><em>Produktiv auf der Linux-Kommandozeile</em></a> von Daniel J. Barrett (dpunkt/O'Reilly, 2022). Es zeigt, wie du einfache Befehle zu mächtigen kombinierst, Textdateien umbaust und abfragst wie eine Datenbank und lästige Aufgaben automatisierst. Es richtet sich an Linux und die bash-Shell, die Ideen gelten aber auch auf dem Mac und in Git Bash.</li>
-      </ul>
-    </div>
+  <section aria-labelledby="s5" id="cmd-section" hidden>
+    <h2 id="s5">8. Zum Nachschlagen</h2>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Themen"></div>
+    <div class="cards" id="cards" role="tabpanel"></div>
   </section>
 </main>
 
@@ -532,7 +534,7 @@ ol.plain, ul.plain { margin: 0; padding-left: 1.2rem; display: flex; flex-direct
 
   var OUTLOOK = [
     { t: 'Wie viele Notizen habe ich?', why: 'Zählt die Markdown-Dateien im aktuellen Ordner.', u: 'ls *.md | wc -l', ps: '(Get-ChildItem *.md).Count', cmd: 'dir /b *.md | find /c ".md"' },
-    { t: 'Alle .txt-Dateien in .md umbenennen', why: 'Hundert Dateien, ein Befehl. Probiere es in einem Testordner.', warn: 'Benennt wirklich um. Teste zuerst in einer Kopie.', u: 'for f in *.txt; do mv "$f" "${f%.txt}.md"; done', ps: 'Get-ChildItem *.txt | Rename-Item -NewName { $_.Name -replace \'\\.txt$\', \'.md\' }', cmd: 'ren *.txt *.md' },
+    { t: 'Alle .txt-Dateien in .md umbenennen', why: 'Hundert Dateien, ein Befehl. Zähl danach nochmal: Aus 5 Notizen werden 9.', warn: 'Benennt wirklich um. Darum nur im Übungsordner.', u: 'for f in *.txt; do mv "$f" "${f%.txt}.md"; done', ps: 'Get-ChildItem *.txt | Rename-Item -NewName { $_.Name -replace \'\\.txt$\', \'.md\' }', cmd: 'ren *.txt *.md' },
     { t: 'Sicherung mit Datum im Namen', why: 'Packt den ganzen Ordner in ein Archiv, zum Beispiel backup-2026-12-18.', warn: 'Lege das Archiv nicht in den Ordner, den du packst.', u: 'tar -czf "../backup-$(date +%F).tar.gz" .', ps: 'Compress-Archive -Path * -DestinationPath "..\\backup-$(Get-Date -Format yyyy-MM-dd).zip"', cmd: null, cmdNa: 'In cmd gibt es dafür keinen einfachen Befehl. Nimm PowerShell oder Git Bash.' }
   ];
   function renderOutlook() {

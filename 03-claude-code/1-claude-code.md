@@ -28,6 +28,14 @@ Im Ordner `playbook-uebung` liegt das Playbook `aufraeumen.md` und ein unordentl
 
 Danach: Ändere eine Regel in `aufraeumen.md` (zum Beispiel „Sortiere Bilder zusätzlich nach Monat“) und führe das Playbook nochmal aus.
 
+## Übung (optional): Der Ausblick, diesmal mit Claude
+
+Im Ordner `02-command-line/ausblick-uebung` hast du vormittags selbst gezählt, umbenannt und gesichert. Öffne dort ein Terminal, starte `claude` und schreib:
+
+> Wie viele Notizen liegen hier? Benenne alle .txt-Dateien in .md um. Mach dann eine Sicherung des Ordners mit Datum im Namen, eine Ebene höher.
+
+**Erwartung:** In den Rückfragen stehen dieselben Befehle, die du selbst getippt hast. Hast du vormittags schon umbenannt, meldet Claude, dass es keine `.txt` mehr gibt.
+
 Übrigens: Die Datei `CLAUDE.md` in deinem Vault ist auch ein Playbook. Claude liest sie bei jedem Start (Kapitel 5, Teil 3).
 
 **Weiter geht's:** Dieselbe Arbeitsweise, angewendet auf dein Wissen: Kapitel 4, [[1-obsidian-grundlagen|Obsidian Grundlagen]].

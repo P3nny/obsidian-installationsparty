@@ -180,6 +180,7 @@ const STEPS = [
     <ol>
       <li><b>Runde 2</b> der <a href="${REPO}/blob/main/02-command-line/skript-uebung/Aufgabe.md" target="_blank" rel="noopener">Skript-Übung</a>: Terminal im Ordner <code>skript-uebung</code> öffnen, <code>claude</code> starten, dieselbe Aufgabe stellen.</li>
       <li><b>Erstes Playbook:</b> im Ordner <code>03-claude-code/playbook-uebung</code> <code>claude</code> starten und eintippen: „Führe aufraeumen.md aus.“ Mehr dazu in <a href="${REPO}/blob/main/03-claude-code/1-claude-code.md" target="_blank" rel="noopener">Kapitel 3</a>.</li>
+      <li><small>Optional:</small> im Ordner <code>02-command-line/ausblick-uebung</code> <code>claude</code> starten: „Wie viele Notizen liegen hier? Benenne alle .txt-Dateien in .md um. Mach dann eine Sicherung des Ordners mit Datum im Namen, eine Ebene höher.“</li>
     </ol>
     ${hint("Rückfragen", "<p>Lies, was Claude ausführen will. Unsicher? <b>Nein</b> sagen und Claude fragen, was der Befehl tut.</p>")}` },
   { id: "A2", part: "Obsidian", title: "Obsidian installieren", body: () => `
