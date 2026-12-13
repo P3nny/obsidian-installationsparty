@@ -187,9 +187,9 @@ note: Überleitung zur Skript-Übung: Genau so ein Programm bauen wir gleich.
 ---
 
 <!-- .slide: style="font-size:0.8em" -->
-## Die Command Line
+## Den eigenen Rechner neu benutzen 1: Command Line
 
-Claude Code arbeitet in der **Command Line**, der Textkonsole eures Rechners. Bevor Claude dort für euch arbeitet, schaut ihr selbst hinein.
+Um besser zu verstehen, wie Claude auf eurem Rechner arbeitet, lernen wir jetzt die **Command Line**, das Terminal, kennen.
 
 1. Workshop-Ordner herunterladen und entpacken: **obsidian-installationsparty.netlify.app**, Schritt A1
 2. Im Ordner `02-command-line` die Datei `kommandozeile-interaktiv.html` doppelklicken
@@ -406,7 +406,7 @@ note: Firmenrechner: Kundendaten nur nach Rücksprache mit IT/Datenschutz.
 ---
 
 <!-- .slide: style="font-size:0.62em" -->
-## Claude Code installieren
+## Den eigenen Rechner neu benutzen 2: Claude Code
 
 **Ziel:** Im Terminal `claude` eintippen, und Claude antwortet.
 
