@@ -213,7 +213,7 @@ note: Abschnitt 7 „Befehle einschätzen“ kommt nach der Mittagspause bei Sic
 ## Wo liegt was?
 </grid>
 
-<grid drag="90 40" drop="5 24" style="font-size:0.6em">
+<grid drag="90 44" drop="5 22" style="font-size:0.52em">
 
 | | Ordner | |
 |---|---|---|
@@ -225,11 +225,13 @@ note: Abschnitt 7 „Befehle einschätzen“ kommt nach der Mittagspause bei Sic
 
 </grid>
 
-<grid drag="90 18" drop="5 74" style="font-size:0.6em">
+<grid drag="90 22" drop="5 72" style="font-size:0.55em">
 **Richtig angekommen?** Im Workshop-Ordner siehst du `01-claude-im-browser`, `02-command-line`, `03-claude-code` … Das ist ab jetzt euer Ordner für den ganzen Tag.
+
+**Steht in der Adresszeile „OneDrive“?** Dann den Ordner nach **Downloads** verschieben.
 </grid>
 
-note: Live am Beamer vormachen, langsam: ZIP laden, im Explorer Downloads öffnen, Rechtsklick → Alle extrahieren → Extrahieren, in den inneren Ordner, 02-command-line, Doppelklick auf 1-terminal-lernen.html. Den Browser-Tab offen lassen. Mac: Doppelklick auf die ZIP reicht, dort gibt es nur einen Ordner.
+note: Live am Beamer vormachen, langsam: ZIP laden, im Explorer Downloads öffnen, Rechtsklick → Alle extrahieren → Extrahieren, in den inneren Ordner, 02-command-line, Doppelklick auf 1-terminal-lernen.html. Den Browser-Tab offen lassen. Mac: Doppelklick auf die ZIP reicht, dort gibt es nur einen Ordner. OneDrive: Firmenrechner verschieben Dokumente und Desktop oft dorthin. Dann sperrt OneDrive beim Hochladen Dateien (Claude meldet „Zugriff verweigert“) und Pfade werden zu lang. Downloads liegt fast nie in OneDrive.
 
 ---
 
@@ -237,24 +239,24 @@ note: Live am Beamer vormachen, langsam: ZIP laden, im Explorer Downloads öffne
 ## Fenster nebeneinander
 </grid>
 
-<grid drag="36 22" drop="12 26" style="border:3px solid #e6a23c; border-radius:8px; font-size:0.8em">
-**Terminal** · links
+<grid drag="36 22" drop="12 26" style="border:3px solid #888; border-radius:8px; font-size:0.8em">
+**Browser mit Anleitung**<br>links: lesen
 </grid>
 
-<grid drag="36 22" drop="52 26" style="border:3px solid #888; border-radius:8px; font-size:0.8em">
-**Browser mit Anleitung** · rechts
+<grid drag="36 22" drop="52 26" style="border:3px solid #e6a23c; border-radius:8px; font-size:0.8em">
+**Terminal**<br>rechts: umsetzen
 </grid>
 
 <grid drag="90 40" drop="5 54" style="font-size:0.6em">
 
-| | Terminal nach links | Browser nach rechts |
+| | Browser nach links | Terminal nach rechts |
 |---|---|---|
 | **Windows** | anklicken, **Windows-Taste + ←** | anklicken, **Windows-Taste + →** |
 | **Mac** | grüner Punkt oben links → **Fenster links anordnen** | rechts daneben anklicken |
 
 </grid>
 
-note: Live am Beamer vormachen: Terminal per Rechtsklick im Workshop-Ordner öffnen, dann beide Fenster nebeneinander. Windows 11 bietet nach Windows-Taste + ← die übrigen Fenster zur Auswahl an, einfach den Browser anklicken. Das brauchen wir den ganzen Tag: Spielplatz, Skript-Übung, Installation.
+note: Live am Beamer vormachen: Terminal per Rechtsklick im Workshop-Ordner öffnen, dann beide Fenster nebeneinander. Links lesen, rechts umsetzen. Windows 11 bietet nach Windows-Taste + ← die übrigen Fenster zur Auswahl an, einfach das Terminal anklicken. Das brauchen wir den ganzen Tag: Spielplatz, Skript-Übung, Installation.
 
 ---
 
