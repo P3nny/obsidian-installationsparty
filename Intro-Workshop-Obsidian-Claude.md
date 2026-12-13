@@ -187,12 +187,12 @@ note: Überleitung zur Skript-Übung: Genau so ein Programm bauen wir gleich.
 
 ---
 
-<!-- .slide: style="font-size:0.8em" -->
+<!-- .slide: style="font-size:0.65em" -->
 ## Den eigenen Rechner neu benutzen 1: Command Line
 
 Um besser zu verstehen, wie Claude auf eurem Rechner arbeitet, lernen wir jetzt die **Command Line**, das Terminal, kennen.
 
-1. Workshop-Ordner herunterladen und entpacken: **obsidian-installationsparty.netlify.app**, Schritt A1
+1. Workshop-Ordner herunterladen: **github.com/P3nny/obsidian-installationsparty** → grüner Button **Code** → **Download ZIP**, dann entpacken (Windows: Rechtsklick → Alle extrahieren)
 2. Im Ordner `02-command-line` die Datei `kommandozeile-interaktiv.html` doppelklicken
 3. Abschnitte 1–3: System wählen, Terminal öffnen, Spielplatz
 
@@ -728,6 +728,47 @@ note: Details: 05-ki-second-brain/1-plugin-setup-und-chat.md. Übung 1 braucht K
 Graph-Ansicht nochmal öffnen: Der Punkt hängt jetzt am Netz. ⏱ 15 Minuten
 
 note: Details: 05-ki-second-brain/2-wissen-reinholen.md und 3-verdichten-und-wiederfinden.md. Safe-Modus: Claudian fragt vor jeder Änderung, das ist gewollt. Bei 2 sollte es Kundenprojekt-Lotos und Arbeitspräferenzen finden. Bei 3: Die Angebots-Idee hat mit dem Telefonat nichts zu tun. Das ist Luhmanns Prinzip, ein Gedanke pro Notiz, nur automatisiert.
+---
+
+# Zum Schluss
+
+---
+
+<!-- .slide: style="font-size:0.8em" -->
+## Geschafft!
+
+- ✔ ihr habt mit Claude eine Webseite gebaut
+- ✔ ihr kennt die Command Line, die Kommandozentrale eures Rechners
+- ✔ Claude arbeitet direkt auf euren Rechnern, und ihr behaltet die Kontrolle
+- ✔ Claude sortiert euer Wissen in Obsidian
+- … und die Netzwerke schmieden wir gleich weiter
+
+note: Rückgriff auf die Ziele-Folie vom Morgen. Kurz fragen: Was davon war am überraschendsten?
+
+---
+
+<!-- .slide: style="font-size:0.7em" -->
+## Wie geht's weiter?
+
+- **Alles zum Nachlesen** liegt in eurem Workshop-Ordner: Kapitel 1–5, dazu Bonus-Kapitel zu Sync, Vorlagen und Automatisierung, Git
+- **Claude Academy:** academy.claude.com, kostenlos, z. B. *Claude Code 101*
+- **Wieder entfernen?** Anleitung in [[Claude wieder entfernen]]
+
+**Mit Workshop-Key gearbeitet?** Bitte jetzt löschen: Einstellungen → Claudian → Providers → Claude Code → Environment → Custom variables → Zeile `ANTHROPIC_API_KEY` entfernen
+
+note: Workshop-Keys werden am 19.12. ohnehin gesperrt. Das Terminal-Fenster vergisst den Key beim Schließen von selbst.
+
+---
+
+## Blitzlicht
+
+Jede ein Satz: **Was nehmt ihr mit?**
+
+<br>
+
+Ab 15:30: Fragen, Austausch und Vernetzung 🍪
+
+note: Bei 10–12 Personen etwa 5 Minuten. Danach offenes Ende.
 ---
 
 ## Quellen
