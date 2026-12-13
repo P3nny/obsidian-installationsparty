@@ -30,17 +30,17 @@ Wie Claudian installieren (Einstellungen → Externe Erweiterungen → Durchsuch
 
 ---
 
-# Teil D: Vor dem Bonus-Kapitel Command Line (optional)
+# Teil D: Mehr Werkzeuge für die Command Line (optional)
 
 ## Schritt 10: Ein besseres Windows-Terminal
 
 *Nur Windows.*
 
-**Empfohlen:** **[Git for Windows](https://git-scm.com/downloads)** — bringt **Git Bash** mit (echte Unix-Befehle: `grep`, `sort`, `wc`, `uniq`), deckt gleichzeitig Teil E ab. Ohne Git Bash brauchst du im Bonus-Kapitel PowerShell-Alternativen, manche Befehle gibt's in cmd gar nicht.
+**Empfohlen:** **[Git for Windows](https://git-scm.com/downloads)** — bringt **Git Bash** mit (echte Unix-Befehle: `grep`, `sort`, `wc`, `uniq`), deckt gleichzeitig Teil E ab. Ohne Git Bash brauchst du in Kapitel 2 PowerShell-Alternativen, manche Befehle gibt's in cmd gar nicht.
 
 Optional zusätzlich: **Windows Terminal** aus dem Microsoft Store (bündelt cmd/PowerShell/Git Bash mit Tabs).
 
-**Keine Adminrechte?** [[Ohne Adminrechte]] — kurz gesagt: bei PowerShell bleiben, das Bonus-Kapitel hat Alternativen zu jedem Unix-Befehl.
+**Keine Adminrechte?** [[Ohne Adminrechte]] — kurz gesagt: bei PowerShell bleiben, Kapitel 2 hat Alternativen zu jedem Unix-Befehl.
 
 ## Schritt 11: Werkzeuge für die Spaß-Übungen
 
@@ -53,7 +53,7 @@ Rein optional:
 
 **Keine Adminrechte?** Beide gehen auch ohne — siehe [[Ohne Adminrechte]]. Blockt die IT auch das: kein Problem, rein optional.
 
-**Weiter geht's:** Auf zu [[1-command-line|Bonus-Kapitel Command Line]].
+**Weiter geht's:** Auf zu [[1-command-line|Kapitel 2: Command Line]].
 
 ---
 

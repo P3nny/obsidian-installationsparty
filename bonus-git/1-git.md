@@ -1,12 +1,12 @@
 # Bonus: Git
 
-*Voraussetzung: Git ist installiert ([[00-installation-bonus#Teil E: Vor dem Bonus-Kapitel Git (optional)|Installation, Teil E]]). Die Grundlagen aus dem Bonus-Kapitel Command Line helfen, sind aber kein Muss — jeder Befehl steht hier zum Kopieren.*
+*Voraussetzung: Git ist installiert ([[00-installation-bonus#Teil E: Vor dem Bonus-Kapitel Git (optional)|Installation, Teil E]]). Die Grundlagen aus Kapitel 2 (Command Line) helfen, sind aber kein Muss — jeder Befehl steht hier zum Kopieren.*
 
 ## Was ist Git — und warum kennt es jede Entwicklerin?
 
 Stell dir vor, du spielst ein Videospiel: Ohne Speicherpunkt heißt ein Fehlschlag beim Endboss „das ganze Level nochmal", mit Speicherpunkt nur „zurück zur letzten guten Stelle". **Genau das macht [[Git]] für deine Dateien** — nur dass du zu jedem früheren Stand zurück kannst, nicht nur zum letzten. Details und die Begründung, warum das in der Softwareentwicklung praktisch alternativlos ist, stehen in der verlinkten Notiz; hier geht's direkt in die Praxis.
 
-Für deinen Vault ist vor allem der Speicherpunkt-Aspekt interessant, und ganz nebenbei bekommst du Sync zwischen zwei Geräten dazu (siehe Kapitel 2).
+Für deinen Vault ist vor allem der Speicherpunkt-Aspekt interessant, und ganz nebenbei bekommst du Sync zwischen zwei Geräten dazu (siehe Bonus-Kapitel Sync).
 
 **Drei Begriffe reichen für den Anfang:**
 
@@ -40,7 +40,7 @@ Nimm dieselbe E-Mail-Adresse wie bei GitHub, dann werden deine Commits dort auch
 
 ## Schritt 3: Aus deinem Vault ein Repository machen
 
-Falls du das Workshop-Material als **ZIP heruntergeladen** hast (so wie in [[00-installation#Teil A: Basis — vor Kapitel 1|Teil A]] beschrieben), ist dein Ordner noch **kein** Repository — die ZIP-Datei enthält keine Git-Daten. Das holst du jetzt nach.
+Falls du das Workshop-Material als **ZIP heruntergeladen** hast (so wie in [[00-installation#Teil A: Obsidian und Vault|Teil A]] beschrieben), ist dein Ordner noch **kein** Repository — die ZIP-Datei enthält keine Git-Daten. Das holst du jetzt nach.
 
 Öffne ein Terminal in deinem Vault-Ordner und tippe:
 
@@ -160,7 +160,7 @@ Das Plugin nutzt das Git, das du in [[00-installation-bonus#Teil E: Vor dem Bonu
 
 - Einen **Speicherpunkt-Verlauf** für deinen gesamten Vault
 - Ein **Backup** außerhalb deines Laptops
-- **Sync** zwischen zwei Geräten, ohne einen kostenpflichtigen Dienst (Option 3 aus Kapitel 2)
+- **Sync** zwischen zwei Geräten, ohne einen kostenpflichtigen Dienst (Option 3 aus dem Bonus-Kapitel Sync)
 
 Wenn du tiefer einsteigen willst, sind `git log` (alle Speicherpunkte ansehen), `git diff` (was habe ich geändert?) und `git restore` (zurück zum letzten Stand) die nächsten drei Befehle, die sich lohnen — alle im [[2-cheatsheet-git|Git Cheatsheet]] zum Nachschlagen.
 

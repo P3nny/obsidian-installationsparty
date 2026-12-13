@@ -1,6 +1,6 @@
 # Cheatsheet Command Line
 
-Reine Referenz zum Nachschlagen — keine Übung. Deckt die Befehle ab, die im Bonus-Kapitel [[1-command-line|Command Line]] vorkommen, plus ein paar weitere fürs Textverarbeiten.
+Reine Referenz zum Nachschlagen — keine Übung. Deckt die Befehle ab, die im Kapitel [[1-command-line|Command Line]] vorkommen, plus ein paar weitere fürs Textverarbeiten.
 
 | Was                       | Mac/Linux/Git Bash    | Windows PowerShell                                           | Windows cmd                                                               |
 | ------------------------- | --------------------- | ------------------------------------------------------------ | ------------------------------------------------------------------------- |
@@ -30,4 +30,4 @@ Reine Referenz zum Nachschlagen — keine Übung. Deckt die Befehle ab, die im B
 
 Für alles darüber hinaus (reguläre Ausdrücke, Umleitungen mit `>`/`>>`, Skripte): [ss64.com/bash](https://ss64.com/bash/) für Mac/Linux/Git Bash, [ss64.com/ps](https://ss64.com/ps/) für PowerShell — beide kompakt, kostenlos, ohne Anmeldung.
 
-Zurück zum Kapitel: [[1-command-line|Bonus: Command Line]].
+Zurück zum Kapitel: [[1-command-line|Command Line]].

@@ -2,7 +2,7 @@
 
 ## Einstieg: Dieselbe Idee, diesmal ohne KI
 
-In Kapitel 4 hast du deinem Vault Fragen gestellt — zuletzt auch eine, die im Grunde eine Datenbank-Abfrage war: „Zeig mir alle Notizen mit `type: Projekt`, die noch `status: draft` sind."
+In Kapitel 5 hast du deinem Vault Fragen gestellt — zuletzt auch eine, die im Grunde eine Datenbank-Abfrage war: „Zeig mir alle Notizen mit `type: Projekt`, die noch `status: draft` sind."
 
 Für genau solche Fragen braucht es nicht zwingend eine KI. Obsidian bringt dafür eigene Werkzeuge mit, und der Unterschied zur KI ist: Das Ergebnis bleibt stehen — als Ansicht, die sich bei jeder neuen Notiz von selbst aktualisiert, statt als Antwort, die du jedes Mal neu erfragst.
 
@@ -24,11 +24,11 @@ Der eigentliche Kniff für ein wachsendes Second Brain: pro `type` ein eigenes T
 
 ## Feature 2: Den ganzen Kreislauf automatisieren
 
-Templates lösen die Konsistenz beim *Anlegen* einer Notiz. Was aber, wenn du den ganzen Second-Brain-Kreislauf aus Kapitel 4 — reinwerfen, verdichten, verlinken, wiederfinden — nicht mehr einzeln anstoßen willst, sondern als festen Ablauf?
+Templates lösen die Konsistenz beim *Anlegen* einer Notiz. Was aber, wenn du den ganzen Second-Brain-Kreislauf aus Kapitel 5 — reinwerfen, verdichten, verlinken, wiederfinden — nicht mehr einzeln anstoßen willst, sondern als festen Ablauf?
 
-Genau das hat Tom Liu gebaut, aufbauend auf Andrej Karpathys Idee aus Kapitel 4: ein wiederverwendbares Regelwerk für Claude Code, das jede neue Quelle automatisch nach demselben Muster verarbeitet — einlesen, zu Wiki-Seiten verdichten, bei Fragen mit Quellenangaben antworten, und in Abständen die Qualität des ganzen Wikis prüfen.[^1]
+Genau das hat Tom Liu gebaut, aufbauend auf Andrej Karpathys Idee aus Kapitel 5: ein wiederverwendbares Regelwerk für Claude Code, das jede neue Quelle automatisch nach demselben Muster verarbeitet — einlesen, zu Wiki-Seiten verdichten, bei Fragen mit Quellenangaben antworten, und in Abständen die Qualität des ganzen Wikis prüfen.[^1]
 
-Der entscheidende Unterschied zu den Prompts aus Kapitel 4: Dort hast du Claudian jedes Mal einzeln gesagt, was zu tun ist. Ein solches Regelwerk hält diese Anweisungen einmal fest — als Datei, nicht als wiederholter Prompt — und macht sie so für jede neue Notiz automatisch anwendbar.
+Der entscheidende Unterschied zu den Prompts aus Kapitel 5: Dort hast du Claudian jedes Mal einzeln gesagt, was zu tun ist. Ein solches Regelwerk hält diese Anweisungen einmal fest — als Datei, nicht als wiederholter Prompt — und macht sie so für jede neue Notiz automatisch anwendbar.
 
 *Nichts zum Nachmachen in diesem Workshop, aber ein guter Fingerzeig, wohin die Reise geht, wenn dir manuelles Prompten pro Notiz irgendwann zu mühsam wird: Der Clip dazu liegt unter `Clippings/` und ist über eine Multi-Hop-Frage erreichbar, genau wie in Kapitel 4 geübt.*
 
@@ -36,7 +36,7 @@ Der entscheidende Unterschied zu den Prompts aus Kapitel 4: Dort hast du Claudia
 
 Es gibt eine Externe Erweiterung namens **„Cron"** (`obsidian-cron`), das Obsidian-Befehle oder eigene Skripte nach echter Cron-Syntax zeitgesteuert ausführt — solange Obsidian offen bzw. im Hintergrund läuft.
 
-**Business-Beispiel:** Ein wöchentlicher Job, der veraltete Notizen findet (mehr dazu, wie man „veraltet" sauber definiert, in Kapitel 4, Teil 5) und automatisch auf `status: draft` zurücksetzt oder eine Erinnerungs-Notiz erzeugt — „diese [[SOP]]s müssen überprüft werden."
+**Business-Beispiel:** Ein wöchentlicher Job, der veraltete Notizen findet (mehr dazu, wie man „veraltet" sauber definiert, in Kapitel 5, Teil 5) und automatisch auf `status: draft` zurücksetzt oder eine Erinnerungs-Notiz erzeugt — „diese [[SOP]]s müssen überprüft werden."
 
 ## Das kann Obsidian auch: Bases und Canvas
 

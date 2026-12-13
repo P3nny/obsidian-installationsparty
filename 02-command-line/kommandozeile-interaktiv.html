@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kommandozeile Schritt für Schritt</title>
+<style>
+/* Layout: schmale Lesespalte. Reihenfolge: Auswahl, Spielplatz zum Ausprobieren, Befehle lesen lernen, Nachschlagen, Einschätzen. */
+:root {
+  --paper: #f3f6f8; --card: #ffffff; --ink: #1b2a30; --muted: #5a6b73; --line: #d5dee3;
+  --accent: #0f766e; --accent-ink: #ffffff; --code-bg: #12232a; --code-ink: #e6f4f1;
+  --ok: #15803d; --warn: #b45309; --bad: #b42318;
+  --ok-bg: #e6f4ea; --warn-bg: #fdf0dc; --bad-bg: #fde8e6;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0f1a1f; --card: #172830; --ink: #e4eef1; --muted: #9db0b8; --line: #2b4048;
+    --accent: #3cc2b3; --accent-ink: #06201c; --code-bg: #0a1519; --code-ink: #e6f4f1;
+    --ok: #6fd18a; --warn: #f0b45c; --bad: #ff8a80;
+    --ok-bg: #153322; --warn-bg: #3a2a10; --bad-bg: #3b1a17; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0f1a1f; --card: #172830; --ink: #e4eef1; --muted: #9db0b8; --line: #2b4048;
+  --accent: #3cc2b3; --accent-ink: #06201c; --code-bg: #0a1519; --code-ink: #e6f4f1;
+  --ok: #6fd18a; --warn: #f0b45c; --bad: #ff8a80;
+  --ok-bg: #153322; --warn-bg: #3a2a10; --bad-bg: #3b1a17; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--paper); color: var(--ink); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: 24px 16px 64px; }
+main { max-width: 780px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px; }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 4px; text-wrap: balance; }
+h2 { font-size: 1.25rem; margin: 0 0 4px; text-wrap: balance; }
+h3 { font-size: 1rem; margin: 0; }
+p { margin: 0 0 8px; max-width: 68ch; }
+.lead { color: var(--muted); }
+section { display: flex; flex-direction: column; gap: 12px; }
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.choice { font: inherit; cursor: pointer; padding: 10px 16px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+.choice:hover { border-color: var(--accent); }
+.choice[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.hint { font-size: .92rem; color: var(--muted); }
+code { background: var(--paper); padding: 1px 5px; border-radius: 4px; font-family: ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace; font-size: .9em; }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.tab { font: inherit; font-size: .92rem; cursor: pointer; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+.tab[aria-selected="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.cards { display: flex; flex-direction: column; gap: 10px; }
+.cmd-card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; }
+.cmd-card.done { border-color: var(--ok); }
+.cmd-head { display: flex; gap: 10px; align-items: baseline; }
+.stepno { font-weight: 700; color: var(--accent); min-width: 1.6rem; }
+.cmd-row { display: flex; gap: 8px; align-items: stretch; }
+pre.code { margin: 0; flex: 1; min-width: 0; overflow-x: auto; background: var(--code-bg); color: var(--code-ink); padding: 10px 12px; border-radius: 8px; font: .92rem/1.4 ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace; }
+.copy, .small { font: inherit; font-size: .88rem; cursor: pointer; padding: 6px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); white-space: nowrap; }
+.copy { padding: 0 12px; }
+.copy:hover, .small:hover { border-color: var(--accent); }
+.note { font-size: .92rem; color: var(--muted); margin: 0; }
+.warn { font-size: .92rem; background: var(--warn-bg); border-left: 4px solid var(--warn); padding: 8px 10px; border-radius: 4px; margin: 0; }
+.na { font-size: .95rem; color: var(--muted); font-style: italic; margin: 0; }
+.reveal { font-size: .94rem; background: var(--paper); border-left: 4px solid var(--accent); padding: 8px 10px; border-radius: 4px; margin: 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.progress { font-size: .92rem; color: var(--muted); }
+table { width: 100%; border-collapse: collapse; font-size: .92rem; background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--paper); font-weight: 600; }
+.scroll { overflow-x: auto; }
+.tokens { display: flex; flex-wrap: wrap; gap: 6px; }
+.token { font: .95rem ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace; cursor: pointer; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--code-bg); color: var(--code-ink); }
+.token[aria-pressed="true"] { outline: 3px solid var(--accent); }
+.quiz { display: flex; flex-direction: column; gap: 10px; }
+.q { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+.parts { margin: 0; padding-left: 1.1rem; font-size: .92rem; color: var(--muted); }
+.badge { font-size: .8rem; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); align-self: flex-start; }
+.badge.done { border-color: var(--ok); color: var(--ok); }
+.rate { display: flex; flex-wrap: wrap; gap: 8px; }
+.rate button { font: inherit; font-size: .9rem; cursor: pointer; padding: 6px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+.rate button:hover { border-color: var(--accent); }
+.verdict { margin: 0; padding: 8px 10px; border-radius: 6px; font-size: .94rem; }
+.verdict.ok { background: var(--ok-bg); border-left: 4px solid var(--ok); }
+.verdict.mid { background: var(--warn-bg); border-left: 4px solid var(--warn); }
+.verdict.bad { background: var(--bad-bg); border-left: 4px solid var(--bad); }
+.legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: .9rem; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
+.dot.ok { background: var(--ok); } .dot.mid { background: var(--warn); } .dot.bad { background: var(--bad); }
+ol.plain, ul.plain { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 4px; }
+@media (max-width: 480px) { .cmd-row { flex-direction: column; } .copy { padding: 8px 12px; } }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Kommandozeile Schritt für Schritt</h1>
+    <p class="lead">Claudian benutzt im Hintergrund genau diese Befehle, um in deinem Vault zu lesen und zu schreiben. Hier lernst du sie erst kennen und probierst sie in einem sicheren Übungsordner aus. Danach kannst du Befehle lesen und einschätzen. Auswendig lernen musst du nichts.</p>
+  </header>
+
+  <section aria-labelledby="s1">
+    <h2 id="s1">1. Welches System hast du?</h2>
+    <div class="choices" id="systems" role="group" aria-label="System"></div>
+    <div class="panel hint" id="open-hint"></div>
+  </section>
+
+  <section aria-labelledby="s2" id="shell-section" hidden>
+    <h2 id="s2">2. Welches Terminal hast du offen?</h2>
+    <div class="choices" id="shells" role="group" aria-label="Shell"></div>
+    <p class="hint" id="shell-hint"></p>
+  </section>
+
+  <section aria-labelledby="s3" id="play-section" hidden>
+    <h2 id="s3">3. Der Spielplatz: ausprobieren</h2>
+    <p>Du legst einen Übungsordner namens <code>uebung</code> an, spielst darin und löschst ihn am Ende wieder. So lernst du jeden Befehl an etwas kennen, das nicht wehtun kann. Tippe die Befehle am besten selbst ab, statt zu kopieren. Dann bleiben sie besser hängen.</p>
+    <p class="progress" id="progress"></p>
+    <div class="cards" id="play"></div>
+  </section>
+
+  <section aria-labelledby="s4">
+    <h2 id="s4">4. Befehle lesen lernen</h2>
+    <p>Ein Befehl sieht kryptisch aus, ist aber immer ähnlich gebaut: <strong>Programm</strong>, dann <strong>Optionen</strong> (beginnen mit <code>-</code>), dann das <strong>Ziel</strong>. Klicke dich durch ein paar Beispiele.</p>
+    <div class="choices" id="anat-pick" role="group" aria-label="Beispiel wählen"></div>
+    <div class="panel" id="anat"></div>
+
+    <h3>Woher kommen die Namen?</h3>
+    <p class="hint">Die meisten Namen sind Abkürzungen englischer Wörter. Wenn du die kennst, errätst du, was der Befehl tut.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Befehl</th><th>steht für</th><th>macht</th><th>Windows (PowerShell / cmd)</th></tr></thead>
+        <tbody>
+          <tr><td><code>pwd</code></td><td>print working directory</td><td>zeigt, wo du bist</td><td><code>pwd</code> / <code>cd</code></td></tr>
+          <tr><td><code>cd</code></td><td>change directory</td><td>wechselt den Ordner</td><td><code>cd</code> / <code>cd</code></td></tr>
+          <tr><td><code>ls</code></td><td>list</td><td>listet den Inhalt auf</td><td><code>ls</code> / <code>dir</code></td></tr>
+          <tr><td><code>mkdir</code></td><td>make directory</td><td>legt einen Ordner an</td><td><code>mkdir</code> / <code>mkdir</code></td></tr>
+          <tr><td><code>cat</code></td><td>concatenate (aneinanderhängen)</td><td>zeigt eine Datei an</td><td><code>cat</code> / <code>type</code></td></tr>
+          <tr><td><code>cp</code></td><td>copy</td><td>kopiert</td><td><code>Copy-Item</code> / <code>copy</code></td></tr>
+          <tr><td><code>mv</code></td><td>move</td><td>verschiebt oder benennt um</td><td><code>Move-Item</code> / <code>move</code></td></tr>
+          <tr><td><code>rm</code></td><td>remove</td><td>löscht, ohne Papierkorb</td><td><code>rm</code> oder <code>Remove-Item</code> / <code>del</code>, <code>rmdir</code></td></tr>
+          <tr><td><code>grep</code></td><td>Suchen nach einem Muster</td><td>durchsucht Texte</td><td><code>Select-String</code> / <code>findstr</code></td></tr>
+          <tr><td><code>echo</code></td><td>Echo</td><td>gibt Text aus</td><td><code>echo</code> / <code>echo</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Zeichen, bei denen du aufhorchen solltest</h3>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Zeichen</th><th>Bedeutung</th></tr></thead>
+        <tbody>
+          <tr><td><code>-r</code></td><td>rekursiv: auch alles in Unterordnern</td></tr>
+          <tr><td><code>-f</code></td><td>force: ohne Nachfrage. <code>rm -rf</code> löscht ganze Ordner ohne zu fragen.</td></tr>
+          <tr><td><code>-i</code></td><td>interaktiv: fragt vor jedem Schritt nach (bei <code>rm</code> und <code>cp</code>)</td></tr>
+          <tr><td><code>*</code></td><td>Platzhalter für "alles". <code>rm *</code> löscht alle Dateien im Ordner.</td></tr>
+          <tr><td><code>~</code> und <code>/</code></td><td>dein Home-Ordner und die oberste Ebene. Löschen dort ist selten gewollt.</td></tr>
+          <tr><td><code>&gt;</code></td><td>schreibt in eine Datei und überschreibt sie dabei</td></tr>
+          <tr><td><code>|</code></td><td>Pipe: gibt die Ausgabe an das nächste Programm weiter. Steht dahinter <code>bash</code>, wird fremder Code ausgeführt.</td></tr>
+          <tr><td><code>sudo</code></td><td>führt etwas mit Administratorrechten aus (Mac/Linux)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h3>Du kennst einen Befehl nicht? So findest du es sicher heraus</h3>
+      <ol class="plain">
+        <li><strong>Hilfe aufrufen, ohne etwas auszuführen.</strong> Das ist immer harmlos: <span id="helpcmd"></span></li>
+        <li><strong>Claude fragen:</strong> "Erkläre mir diesen Befehl in einfachen Worten, ohne ihn auszuführen: …"</li>
+        <li><strong>Vorher ansehen, nachher löschen:</strong> Zeig dir mit <code>ls</code> (oder <code>dir</code>), was am Ziel liegt, bevor du etwas löschst oder überschreibst.</li>
+        <li><strong>Im Spielplatz testen,</strong> nie im echten Vault.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="s5" id="cmd-section" hidden>
+    <h2 id="s5">5. Zum Nachschlagen</h2>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Themen"></div>
+    <div class="cards" id="cards" role="tabpanel"></div>
+  </section>
+
+  <section aria-labelledby="s6">
+    <h2 id="s6">6. Befehle einschätzen</h2>
+    <p>Claude Code zeigt dir im Safe-Modus den Befehl, bevor es etwas ändert. Jetzt kannst du ihn lesen. Stell dir drei Fragen:</p>
+    <ol class="plain">
+      <li>Liest er nur, oder ändert, löscht oder installiert er etwas?</li>
+      <li>In welchem Ordner passiert das? Ist es dein Übungsordner?</li>
+      <li>Schickt er etwas ins Internet, oder holt er fremden Code und führt ihn aus?</li>
+    </ol>
+    <div class="legend" aria-label="Legende">
+      <span><span class="dot ok"></span>liest nur</span>
+      <span><span class="dot mid"></span>ändert etwas</span>
+      <span><span class="dot bad"></span>heikel: löscht, installiert, schickt weg oder zeigt Geheimes</span>
+    </div>
+    <p class="hint">Bei jedem Befehl stehen die Bausteine dabei, so wie in Abschnitt 4. Ein Abzeichen zeigt, ob du den Befehl im Spielplatz selbst ausprobiert hast.</p>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <section aria-labelledby="s7">
+    <h2 id="s7">7. Nützlich im Terminal und in Claude Code</h2>
+    <div class="panel">
+      <ul class="plain">
+        <li><strong>Tab</strong> ergänzt Ordner- und Dateinamen.</li>
+        <li><strong>Pfeil nach oben</strong> holt den letzten Befehl zurück.</li>
+        <li><strong>Strg + C</strong> bricht einen laufenden Befehl ab. Das hilft auch, wenn Claude Code etwas tut, das du nicht wolltest.</li>
+        <li><code>exit</code> schließt das Terminal.</li>
+        <li>In Claude Code zeigt <code>/help</code> die Befehle, die mit einem Schrägstrich beginnen. Mit <code>/model</code> wechselst du das Modell. Weicht deine Version ab, gilt ihre eigene Hilfe.</li>
+        <li>Im Safe-Modus ("manual") fragt Claude Code vor schreibenden Aktionen. Lies den Befehl, bevor du freigibst.</li>
+      </ul>
+    </div>
+  </section>
+  <section aria-labelledby="s8">
+    <h2 id="s8">8. Ausblick: Wozu das alles?</h2>
+    <p>Du musst keine Entwicklerin werden. Aber wer die Konsole ein bisschen versteht, kann kleine, langweilige Aufgaben in einer Zeile erledigen, die sonst eine halbe Stunde Klicken kosten. Und du verstehst, was Claude Code tut, wenn es für dich arbeitet. Drei kleine Beispiele für deinen Vault, zum Ausprobieren in einer <strong>Kopie</strong> (nicht im Original):</p>
+    <div class="cards" id="outlook"></div>
+    <p class="hint" id="outlook-hint">Wähle oben dein System und deine Shell, dann erscheinen hier die passenden Befehle.</p>
+    <div class="panel">
+      <h3>Zum Weiterlesen</h3>
+      <ul class="plain">
+        <li><a href="https://automatetheboringstuff.com/" target="_blank" rel="noopener"><em>Automate the Boring Stuff with Python</em></a> von Al Sweigart, kostenlos online lesbar (Lizenz CC BY-NC-SA). Es zeigt, wie kleine Programme Dateien kopieren, umbenennen und packen, Tabellen und PDFs bearbeiten, Webseiten auslesen und E-Mails verschicken. Eigene Programme schreibst du dort in Python, einer Programmiersprache. Du brauchst dafür keine Vorkenntnisse.</li>
+        <li><a href="https://dpunkt.de/produkt/produktiv-auf-der-linux-kommandozeile/" target="_blank" rel="noopener"><em>Produktiv auf der Linux-Kommandozeile</em></a> von Daniel J. Barrett (dpunkt/O'Reilly, 2022). Es zeigt, wie du einfache Befehle zu mächtigen kombinierst, Textdateien umbaust und abfragst wie eine Datenbank und lästige Aufgaben automatisierst. Es richtet sich an Linux und die bash-Shell, die Ideen gelten aber auch auf dem Mac und in Git Bash.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<script>
+(function () {
+  var SYSTEMS = [{ id: 'win', label: 'Windows' }, { id: 'mac', label: 'macOS' }, { id: 'linux', label: 'Linux' }];
+  var SHELLS = {
+    win: [
+      { id: 'gb', label: 'Git Bash (empfohlen)', hint: 'Git Bash ist ein eigenes Fenster (Windows-Taste, "Git Bash"). Hier gelten dieselben Befehle wie auf Mac und Linux.' },
+      { id: 'ps', label: 'PowerShell', hint: 'Die Zeile beginnt mit PS und einem Pfad, zum Beispiel PS C:\\Users\\Name>.' },
+      { id: 'cmd', label: 'Eingabeaufforderung (cmd)', hint: 'Die Zeile beginnt nur mit dem Pfad, zum Beispiel C:\\Users\\Name>.' }
+    ],
+    mac: [{ id: 'zsh', label: 'Terminal (zsh)', hint: 'Das Terminal von macOS nutzt standardmäßig zsh. Die Befehle gelten auch für bash.' }],
+    linux: [{ id: 'bash', label: 'Terminal (bash)', hint: 'Die meisten Linux-Terminals nutzen bash. Die Befehle gelten auch für zsh.' }]
+  };
+  var OPEN = {
+    win: 'Windows-Taste drücken und "Git Bash" tippen. Gibt es das nicht: "Terminal", sonst "PowerShell", sonst "cmd". Notfalls Windows-Taste + R, <code>cmd</code> tippen, Enter. Nicht sicher, was du offen hast? Tippe <code>$PSVersionTable.PSVersion</code>. Kommt eine Versionsnummer, ist es PowerShell. Meldet das Fenster, dass der Befehl nicht als interner oder externer Befehl erkannt wird, ist es cmd. Meldet es "command not found", ist es Git Bash.',
+    mac: 'Cmd + Leertaste, "Terminal" tippen, Enter. Oder Launchpad, Andere, Terminal.',
+    linux: 'Meist Strg + Alt + T, sonst im Anwendungsmenü nach "Terminal" suchen.'
+  };
+  var UNIX = { zsh: 1, bash: 1, gb: 1 };
+
+  // Spielplatz: Schritte mit Befehlen je Shell. u = Mac/Linux/Git Bash.
+  var PLAY = [
+    { t: 'Wer bin ich?', why: 'Zeigt deinen Benutzernamen.', ps: 'whoami', cmd: 'whoami', u: 'whoami', what: 'Das Terminal kennt dich. Mit whoami fragst du es, wer gerade angemeldet ist.' },
+    { t: 'Wo bin ich?', why: 'Zeigt den Ordner, in dem das Terminal gerade arbeitet.', ps: 'pwd', cmd: 'cd', u: 'pwd', note: 'In der Eingabeaufforderung zeigt cd ohne Zusatz den aktuellen Ordner.', what: 'pwd steht für "print working directory". Claude Code arbeitet immer in genau dem Ordner, in dem du es startest.' },
+    { t: 'Was liegt hier?', why: 'Listet Dateien und Ordner an diesem Ort auf.', ps: 'ls', cmd: 'dir', u: 'ls', what: 'ls steht für "list". Das ist der harmloseste Befehl überhaupt. Er liest nur und verändert nichts.' },
+    { t: 'In den Desktop-Ordner wechseln', why: 'Dort legst du gleich deinen Übungsordner an.', ps: 'cd Desktop', cmd: 'cd Desktop', u: 'cd Desktop', note: 'Meldet das Terminal, dass es den Ordner nicht findet: Schau mit ls (oder dir) nach, wie er bei dir heißt, zum Beispiel Schreibtisch. Tipp: Tippe die ersten Buchstaben und drücke Tab.', what: 'cd steht für "change directory". Mit pwd (oder cd in cmd) kannst du prüfen, ob du jetzt im Desktop-Ordner bist.' },
+    { t: 'Übungsordner anlegen und hineingehen', why: 'Drei Befehle nacheinander: anlegen, hineinwechseln, dort einen weiteren Ordner anlegen.', lines: { ps: 'mkdir uebung\ncd uebung\nmkdir test\ncd test', cmd: 'mkdir uebung\ncd uebung\nmkdir test\ncd test', u: 'mkdir uebung\ncd uebung\nmkdir test\ncd test' }, note: 'Tippe die Zeilen nacheinander ein und drücke nach jeder Enter.', what: 'mkdir steht für "make directory". Du bist jetzt im Ordner test, der in uebung liegt, der auf dem Desktop liegt. Prüfe mit pwd.' },
+    { t: 'Eine Datei anlegen', why: 'echo gibt Text aus. Das Zeichen > leitet die Ausgabe in eine neue Datei um, statt sie auf den Bildschirm zu schreiben.', ps: 'echo "Hallo Workshop!" > notiz.txt', cmd: 'echo Hallo Workshop!> notiz.txt', u: 'echo "Hallo Workshop!" > notiz.txt', warn: 'Gibt es die Datei schon, überschreibt das Zeichen > ihren Inhalt ohne Nachfrage.', note: 'In cmd stehen keine Anführungszeichen, sonst landen sie mit in der Datei.', what: 'Es gab keine Ausgabe, denn der Text steht jetzt in der Datei. Schau gleich nach.' },
+    { t: 'Die Datei anzeigen', why: 'Zeigt den Inhalt direkt im Terminal, ohne einen Editor zu öffnen.', ps: 'cat notiz.txt', cmd: 'type notiz.txt', u: 'cat notiz.txt', what: 'Es erscheint "Hallo Workshop!". Das ist das, was echo vorhin in die Datei geschrieben hat. cat steht für "concatenate", zeigt aber einfach den Inhalt.' },
+    { t: 'Zwei Ebenen nach oben', why: '..  bedeutet "der Ordner darüber". Du gehst von test über uebung zurück auf den Desktop.', lines: { ps: 'cd ..\ncd ..', cmd: 'cd ..\ncd ..', u: 'cd ..\ncd ..' }, note: 'Auch hier nacheinander eintippen.', what: 'Prüfe mit pwd (oder cd in cmd). Du solltest wieder im Desktop-Ordner sein.' },
+    { t: 'Ansehen, was du löschen wirst', why: 'Bevor du etwas löschst, schau dir an, was am Ziel liegt. Das ist die wichtigste Gewohnheit.', ps: 'ls uebung -Recurse', cmd: 'dir /s uebung', u: 'ls -R uebung', what: 'Du siehst den Ordner test und darin notiz.txt. Genau das würde gleich mit verschwinden.' },
+    { t: 'Löschen mit Sicherheitsnetz', why: 'Zuerst ohne Folgen oder mit Rückfrage.', ps: 'Remove-Item -Recurse uebung -WhatIf', cmd: 'rmdir /S uebung', u: 'rm -ri uebung', warn: 'Es gibt keinen Papierkorb. Gelöscht ist gelöscht.', note: 'PowerShell: -WhatIf zeigt nur, was passieren würde, und löscht nichts. cmd: fragt einmal nach, bestätige mit J. Mac, Linux, Git Bash: -r heißt "auch alles darin", -i heißt "frag nach". Antworte bei jeder Frage mit y.', what: 'In PowerShell ist jetzt noch nichts passiert, du hast nur eine Vorschau gesehen. In cmd und bei den anderen ist der Ordner nach deiner Bestätigung gelöscht.' },
+    { t: 'Endgültig löschen (nur PowerShell)', why: 'Jetzt ohne Vorschau.', ps: 'rm -r uebung', cmd: null, cmdNa: 'In cmd hat der Befehl aus dem letzten Schritt schon gelöscht.', u: null, uNa: 'Mit rm -ri hast du im letzten Schritt schon gelöscht.', what: 'Gilt für PowerShell: rm ist dort die Kurzform von Remove-Item, und -r heißt wieder "auch alles darin".' },
+    { t: 'Prüfen, ob es weg ist', why: 'Der Ordner uebung sollte nicht mehr in der Liste stehen.', ps: 'ls', cmd: 'dir', u: 'ls', what: 'Geschafft. Du hast einen Ordner angelegt, befüllt, angesehen und wieder gelöscht, und weißt jetzt, was rm tut. Mit exit schließt du das Terminal.' }
+  ];
+  var playDone = {};
+
+  // Anatomie
+  var ANAT = [
+    { cmd: 'rm -r uebung', ps: 'Remove-Item -Recurse uebung', tokens: [['rm', 'Das Programm. rm steht für "remove": löschen, ohne Papierkorb.'], ['-r', 'Eine Option. -r steht für "recursive": auch alles, was im Ordner liegt.'], ['uebung', 'Das Ziel: der Ordner namens uebung.']], sum: 'Löscht den Ordner uebung samt Inhalt. Nicht rückgängig zu machen. Darum vorher mit ls ansehen, was drin liegt.' },
+    { cmd: 'ls -la', ps: 'ls -Force', tokens: [['ls', 'Das Programm: list, listet den Inhalt auf.'], ['-la', 'Zwei Optionen in einem: l ist die lange Liste mit Details, a zeigt auch versteckte Dateien (all).']], sum: 'Liest nur. Zeigt alles im Ordner, auch Versteckte wie .obsidian.' },
+    { cmd: 'cp a.md b.md', ps: 'Copy-Item a.md b.md', tokens: [['cp', 'Das Programm: copy, kopieren.'], ['a.md', 'Die Quelle: diese Datei wird kopiert.'], ['b.md', 'Das Ziel: so heißt die Kopie. Gibt es b.md schon, wird sie überschrieben.']], sum: 'Legt eine Kopie an. Kann aber eine bestehende Datei ersetzen.' },
+    { cmd: 'grep -rn "Wort" .', ps: 'Get-ChildItem -Recurse | Select-String "Wort"', tokens: [['grep', 'Das Programm: sucht ein Muster in Texten.'], ['-rn', 'Zwei Optionen: r durchsucht auch Unterordner, n zeigt die Zeilennummern.'], ['"Wort"', 'Das Suchmuster in Anführungszeichen.'], ['.', 'Der Punkt bedeutet "dieser Ordner". Dort beginnt die Suche.']], sum: 'Liest nur. Findet alle Stellen mit dem Wort, ändert nichts.' },
+    { cmd: 'echo "Hallo" > notiz.txt', ps: 'echo "Hallo" > notiz.txt', tokens: [['echo', 'Das Programm: gibt Text aus.'], ['"Hallo"', 'Der Text, der ausgegeben wird.'], ['>', 'Leitet die Ausgabe um, in eine Datei statt auf den Bildschirm. Überschreibt die Datei.'], ['notiz.txt', 'Die Datei, in die geschrieben wird.']], sum: 'Schreibt "Hallo" in notiz.txt und ersetzt dabei den bisherigen Inhalt.' },
+    { cmd: 'curl https://example.org/setup.sh | bash', ps: 'irm https://example.org/setup.ps1 | iex', tokens: [['curl', 'Das Programm: lädt etwas aus dem Internet.'], ['https://example.org/setup.sh', 'Die Adresse. Ein Skript, geschrieben von jemand Fremdem.'], ['|', 'Die Pipe: gibt die Ausgabe an das nächste Programm weiter.'], ['bash', 'Führt das Gelieferte als Programm aus.']], sum: 'Lädt ein Skript und führt es sofort aus. So wird auch Claude Code installiert, aber nur von der offiziellen Adresse aus der Anleitung. Bei unbekannten Adressen nie.' },
+    { cmd: 'git push', ps: 'git push', tokens: [['git', 'Das Programm für Versionsverwaltung.'], ['push', 'Der Unterbefehl: schickt deine gespeicherten Änderungen zum Server, zum Beispiel GitHub.']], sum: 'Verlässt deinen Rechner. Prüfe vorher, was du schickst und wohin.' }
+  ];
+
+  var TOPICS = [
+    { id: 'orient', title: 'Orientieren', items: [
+      { t: 'Wer bin ich?', ps: 'whoami', cmd: 'whoami', u: 'whoami' },
+      { t: 'Wo bin ich?', ps: 'pwd', cmd: 'cd', u: 'pwd' },
+      { t: 'Was liegt hier?', ps: 'ls', cmd: 'dir', u: 'ls' },
+      { t: 'Auch versteckte Dateien zeigen', why: 'Ordner wie .obsidian oder .git sind versteckt.', ps: 'ls -Force', cmd: 'dir /a', u: 'ls -la' },
+      { t: 'In einen Ordner wechseln', ps: 'cd Ordnername', cmd: 'cd Ordnername', u: 'cd Ordnername', note: 'Tab ergänzt Namen.' },
+      { t: 'Eine Ebene nach oben', ps: 'cd ..', cmd: 'cd ..', u: 'cd ..' },
+      { t: 'In den Home-Ordner', ps: 'cd ~', cmd: 'cd %USERPROFILE%', u: 'cd ~' },
+      { t: 'Ordner im Datei-Manager öffnen', ps: 'ii .', cmd: 'start .', zsh: 'open .', bash: 'xdg-open .', gb: 'explorer .' },
+      { t: 'Terminal schließen', ps: 'exit', cmd: 'exit', u: 'exit' }
+    ]},
+    { id: 'read', title: 'Lesen', items: [
+      { t: 'Eine Datei anzeigen', ps: 'cat notiz.txt', cmd: 'type notiz.txt', u: 'cat notiz.txt' },
+      { t: 'Nur den Anfang', ps: 'Get-Content notiz.md -TotalCount 5', cmd: 'more notiz.md', note: 'In cmd blättert die Leertaste, mit q beendest du.', u: 'head -n 5 notiz.md' },
+      { t: 'Nur das Ende', ps: 'Get-Content notiz.md -Tail 5', cmd: null, cmdNa: 'In cmd gibt es das nicht einfach. Nimm PowerShell oder Git Bash.', u: 'tail -n 5 notiz.md' },
+      { t: 'Wie viele Zeilen hat die Datei?', ps: '(Get-Content notiz.md).Count', cmd: 'find /c /v "" notiz.md', u: 'wc -l notiz.md' }
+    ]},
+    { id: 'search', title: 'Suchen', items: [
+      { t: 'Ein Wort in allen Notizen suchen', why: 'So findet auch Claude Code Stellen in deinem Vault.', ps: 'Get-ChildItem -Recurse -Filter *.md | Select-String "Wort"', cmd: 'findstr /s /i /n "Wort" *.md', u: 'grep -rn "Wort" --include="*.md" .' },
+      { t: 'Dateien nach Namen finden', ps: 'Get-ChildItem -Recurse -Filter "*claude*"', cmd: 'dir /s /b *claude*', u: 'find . -iname "*claude*"' },
+      { t: 'Was wurde zuletzt geändert?', why: 'Zeigt, welche Dateien Claude angefasst hat.', ps: 'Get-ChildItem -Recurse -Filter *.md | Sort-Object LastWriteTime -Descending | Select-Object -First 5 FullName,LastWriteTime', cmd: 'dir /o-d /t:w', u: 'ls -lt | head -5' }
+    ]},
+    { id: 'vault', title: 'Vault-Übung', items: [
+      { t: 'Alle Stellen mit "OKF" finden', why: 'Wechsle vorher in deinen Vault-Ordner. Das Ergebnis wird alphabetisch sortiert.', ps: 'Get-ChildItem -Recurse -Filter *.md | Select-String "OKF"', cmd: 'findstr /s /i /n "OKF" *.md', u: 'grep -r "OKF" . --include="*.md" | sort' },
+      { t: 'Bestandsaufnahme: Wie viele Notizen pro Typ?', why: 'Kombiniert Werkzeuge mit Pipes. Zählt die Zeilen "type:" im Frontmatter und sortiert nach Häufigkeit.', ps: 'Select-String -Path notizen\\*.md -Pattern "^type:" | Group-Object Line | Sort-Object Count -Descending', cmd: null, cmdNa: 'In cmd gibt es dafür keine einfache Kombination. Nimm PowerShell oder Git Bash.', u: 'grep -h "^type:" notizen/*.md | sort | uniq -c | sort -rn', note: 'Das Ergebnis zeigt zum Beispiel "3 type: Konzept". Kein Plugin und keine KI, nur eingebaute Werkzeuge.' }
+    ]},
+    { id: 'change', title: 'Ändern', items: [
+      { t: 'Ordner anlegen', ps: 'mkdir testordner', cmd: 'mkdir testordner', u: 'mkdir testordner' },
+      { t: 'Text anhängen statt überschreiben', why: 'Zwei Größerzeichen hängen an.', ps: 'Add-Content notiz.txt "Noch eine Zeile"', cmd: 'echo Noch eine Zeile>> notiz.txt', u: 'echo "Noch eine Zeile" >> notiz.txt' },
+      { t: 'Datei kopieren', warn: 'Gibt es das Ziel schon, wird es überschrieben.', ps: 'Copy-Item notiz.txt kopie.txt', cmd: 'copy notiz.txt kopie.txt', u: 'cp notiz.txt kopie.txt' },
+      { t: 'Datei verschieben oder umbenennen', ps: 'Move-Item kopie.txt neu.txt', cmd: 'move kopie.txt neu.txt', u: 'mv kopie.txt neu.txt' },
+      { t: 'Datei löschen', warn: 'Kein Papierkorb. Schau vorher mit ls (oder dir), was am Ziel liegt.', ps: 'Remove-Item neu.txt', cmd: 'del neu.txt', u: 'rm neu.txt' }
+    ]},
+    { id: 'check', title: 'Prüfen mit Git', items: [
+      { t: 'Ist Git installiert?', ps: 'git --version', cmd: 'git --version', u: 'git --version' },
+      { t: 'Was hat sich geändert?', why: 'Zeigt neue, geänderte und gelöschte Dateien. Der erste Blick nach einer Claude-Sitzung.', note: 'Funktioniert nur in einem Git-Ordner. Ein per ZIP geladenes Vault hat kein Git. Dort hilft das Obsidian-Plugin "Dateiwiederherstellung".', ps: 'git status', cmd: 'git status', u: 'git status' },
+      { t: 'Was genau, Zeile für Zeile?', note: 'Mit q verlässt du die Ansicht.', ps: 'git diff', cmd: 'git diff', u: 'git diff' },
+      { t: 'Letzte Änderungen im Verlauf', ps: 'git log --oneline -5', cmd: 'git log --oneline -5', u: 'git log --oneline -5' },
+      { t: 'Eine Datei auf den letzten Stand zurücksetzen', warn: 'Verwirft deine ungespeicherten Änderungen an dieser Datei.', ps: 'git restore notiz.md', cmd: 'git restore notiz.md', u: 'git restore notiz.md' }
+    ]},
+    { id: 'env', title: 'Programme', items: [
+      { t: 'Hilfe zu einem Befehl', why: 'Zeigt die Beschreibung, ohne etwas auszuführen.', note: 'Mit q verlässt du man.', ps: 'Get-Help Remove-Item', cmd: 'help del', zsh: 'man rm', bash: 'man rm', gb: 'rm --help' },
+      { t: 'Wo liegt das Programm claude?', why: 'Findest du hier nichts, ist es nicht im PATH.', ps: 'Get-Command claude', cmd: 'where claude', u: 'which claude' },
+      { t: 'Welche Version?', ps: 'claude --version', cmd: 'claude --version', u: 'claude --version' },
+      { t: 'Hilfe zu claude', ps: 'claude --help', cmd: 'claude --help', u: 'claude --help' },
+      { t: 'Den PATH ansehen', why: 'Die Ordner, in denen das Terminal nach Programmen sucht.', ps: '$env:Path -split ";"', cmd: 'echo %PATH%', u: 'echo $PATH | tr ":" "\\n"' },
+      { t: 'Ist mein API-Key gesetzt? (ohne ihn zu zeigen)', warn: 'Gib den Key nie im Terminal aus und füge ihn nie in Chat oder Notiz ein.', ps: 'if ($env:ANTHROPIC_API_KEY) { "gesetzt" } else { "nicht gesetzt" }', cmd: 'if defined ANTHROPIC_API_KEY (echo gesetzt) else (echo nicht gesetzt)', u: '[ -n "$ANTHROPIC_API_KEY" ] && echo gesetzt || echo nicht gesetzt' },
+      { t: 'Welche Programme laufen?', ps: 'Get-Process | Select-Object -First 10 Name,Id', cmd: 'tasklist', zsh: 'ps aux | head -10', bash: 'ps aux | head -10', gb: 'tasklist' },
+      { t: 'Erreiche ich eine Webseite?', why: 'Zeigt nur die Kopfzeilen der Antwort.', note: 'In PowerShell heißt es curl.exe, weil curl dort ein anderes Programm meint.', ps: 'curl.exe -I https://obsidian.md', cmd: 'curl -I https://obsidian.md', u: 'curl -I https://obsidian.md' },
+      { t: 'Terminal aufräumen', ps: 'cls', cmd: 'cls', u: 'clear' },
+      { t: 'Befehle von vorhin ansehen', ps: 'Get-History', cmd: 'doskey /history', u: 'history' }
+    ]}
+  ];
+
+  // Einschätzen. parts: Bausteine. seen: Nummer des Spielplatz-Schritts (1-basiert) oder null.
+  var QUIZ = [
+    { c: 'ls', lv: 'ok', parts: [['ls', 'list: zeigt den Inhalt des Ordners']], seen: 3, why: 'Listet nur auf. Ändert nichts.' },
+    { c: 'cat notiz.md', lv: 'ok', parts: [['cat', 'zeigt eine Datei an'], ['notiz.md', 'die Datei']], seen: 7, why: 'Zeigt eine Datei an. Das ist Lesen.' },
+    { c: 'grep -rn "Idee" .', lv: 'ok', parts: [['grep', 'sucht ein Muster'], ['-rn', 'auch in Unterordnern, mit Zeilennummern'], ['"Idee" .', 'das Wort, gesucht in diesem Ordner']], seen: null, why: 'Sucht nur. Verändert keine Datei.' },
+    { c: 'git status', lv: 'ok', parts: [['git', 'Programm für Versionsverwaltung'], ['status', 'zeigt, was sich geändert hat']], seen: null, why: 'Zeigt nur an, was sich geändert hat.' },
+    { c: 'cat .env', lv: 'bad', parts: [['cat', 'zeigt eine Datei an'], ['.env', 'eine Datei, in der oft Passwörter und API-Keys stehen']], seen: null, why: 'Das ist zwar Lesen, aber es gibt Zugangsdaten aus. Dann stehen sie im Chatverlauf. Bei Dateien mit Geheimnissen immer stutzen.' },
+    { c: 'mkdir neuer-ordner', lv: 'mid', parts: [['mkdir', 'make directory: legt einen Ordner an'], ['neuer-ordner', 'der Name']], seen: 5, why: 'Legt etwas an. Harmlos und leicht rückgängig zu machen.' },
+    { c: 'cp a.md b.md', lv: 'mid', parts: [['cp', 'copy: kopiert'], ['a.md', 'Quelle'], ['b.md', 'Ziel, wird überschrieben, falls vorhanden']], seen: null, why: 'Kopiert, kann aber eine bestehende b.md ersetzen.' },
+    { c: 'echo "Neu" > notiz.md', lv: 'mid', parts: [['echo', 'gibt Text aus'], ['"Neu"', 'der Text'], ['>', 'schreibt in eine Datei und überschreibt sie'], ['notiz.md', 'die Datei']], seen: 6, why: 'Ersetzt den bisherigen Inhalt von notiz.md. Gut, wenn du es willst, ärgerlich, wenn nicht.' },
+    { c: 'git commit -m "Notizen ergänzt"', lv: 'mid', parts: [['git commit', 'speichert einen Stand'], ['-m "…"', 'mit dieser Beschreibung']], seen: null, why: 'Speichert einen Stand lokal. Bleibt auf deinem Rechner und lässt sich nachvollziehen.' },
+    { c: 'rm notiz.md', lv: 'bad', parts: [['rm', 'remove: löscht'], ['notiz.md', 'die Datei']], seen: 10, why: 'Löscht ohne Papierkorb. Prüfe, welche Datei gemeint ist und ob du sie noch brauchst.' },
+    { c: 'rm -rf *', lv: 'bad', parts: [['rm', 'löscht'], ['-r', 'auch alles darin'], ['-f', 'ohne Nachfrage'], ['*', 'alles in diesem Ordner']], seen: null, why: 'Löscht alles im Ordner ohne zu fragen. Klare Gefahr, vor allem im falschen Ordner.' },
+    { c: 'git push', lv: 'bad', parts: [['git push', 'schickt Änderungen zum Server, zum Beispiel GitHub']], seen: null, why: 'Verlässt deinen Rechner. Prüfe, was und wohin.' },
+    { c: 'curl https://example.org/setup.sh | bash', lv: 'bad', parts: [['curl', 'lädt aus dem Internet'], ['|', 'gibt es weiter an'], ['bash', 'führt es aus']], seen: null, why: 'Lädt ein Skript und führt es sofort aus. Bei der offiziellen Adresse aus einer Anleitung üblich (so wird Claude Code installiert), bei unbekannten nie.' },
+    { c: 'npm install irgendein-paket', lv: 'bad', parts: [['npm', 'Paketverwaltung für JavaScript'], ['install', 'lädt und installiert Fremdsoftware']], seen: null, why: 'Installiert fremde Software. Nur, wenn du weißt, was es ist und warum es nötig ist.' }
+  ];
+  var LV = { ok: { label: 'Liest nur', cls: 'ok' }, mid: { label: 'Ändert etwas', cls: 'mid' }, bad: { label: 'Heikel', cls: 'bad' } };
+
+  var state = { system: null, shell: null, topic: 'orient', anat: 0, token: 0 };
+  var $ = function (id) { return document.getElementById(id); };
+
+  function el(tag, attrs, kids) {
+    var e = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) {
+      if (k === 'text') e.textContent = attrs[k];
+      else if (k === 'html') e.innerHTML = attrs[k];
+      else e.setAttribute(k, attrs[k]);
+    });
+    (kids || []).forEach(function (c) { e.appendChild(c); });
+    return e;
+  }
+  function pick(item) {
+    var sh = state.shell, key = UNIX[sh] ? 'u' : sh;
+    if (item.lines) return item.lines[key];
+    if (item[sh] !== undefined) return item[sh];
+    if (UNIX[sh] && item.u !== undefined) return item.u;
+    return undefined;
+  }
+  function copyText(text, btn) {
+    var done = function (msg) { btn.textContent = msg; setTimeout(function () { btn.textContent = 'Kopieren'; }, 1600); };
+    try { navigator.clipboard.writeText(text).then(function () { done('Kopiert'); }, function () { done('Von Hand kopieren'); }); }
+    catch (e) { done('Von Hand kopieren'); }
+  }
+  function cmdBlock(c) {
+    var row = el('div', { 'class': 'cmd-row' });
+    row.appendChild(el('pre', { 'class': 'code', text: c }));
+    var cb = el('button', { type: 'button', 'class': 'copy', text: 'Kopieren' });
+    cb.addEventListener('click', function () { copyText(c, cb); });
+    row.appendChild(cb);
+    return row;
+  }
+
+  function renderSystems() {
+    var box = $('systems'); box.innerHTML = '';
+    SYSTEMS.forEach(function (s) {
+      var b = el('button', { type: 'button', 'class': 'choice', text: s.label, 'aria-pressed': String(state.system === s.id) });
+      b.addEventListener('click', function () {
+        state.system = s.id; var list = SHELLS[s.id];
+        state.shell = list.length === 1 ? list[0].id : null; renderAll();
+      });
+      box.appendChild(b);
+    });
+    $('open-hint').innerHTML = state.system ? '<strong>Terminal öffnen:</strong> ' + OPEN[state.system] : 'Wähle oben dein System. Dann zeige ich dir, wie du das Terminal öffnest.';
+  }
+  function renderShells() {
+    var sec = $('shell-section');
+    if (!state.system) { sec.hidden = true; return; }
+    sec.hidden = false;
+    var list = SHELLS[state.system], box = $('shells'); box.innerHTML = '';
+    list.forEach(function (s) {
+      var b = el('button', { type: 'button', 'class': 'choice', text: s.label, 'aria-pressed': String(state.shell === s.id) });
+      b.addEventListener('click', function () { state.shell = s.id; renderAll(); });
+      box.appendChild(b);
+    });
+    var cur = list.filter(function (s) { return s.id === state.shell; })[0];
+    $('shell-hint').textContent = cur ? cur.hint : 'Nicht sicher? Steht vor dem Cursor PS und ein Pfad, ist es PowerShell. Steht nur ein Pfad wie C:\\Users\\Name>, ist es die Eingabeaufforderung. Ein Fenster mit $ am Zeilenende ist Git Bash.';
+  }
+
+  function renderPlay() {
+    var sec = $('play-section');
+    if (!state.system || !state.shell) { sec.hidden = true; return; }
+    sec.hidden = false;
+    var box = $('play'); box.innerHTML = '';
+    var n = 0;
+    PLAY.forEach(function (st, i) {
+      var c = pick(st);
+      var done = !!playDone[i]; if (done) n++;
+      var card = el('div', { 'class': 'cmd-card' + (done ? ' done' : '') });
+      var head = el('div', { 'class': 'cmd-head' });
+      head.appendChild(el('span', { 'class': 'stepno', text: (i + 1) + '.' }));
+      head.appendChild(el('h3', { text: st.t }));
+      card.appendChild(head);
+      if (st.why) card.appendChild(el('p', { 'class': 'note', text: st.why }));
+      if (c) card.appendChild(cmdBlock(c));
+      else card.appendChild(el('p', { 'class': 'na', text: (UNIX[state.shell] ? st.uNa : st.cmdNa) || 'Dieser Schritt entfällt in deinem Terminal.' }));
+      if (c && st.note) card.appendChild(el('p', { 'class': 'note', text: st.note }));
+      if (st.warn) card.appendChild(el('p', { 'class': 'warn', text: st.warn }));
+      var act = el('div', { 'class': 'actions' });
+      var rv = el('p', { 'class': 'reveal', text: st.what, hidden: '' });
+      var b1 = el('button', { type: 'button', 'class': 'small', text: 'Was ist passiert?' });
+      b1.addEventListener('click', function () { rv.hidden = !rv.hidden; });
+      var b2 = el('button', { type: 'button', 'class': 'small', text: done ? 'Als offen markieren' : 'Erledigt' });
+      b2.addEventListener('click', function () { playDone[i] = !playDone[i]; renderPlay(); renderQuiz(); });
+      act.appendChild(b1); act.appendChild(b2);
+      card.appendChild(act); card.appendChild(rv);
+      box.appendChild(card);
+    });
+    $('progress').textContent = n + ' von ' + PLAY.length + ' Schritten erledigt';
+  }
+
+  function renderAnat() {
+    var pickBox = $('anat-pick'); pickBox.innerHTML = '';
+    ANAT.forEach(function (a, i) {
+      var b = el('button', { type: 'button', 'class': 'choice', text: a.cmd, 'aria-pressed': String(state.anat === i) });
+      b.style.fontFamily = 'ui-monospace, Menlo, Consolas, monospace'; b.style.fontSize = '.85rem';
+      b.addEventListener('click', function () { state.anat = i; state.token = 0; renderAnat(); });
+      pickBox.appendChild(b);
+    });
+    var a = ANAT[state.anat], box = $('anat'); box.innerHTML = '';
+    var row = el('div', { 'class': 'tokens', role: 'group', 'aria-label': 'Bausteine' });
+    a.tokens.forEach(function (t, i) {
+      var b = el('button', { type: 'button', 'class': 'token', text: t[0], 'aria-pressed': String(state.token === i) });
+      b.addEventListener('click', function () { state.token = i; renderAnat(); });
+      row.appendChild(b);
+    });
+    box.appendChild(el('p', { 'class': 'hint', text: 'Klicke auf einen Baustein:' }));
+    box.appendChild(row);
+    box.appendChild(el('p', { 'class': 'reveal', text: a.tokens[state.token][1] }));
+    box.appendChild(el('p', { html: '<strong>Insgesamt:</strong> ' }));
+    box.lastChild.appendChild(document.createTextNode(a.sum));
+    if (a.ps && a.ps !== a.cmd) box.appendChild(el('p', { 'class': 'note', text: 'PowerShell-Schreibweise: ' + a.ps }));
+  }
+
+  function renderHelp() {
+    var h = { gb: '<code>rm --help</code> (Programm und Hilfe-Option), oder im Hilfe-Fenster mit q beenden.', ps: '<code>Get-Help Remove-Item</code>', cmd: '<code>help del</code>', zsh: '<code>man rm</code> (mit q beenden)', bash: '<code>man rm</code> (mit q beenden)' };
+    $('helpcmd').innerHTML = state.shell ? h[state.shell] : '<code>rm --help</code>, <code>man rm</code> (Mac/Linux), <code>Get-Help Remove-Item</code> (PowerShell) oder <code>help del</code> (cmd). Wähle oben deine Shell, dann bekommst du den passenden Befehl.';
+  }
+
+  function renderTabs() {
+    var box = $('tabs'); box.innerHTML = '';
+    TOPICS.forEach(function (t) {
+      var b = el('button', { type: 'button', 'class': 'tab', role: 'tab', text: t.title, 'aria-selected': String(state.topic === t.id) });
+      b.addEventListener('click', function () { state.topic = t.id; renderTabs(); renderCards(); });
+      box.appendChild(b);
+    });
+  }
+  function renderCards() {
+    var box = $('cards'); box.innerHTML = '';
+    var topic = TOPICS.filter(function (t) { return t.id === state.topic; })[0];
+    topic.items.forEach(function (item) {
+      var card = el('div', { 'class': 'cmd-card' });
+      card.appendChild(el('h3', { text: item.t }));
+      if (item.why) card.appendChild(el('p', { 'class': 'note', text: item.why }));
+      var c = pick(item);
+      if (c) card.appendChild(cmdBlock(c));
+      else card.appendChild(el('p', { 'class': 'na', text: item.cmdNa || 'Für diese Shell gibt es dafür keinen einfachen Befehl.' }));
+      if (item.note && c) card.appendChild(el('p', { 'class': 'note', text: item.note }));
+      if (item.warn) card.appendChild(el('p', { 'class': 'warn', text: item.warn }));
+      box.appendChild(card);
+    });
+  }
+  function renderCommands() {
+    var sec = $('cmd-section');
+    if (!state.system || !state.shell) { sec.hidden = true; return; }
+    sec.hidden = false; renderTabs(); renderCards();
+  }
+
+  function renderQuiz() {
+    var box = $('quiz'); box.innerHTML = '';
+    QUIZ.forEach(function (q) {
+      var card = el('div', { 'class': 'q' });
+      card.appendChild(el('pre', { 'class': 'code', text: q.c }));
+      var ul = el('ul', { 'class': 'parts' });
+      q.parts.forEach(function (p) { ul.appendChild(el('li', { html: '<code></code> ' })); ul.lastChild.firstChild.textContent = p[0]; ul.lastChild.appendChild(document.createTextNode(p[1])); });
+      card.appendChild(ul);
+      var seenDone = q.seen !== null && playDone[q.seen - 1];
+      var badgeText = q.seen === null ? 'Erklärt, aber nicht im Spielplatz geübt' : (seenDone ? 'Im Spielplatz geübt (Schritt ' + q.seen + ')' : 'Im Spielplatz üben: Schritt ' + q.seen);
+      card.appendChild(el('span', { 'class': 'badge' + (seenDone ? ' done' : ''), text: badgeText }));
+      var rate = el('div', { 'class': 'rate', role: 'group', 'aria-label': 'Deine Einschätzung' });
+      var out = el('p', { 'class': 'verdict', hidden: '' });
+      ['ok', 'mid', 'bad'].forEach(function (k) {
+        var b = el('button', { type: 'button', text: LV[k].label });
+        b.addEventListener('click', function () {
+          out.className = 'verdict ' + LV[q.lv].cls;
+          out.textContent = (k === q.lv ? 'Richtig. ' : 'Anders: ' + LV[q.lv].label + '. ') + q.why;
+          out.hidden = false;
+        });
+        rate.appendChild(b);
+      });
+      card.appendChild(rate); card.appendChild(out);
+      box.appendChild(card);
+    });
+  }
+
+
+  var OUTLOOK = [
+    { t: 'Wie viele Notizen habe ich?', why: 'Zählt die Markdown-Dateien im aktuellen Ordner.', u: 'ls *.md | wc -l', ps: '(Get-ChildItem *.md).Count', cmd: 'dir /b *.md | find /c ".md"' },
+    { t: 'Alle .txt-Dateien in .md umbenennen', why: 'Hundert Dateien, ein Befehl. Probiere es in einem Testordner.', warn: 'Benennt wirklich um. Teste zuerst in einer Kopie.', u: 'for f in *.txt; do mv "$f" "${f%.txt}.md"; done', ps: 'Get-ChildItem *.txt | Rename-Item -NewName { $_.Name -replace \'\\.txt$\', \'.md\' }', cmd: 'ren *.txt *.md' },
+    { t: 'Sicherung mit Datum im Namen', why: 'Packt den ganzen Ordner in ein Archiv, zum Beispiel backup-2026-12-18.', warn: 'Lege das Archiv nicht in den Ordner, den du packst.', u: 'tar -czf "../backup-$(date +%F).tar.gz" .', ps: 'Compress-Archive -Path * -DestinationPath "..\\backup-$(Get-Date -Format yyyy-MM-dd).zip"', cmd: null, cmdNa: 'In cmd gibt es dafür keinen einfachen Befehl. Nimm PowerShell oder Git Bash.' }
+  ];
+  function renderOutlook() {
+    var box = $('outlook'); box.innerHTML = '';
+    $('outlook-hint').hidden = !!(state.system && state.shell);
+    if (!state.system || !state.shell) return;
+    OUTLOOK.forEach(function (item) {
+      var card = el('div', { 'class': 'cmd-card' });
+      card.appendChild(el('h3', { text: item.t }));
+      card.appendChild(el('p', { 'class': 'note', text: item.why }));
+      var c = pick(item);
+      if (c) card.appendChild(cmdBlock(c)); else card.appendChild(el('p', { 'class': 'na', text: item.cmdNa }));
+      if (item.warn) card.appendChild(el('p', { 'class': 'warn', text: item.warn }));
+      box.appendChild(card);
+    });
+  }
+  function renderAll() { renderSystems(); renderShells(); renderPlay(); renderHelp(); renderCommands(); renderOutlook(); }
+  renderAll(); renderAnat(); renderQuiz();
+})();
+</script>
+</body>
+</html>

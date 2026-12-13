@@ -195,7 +195,7 @@ const STEPS = [
     <p><b>Einstellungen → Obsidian-Erweiterungen → Dateiwiederherstellung</b> einschalten. Wie du damit eine alte Fassung zurückholst: ${note("Dateiwiederherstellung")}.</p>
     ${fold("Antworten wirken schwach?", "<p>In Claudian <code>/model</code> eintippen und <b>Sonnet</b> mit Effort <b>Medium</b> wählen – läuft sehr zuverlässig.</p>")}` },
   { id: "B7b", part: "Teil B · Claude", title: "Web Clipper (optional)", body: () => `
-    <p>Damit speicherst du Webseiten direkt als Notiz. Brauchst du erst in Kapitel 4, Teil 2 – und auch dort nicht zwingend: Zwei fertige Beispiel-Clips liegen schon im Ordner <code>Clippings/</code>.</p>
+    <p>Damit speicherst du Webseiten direkt als Notiz. Brauchst du erst in Kapitel 5, Teil 2 – und auch dort nicht zwingend: Zwei fertige Beispiel-Clips liegen schon im Ordner <code>Clippings/</code>.</p>
     <ol>
       <li><a href="https://obsidian.md/clipper" target="_blank" rel="noopener">obsidian.md/clipper</a> → Version für deinen Browser installieren.</li>
       <li>Clipper-Symbol im Browser klicken, Workshop-Vault als Ziel wählen.</li>
@@ -205,8 +205,8 @@ const STEPS = [
   { id: "END", part: "Fertig", title: "Geschafft! 🎉", body: () => `
     <p>Alles installiert. So geht es weiter – in Obsidian, links im Dateibaum:</p>
     <ul>
-      <li><b>Workshop-Weg:</b> <code>04-ki-second-brain</code> → <code>1-plugin-setup-und-chat</code></li>
-      <li><b>Wartezeit überbrücken:</b> <code>01-obsidian-und-markdown</code></li>
+      <li><b>Workshop-Weg:</b> <code>05-ki-second-brain</code> → <code>1-plugin-setup-und-chat</code></li>
+      <li><b>Wartezeit überbrücken:</b> <code>04-obsidian</code></li>
       <li><b>Später:</b> Bonus-Kapitel – Installation dafür in <a href="${REPO}/blob/main/00-installation-bonus.md" target="_blank" rel="noopener">00-installation-bonus</a></li>
     </ul>
     <p><small>Claude wieder loswerden? ${note("Claude wieder entfernen")}.</small></p>

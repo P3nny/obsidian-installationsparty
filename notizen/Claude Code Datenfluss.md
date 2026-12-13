@@ -9,7 +9,7 @@ Häufige Fragen aus dem Workshop dazu, was eigentlich passiert, wenn Claude übe
 
 **Kommt auf deinen Kontotyp an — kein einheitliches „Nein":**
 
-- **Pro/Max-Abo** (die meisten hier): Anthropic **darf** deine Chats fürs Training nutzen, **wenn** der Schalter unter [claude.ai/settings/data-privacy-controls](https://claude.ai/settings/data-privacy-controls) aktiv ist. Standardmäßig ist das ein Opt-in/Opt-out — kontrollier ihn selbst.
+- **Free, Pro oder Max:** Anthropic **darf** deine Chats fürs Training nutzen, **wenn** der Schalter unter [claude.ai/settings/data-privacy-controls](https://claude.ai/settings/data-privacy-controls) aktiv ist. Standardmäßig ist das ein Opt-in/Opt-out — kontrollier ihn selbst.
 - **API-Key:** grundsätzlich **kein** Training mit deinen Daten, außer du meldest dich aktiv für Anthropics Partnerprogramm an.
 
 Claudian ändert daran nichts — es nutzt im Hintergrund dieselbe Claude Code CLI, dieselben Regeln gelten unverändert.
@@ -22,7 +22,7 @@ Was danach mit diesem Inhalt passiert, regelt die Aufbewahrungsfrist deines Kont
 
 | Kontotyp | Ohne Trainingsfreigabe | Mit Trainingsfreigabe |
 |---|---|---|
-| Pro/Max | 30 Tage | 5 Jahre |
+| Free/Pro/Max | 30 Tage | 5 Jahre |
 | API (Standard) | 30 Tage | — |
 | Enterprise (Zero Data Retention) | 0 Tage (nur zur Missbrauchsprüfung) | — |
 
@@ -30,7 +30,7 @@ Was danach mit diesem Inhalt passiert, regelt die Aufbewahrungsfrist deines Kont
 
 Claude Code speichert jede Unterhaltung als eigene Datei unter `~/.claude/projects/…` auf deinem Rechner — im Klartext, aber **außerhalb deines Vaults** und nicht als `.md`-Datei. Obsidian durchsucht ausschließlich den Vault-Ordner; diese Datei sieht es strukturell gar nicht.
 
-Nur was Claude **ausdrücklich in eine Vault-Notiz schreibt** — genau der Second-Brain-Kreislauf aus Kapitel 4 („Schreib das Ergebnis als neue Notiz …") — wird tatsächlich Teil deines Second Brain. Der Rest der Unterhaltung bleibt in dieser separaten Datei und verschwindet für Obsidian im Nichts, sobald die lokale Aufbewahrungsfrist (`cleanupPeriodDays`, standardmäßig 30 Tage) abläuft.
+Nur was Claude **ausdrücklich in eine Vault-Notiz schreibt** — genau der Second-Brain-Kreislauf aus Kapitel 5 („Schreib das Ergebnis als neue Notiz …") — wird tatsächlich Teil deines Second Brain. Der Rest der Unterhaltung bleibt in dieser separaten Datei und verschwindet für Obsidian im Nichts, sobald die lokale Aufbewahrungsfrist (`cleanupPeriodDays`, standardmäßig 30 Tage) abläuft.
 
 ## Kann ich meine Claude-Skills, -Chats oder -Prompts in Obsidian organisieren?
 
@@ -48,7 +48,7 @@ claude --resume
 
 Voraussetzung: Du startest Claude aus **demselben Ordner**, in dem die Session ursprünglich lief — bei dir also aus dem Vault-Ordner heraus.
 
-**Wichtige Einschränkung:** `--resume` findet ausschließlich CLI-Sessions (also auch die über Claudian geführten). Chats im **claude.ai-Browser-Tab** sind ein komplett getrenntes System — eigener Verlauf, serverseitig bei Anthropic gespeichert, ohne jede Verbindung zu `~/.claude/projects/`. Eine Brücke zwischen beiden gibt es nicht (die Community fragt bei Anthropic sogar aktiv danach). Genau diese Trennung erlebst du praktisch in Übung 3 aus Kapitel 4, Teil 1.
+**Wichtige Einschränkung:** `--resume` findet ausschließlich CLI-Sessions (also auch die über Claudian geführten). Chats im **claude.ai-Browser-Tab** sind ein komplett getrenntes System — eigener Verlauf, serverseitig bei Anthropic gespeichert, ohne jede Verbindung zu `~/.claude/projects/`. Eine Brücke zwischen beiden gibt es nicht (die Community fragt bei Anthropic sogar aktiv danach). Genau diese Trennung erlebst du praktisch in Übung 3 aus Kapitel 5, Teil 1.
 
 ### Warum nicht einfach `.claude/projects` in den Vault legen?
 
@@ -60,4 +60,4 @@ Naheliegender Gedanke, aber zwei konkrete Probleme sprechen dagegen:
 
 ### Der Weg, der zur Second-Brain-Philosophie passt
 
-Statt die technische Rohdatei in den Vault zu zwingen: Wenn eine Erkenntnis aus einem Chat dauerhaft bleiben soll, lass Claude sie **explizit als Notiz schreiben** — genau der Kreislauf aus Kapitel 4 („Schreib das Ergebnis als neue Notiz und verlink sie mit …"). Das Ergebnis ist lesbar, durchsuchbar, versionierbar und enthält nur das, was wirklich wertvoll ist, statt der kompletten technischen Unterhaltung. Für den Rest — schnell mal weitermachen, wo man aufgehört hat — reicht `claude --resume`.
+Statt die technische Rohdatei in den Vault zu zwingen: Wenn eine Erkenntnis aus einem Chat dauerhaft bleiben soll, lass Claude sie **explizit als Notiz schreiben** — genau der Kreislauf aus Kapitel 5 („Schreib das Ergebnis als neue Notiz und verlink sie mit …"). Das Ergebnis ist lesbar, durchsuchbar, versionierbar und enthält nur das, was wirklich wertvoll ist, statt der kompletten technischen Unterhaltung. Für den Rest — schnell mal weitermachen, wo man aufgehört hat — reicht `claude --resume`.

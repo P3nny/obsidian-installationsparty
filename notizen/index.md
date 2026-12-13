@@ -23,7 +23,7 @@ type: Index
 - [[SOP]] — Standard Operating Procedure, das Konzept
 - [[Django Girls]] — Quelle für Bonus-Command-Line und -Git
 
-## Übungsmaterial (Kapitel 4, KI-Second-Brain)
+## Übungsmaterial (Kapitel 5, KI-Second-Brain)
 
 - [[Kundenprojekt-Lotos]] — Beispiel-Kundenprojekt
 - [[Arbeitspräferenzen]] — Beispiel-Präferenznotiz

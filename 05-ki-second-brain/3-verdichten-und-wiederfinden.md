@@ -20,7 +20,7 @@ Drei getrennte Prompts, damit du jede Fähigkeit einzeln siehst. Nimm dafür `no
 
 **Jetzt nochmal die Graph-Ansicht öffnen.** Der einsame Punkt von eben hängt am Netz. Das ist keine Kosmetik — dazu gleich.
 
-*Der dritte Prompt ist übrigens Luhmanns Prinzip aus Kapitel 1, nur automatisiert: ein Gedanke pro Notiz. Vorher musste man das selbst diszipliniert durchhalten.*
+*Der dritte Prompt ist übrigens Luhmanns Prinzip aus Kapitel 4, nur automatisiert: ein Gedanke pro Notiz. Vorher musste man das selbst diszipliniert durchhalten.*
 
 ## 2. Verdichten, zweite Stufe: aus einem Clip wird Wissen
 

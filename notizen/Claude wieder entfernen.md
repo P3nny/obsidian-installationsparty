@@ -3,7 +3,7 @@ type: Anleitung
 sources: https://code.claude.com/docs/en/setup
 ---
 
-Du willst Claude nicht dauerhaft auf deinem Rechner? So baust du alles aus [[00-installation#Teil B: Vor Kapitel 4 (KI-Second-Brain)|Teil B]] wieder zurück. **Obsidian und deine Notizen bleiben unangetastet.**
+Du willst Claude nicht dauerhaft auf deinem Rechner? So baust du alles aus [[00-installation#Teil B: Claude Code und Claudian|Teil B]] wieder zurück. **Obsidian und deine Notizen bleiben unangetastet.**
 
 Reihenfolge einhalten – sonst legt ein noch laufendes Programm gelöschte Ordner neu an.
 

@@ -37,7 +37,7 @@ Im Alltag musst du dafür kein Terminal öffnen — die Externe Erweiterung **Ob
 
 **Nachteil:** technisch anspruchsvoller als die beiden Optionen oben — du musst Git-Grundbefehle kennen (`commit`, `push`, `pull`) und mit Merge-Konflikten umgehen können, falls doch mal zwei Geräte gleichzeitig etwas ändern.
 
-**Voraussetzung in jedem Fall:** Grundkenntnisse der Command Line — Git wird über das Terminal bedient. Mehr dazu im Bonus-Kapitel Command Line, danach im Bonus-Kapitel Git, wo genau dieser Workflow Schritt für Schritt erklärt wird.
+**Voraussetzung in jedem Fall:** Grundkenntnisse der Command Line — Git wird über das Terminal bedient. Mehr dazu in Kapitel 2 (Command Line), danach im Bonus-Kapitel Git, wo genau dieser Workflow Schritt für Schritt erklärt wird.
 
 ---
 

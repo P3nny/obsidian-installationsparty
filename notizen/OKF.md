@@ -2,7 +2,7 @@
 type: Format
 ---
 
-Format, um Notizen mit Struktur, Herkunft und Vertrauensstatus zu versehen — kurz: OKF. (Details folgen in Kapitel 4, Teil 5)
+Format, um Notizen mit Struktur, Herkunft und Vertrauensstatus zu versehen — kurz: OKF. (Details folgen in Kapitel 5, Teil 5)
 
 Ursprünglich für Datenkataloge in Unternehmen entwickelt (Google), im Kern aber eine einfache Idee: Jede Markdown-Datei bekommt ein kleines YAML-Frontmatter, das festhält, woher eine Information stammt, wer sie erstellt und wer sie geprüft hat. Menschen wie automatisierte Systeme können dadurch entscheiden, ob sie sich auf eine Notiz verlassen können, ohne sie jedes Mal neu zu prüfen.
 

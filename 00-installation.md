@@ -14,18 +14,20 @@ Der Kurs fragt zuerst nach Betriebssystem, Adminrechten und KI-Zugang und zeigt 
 
 ## Was wird wann gebraucht?
 
-| Kapitel                                                 | Werkzeug                                            | Teil                                                                   |
-| ------------------------------------------------------- | --------------------------------------------------- | ---------------------------------------------------------------------- |
-| `01-obsidian-und-markdown/`                             | Obsidian + Vault                                    | **[[#Teil A: Basis — vor Kapitel 1\|Teil A]]**                         |
-| `02-sync-mehrere-geraete/`, `03-vaults-und-graph-view/` | nichts zusätzlich                                   | —                                                                      |
-| `04-ki-second-brain/`                                   | Terminal, Claude Code CLI, Claudian — Web Clipper   | **[[#Teil B: Vor Kapitel 4 (KI-Second-Brain)\|Teil B]]**               |
-| Bonus-Kapitel (Power-Usecase, Command Line, Git)        | siehe [[00-installation-bonus\|Installation Bonus]] | Teil C–E                                                               |
+| Kapitel | Werkzeug | Teil |
+| --- | --- | --- |
+| `01-claude-im-browser/` | Browser, claude.ai-Konto (Free reicht) | — |
+| `02-command-line/` | Terminal (ist schon da), Vault-Ordner | **[[#Teil A: Obsidian und Vault\|Teil A]]**, nur Schritt A1 |
+| `03-claude-code/` | Claude Code CLI | **[[#Teil B: Claude Code und Claudian\|Teil B]]**, B4–B6 |
+| `04-obsidian/` | Obsidian + Vault | **[[#Teil A: Obsidian und Vault\|Teil A]]** |
+| `05-ki-second-brain/` | Claudian, optional Web Clipper | **[[#Teil B: Claude Code und Claudian\|Teil B]]**, B7–B7b |
+| Bonus-Kapitel (Sync, Power-Usecase, Git) | siehe [[00-installation-bonus\|Installation Bonus]] | Teil C–E |
 
-# Teil A: Basis — vor Kapitel 1
+# Teil A: Obsidian und Vault
 
 Vault herunterladen (A1), Obsidian installieren (A2), Vault öffnen (A3): [im Kurs ab A1](https://obsidian-installationsparty.netlify.app/#A1).
 
-# Teil B: Vor Kapitel 4 (KI-Second-Brain)
+# Teil B: Claude Code und Claudian
 
 Terminal (B4), Claude Code CLI (B5), [[PATH]] eintragen (B5b), Anmelden (B6), Claudian + Safe-Modus (B7), Web Clipper optional (B7b): [im Kurs ab B4](https://obsidian-installationsparty.netlify.app/#B4).
 
@@ -33,4 +35,4 @@ Kein Claude-Abo, Firmenrechner oder es klemmt? Im Workshop Bescheid sagen – es
 
 ---
 
-*Bonus-Kapitel (Power-Usecase, Command Line, Git)? Weiter mit [[00-installation-bonus|Installation Bonus]].*
+*Bonus-Kapitel (Power-Usecase, Git) oder mehr Werkzeuge für die Command Line? Weiter mit [[00-installation-bonus|Installation Bonus]].*

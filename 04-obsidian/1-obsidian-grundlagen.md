@@ -56,4 +56,4 @@ Die Obsidian-Community ist ungewöhnlich aktiv und hat für fast jeden Anwendung
 5. **Ordner vs. Tags:** Ein Tag entsteht einfach durch `#` direkt im Notiztext, z. B. `#beispiel`. Er erscheint danach automatisch in der Tags-Übersicht in der Seitenleiste.
 
 Weiter mit: 
-[[1-vaults-und-graph-view]] oder erst [[1-sync]]
+[[3-vaults-und-graph-view]] oder als Bonus [[1-sync]]

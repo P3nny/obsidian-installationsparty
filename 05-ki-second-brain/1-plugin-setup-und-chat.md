@@ -18,7 +18,7 @@ Claudian ist das Obsidian-Plugin, das Claude direkt in deinen Vault holt. Im Hin
 
 *Häufige Frage an dieser Stelle: Werden meine Notizen fürs KI-Training verwendet, und warum weiß Obsidian nichts von früheren Chats? Beides beantwortet [[Claude Code Datenfluss]]. Sorgen wie „Können Hacker darüber an meinen Rechner?“ beantwortet [[Claude Code Sicherheit]].*
 
-**Voraussetzung für dieses Kapitel:** Du solltest dein Terminal kennen und Claude Code CLI und Claudian müssen installiert sein. Falls Du das noch nicht hast, bitte erst zu [[00-installation#Teil B: Vor Kapitel 4 (KI-Second-Brain)|Installation, Teil B]]. 
+**Voraussetzung für dieses Kapitel:** Du solltest dein Terminal kennen und Claude Code CLI und Claudian müssen installiert sein. Falls Du das noch nicht hast, bitte erst zu [[00-installation#Teil B: Claude Code und Claudian|Installation, Teil B]]. 
 
 ---
 
@@ -34,8 +34,8 @@ Bevor es an die Übungen geht, kurz die Begründung, warum das ganze Setup — M
 | Struktur erkennbar | ja, `#`-Überschriften markieren klar Abschnitte | oft verloren (Layout ≠ Struktur) | teilweise, aber mit Rauschen vermischt |
 | Diffbar/versionierbar (Git) | ja, Zeile für Zeile | nein, binär | nein, binär |
 | Werkzeug-unabhängig | jeder Texteditor öffnet es, auch in 20 Jahren noch | proprietäres Rendering nötig | an Microsoft-Ökosystem gebunden |
-| Metadaten maschinenlesbar | ja — als [[Frontmatter]], siehe Kapitel 3 | nein, nur separat denkbar | nur versteckt in Word-eigenen Feldern |
-| Durchsuchbar mit Bordmitteln | ja — auch ganz ohne KI, mit einem einzigen Terminal-Befehl (siehe Bonus-Kapitel Command Line) | nein, erst Text-Extraktion nötig | nein, erst Konvertierung nötig |
+| Metadaten maschinenlesbar | ja — als [[Frontmatter]], siehe Kapitel 4 | nein, nur separat denkbar | nur versteckt in Word-eigenen Feldern |
+| Durchsuchbar mit Bordmitteln | ja — auch ganz ohne KI, mit einem einzigen Terminal-Befehl (siehe Kapitel 2, Command Line) | nein, erst Text-Extraktion nötig | nein, erst Konvertierung nötig |
 
 **Weitere Aspekte, die für dieses Setup sprechen:**
 
@@ -97,8 +97,8 @@ Schau in der Dateiliste nach — die Notiz ist wirklich da, ganz ohne dass du se
 | Ablauf | eine Antwort, fertig | plant, handelt, prüft das Ergebnis, bessert nach |
 | Beispiel hier | „So könnte deine Notiz aussehen: ..." | Notiz existiert tatsächlich im Vault |
 
-Dafür nutzt Claudian im Hintergrund dieselbe Kommandozeile, die du in der Installation ([[00-installation#Teil B: Vor Kapitel 4 (KI-Second-Brain)|Teil B, Schritt B5]]) mit `claude --version` kurz angetestet hast — nur eben automatisiert statt von dir selbst getippt.
+Dafür nutzt Claudian im Hintergrund dieselbe Kommandozeile, die du in der Installation ([[00-installation#Teil B: Claude Code und Claudian|Teil B, Schritt B5]]) mit `claude --version` kurz angetestet hast — nur eben automatisiert statt von dir selbst getippt.
 
-**Neugierig, was da im Hintergrund wirklich passiert?** Genau darum geht's im **Bonus-Kapitel [[1-command-line]]**.
+**Was da im Hintergrund passiert**, hast du in Kapitel 2 ([[1-command-line|Command Line]]) und Kapitel 3 (Claude Code) selbst ausprobiert.
 
 **Weiter geht's in Teil 2 [[2-wissen-reinholen]]:** Wie Wissen überhaupt in den Vault kommt — per Web Clipper aus dem Browser und als hingekritzelte Rohnotiz.

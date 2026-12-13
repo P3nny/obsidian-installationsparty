@@ -10,16 +10,20 @@ Live-Workshop (Zoom + Breakout-Rooms) für eine technisch heterogene, überwiege
 00-installation.md      Kurzseite: Link zum Kurs + Tabelle „Was wird wann gebraucht?"
 installation-interaktiv/ Pflichtteil A+B als interaktiver HTML/CSS/JS-Kurs (Netlify, netlify.toml im Root). Fragt OS/Admin/KI-Zugang ab, zeigt nur passende Befehle. Schritt-IDs A1–A3, B0, B4, B5, B5b (PATH, regulär nötig), B6, B7, B7b; Anker #B5, Vorbelegung ?os=win&shell=cmd&admin=nein&ki=abo
 00-installation-bonus.md Optionale Teile: C=Kern-Plugins+Cron (vor Power-Usecase), D=Command-Line-Werkzeuge, E=Git — bewusst getrennt gehalten, damit Teilnehmerinnen, die nur A+B brauchen, nicht durch die Bonus-Schritte scrollen müssen
-01-obsidian-und-markdown/
-02-sync-mehrere-geraete/
-03-vaults-und-graph-view/
-04-ki-second-brain/         (5 Teile: Plugin-Setup&Chat, Wissen-reinholen/Web-Clipper, Verdichten&Wiederfinden, Eigenes-Wissen, OKF)
-bonus-power-usecases-obsidian/ (Bonus, kein Pflichtkapitel: Templates, Automatisierungs-Ausblick, Cron, kurz Bases/Canvas)
-bonus-command-line/         (Pull-Marketing aus Kapitel 4, kein Pflichtkapitel)
-notizen/                    Konzept-/Begriffsnotizen, dienen zugleich als Demo-Material (Graph-Ansicht, Bases, Canvas, KI-Übungen)
-Clippings/                  Beispiel-Clips des Web Clippers, Rohmaterial für Kapitel 4 Teil 2/3
+01-claude-im-browser/       claude.ai (Free reicht): Steckbrief-Webseite, Excel-Tabelle; Beispiel „Patricia Ennenbach.html" (Speakerin-Seite)
+02-command-line/            kommandozeile-interaktiv.html (Workshop: Abschnitte 1–3), 1-command-line.md (Nachlesen, inkl. Mariechen-GIF als Extra), Cheatsheet, skript-uebung/ (12 Foto-Ordner + Aufgabe.md, Runde 1 Browser)
+03-claude-code/             Claude Code CLI: Sicherheit, Skript-Übung Runde 2 (Playbook folgt)
+04-obsidian/                Grundlagen, Markdown-Cheatsheet, Vaults & Graph-Ansicht
+05-ki-second-brain/         (5 Teile: Plugin-Setup&Chat, Wissen-reinholen/Web-Clipper, Verdichten&Wiederfinden, Eigenes-Wissen, OKF)
+bonus-sync/                 Sync auf mehreren Geräten
+bonus-power-usecases-obsidian/ (Templates, Automatisierungs-Ausblick, Cron, kurz Bases/Canvas)
 bonus-git/                  Git-Grundlagen + Plugin „Obsidian Git"
+notizen/                    Konzept-/Begriffsnotizen, dienen zugleich als Demo-Material (Graph-Ansicht, Bases, Canvas, KI-Übungen)
+Clippings/                  Beispiel-Clips des Web Clippers, Rohmaterial für Kapitel 5 Teil 2/3
+Intro-Workshop-Obsidian-Claude.md + Intro-Folien-Vorlage.md   Folien (Advanced Slides), Kopfzeile in der Vorlage
 ```
+
+Reihenfolge seit Dez. 2026 = Tagesablauf des Vor-Ort-Workshops; der Online-Workshop nutzt dieselbe Struktur. Installations-Teil-Überschriften („Teil A: Obsidian und Vault", „Teil B: Claude Code und Claudian") enthalten bewusst keine Kapitelnummern.
 
 **Wichtig bei Strukturänderungen:** Kapitel-Nummern werden im Fließtext quervermerkt („siehe Kapitel 3" etc.) — bei Umbenennung/Umsortierung IMMER per `grep -rn "Kapitel [0-9]"` alle Dateien durchsuchen und Referenzen mitziehen.
 
@@ -31,8 +35,8 @@ Jede Änderung soll so wenig Tokens wie möglich kosten — beim Schreiben *und*
 - **Verweise statt Kopien.** Das Konzept in die Begriffsnotiz (`notizen/`), das Kapitel verlinkt nur `[[Begriff]]`. Installationsschritte A+B gehören ausschließlich in `installation-interaktiv/kurs.js`, Bonus C–E in `00-installation-bonus.md`; Kapitel verweisen auf `[[00-installation#Teil B: …]]` mit „Schritt B7b" (Kurs-URL steht nur in `00-installation.md` und auf der Intro-Folie „Heute“) statt die Anleitung zu wiederholen. Wiederkehrende Konzepte (z. B. PATH) gehören in eine eigene Notiz statt an mehreren Installationsschritten neu erklärt zu werden — siehe [[PATH]].
 - **Installations-Texte extra knapp halten.** Teilnehmerinnen lesen hier kaum Fließtext, sie springen von Codeblock zu Codeblock. Hintergrunderklärungen (das "Warum") gehören ins Kapitel oder in eine Notiz, nicht in die Installationsanleitung — dort zählt nur die nötige Handlung plus der Fehlerfall.
 - **Beim Ändern nur den betroffenen Absatz anfassen**, nicht ganze Dateien neu schreiben. Gezielte Edits statt Komplett-Neufassungen.
-- **Diese Datei sind die Autorinnen-Regeln** und liegt bewusst in `.claude/`, damit sie nicht in die Vaults der Teilnehmerinnen kopiert wird (Server-Abgleich mit `--exclude '.claude'`). Die `CLAUDE.md` im Vault-Root gehört den Teilnehmerinnen (Übung in Kapitel 4, Teil 3) — dort keine Autorinnen-Regeln eintragen.
-- **Vorsicht bei Redundanz-Fallen** in diesem Repo: Kapitelstruktur steht in `README.md`, `.claude/CLAUDE.md` und der Tabelle in `00-installation.md`; Werkzeug-Listen in `README.md` und `00-installation.md`; Antwortoptionen OS/Admin/KI-Zugang in `installation-interaktiv/kurs.js` (LABELS) und `anmeldeformular-entwurf.md`. Beim Umbauen alle drei prüfen — oder besser: nicht noch eine vierte Stelle schaffen.
+- **Diese Datei sind die Autorinnen-Regeln** und liegt bewusst in `.claude/`, damit sie nicht in die Vaults der Teilnehmerinnen kopiert wird (Server-Abgleich mit `--exclude '.claude'`). Die `CLAUDE.md` im Vault-Root gehört den Teilnehmerinnen (Übung in Kapitel 5, Teil 3) — dort keine Autorinnen-Regeln eintragen.
+- **Vorsicht bei Redundanz-Fallen** in diesem Repo: Kapitelstruktur steht in `README.md`, `.claude/CLAUDE.md` und der Tabelle in `00-installation.md`; Werkzeug-Listen in `README.md` und `00-installation.md`; Antwortoptionen OS/Admin/KI-Zugang in `installation-interaktiv/kurs.js` (LABELS) und `anmeldeformular-entwurf.md`; Prompts der Browser-Übungen in `01-claude-im-browser/1-claude-im-browser.md` bzw. `02-command-line/skript-uebung/Aufgabe.md` und den Intro-Folien. Beim Umbauen alle prüfen — oder besser: nicht noch eine vierte Stelle schaffen.
 - **Erst lesen, was nötig ist.** Gezielt greppen statt ganze Ordner einlesen.
 
 ## Werkzeug-Entscheidungen (aktueller Stand)
@@ -59,7 +63,7 @@ Jede Änderung soll so wenig Tokens wie möglich kosten — beim Schreiben *und*
 
 - Komplette Einsteigerinnen bis Senior-Devs, aber Umfrage-Rückmeldungen zeigen: eher wenig Vorerfahrung, oft ohne Adminrechte (Firmenrechner), Windows-Mehrheit.
 - Vor jedem technischen Schritt fragen: „Geht das ohne Adminrechte? Was, wenn nicht?"
-- Terminal-Nutzung wird nicht als Pflicht verkauft, sondern als Pull-Marketing über einen Aha-Moment im KI-Kapitel angeboten (Bonus-Kapitel Command Line).
+- Terminal ist seit Dez. 2026 Kapitel 2 (Pflicht im Ablauf), aber niedrigschwellig über die interaktive HTML-Seite mit Spielplatz.
 
 ## Copyright/Quellen
 

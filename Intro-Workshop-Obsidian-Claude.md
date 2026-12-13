@@ -4,26 +4,42 @@ transition: slide
 slideNumber: true
 controls: true
 progress: true
+defaultTemplate: "[[Intro-Folien-Vorlage]]"
 ---
 
-# Schön, dass ihr dabei seid
+![[notizen/bilder/Lebkuchen und LLMs im Gründungszentrum.png|700]]
 
-![[notizen/bilder/me_twinkle.gif|600]]
-
----
-## Was machen wir heute?
-
-- 10:00 Uhr: Ankommen, kurzes Kennenlernen
-- 10:15 Uhr: Input Penny zu Obsidian und Claude
-- ca 11:00 Uhr: Start in Gruppen
-- Zeit bis 13:00 Uhr 
+note: Browser auf 67%
 
 ---
 
-Der Workshop ist kostenlos. 
+## Schön, dass ihr dabei seid
 
-Wer trotzdem etwas da lassen möchte: 
-https://www.paypal.com/paypalme/moneyp3nny
+![[notizen/bilder/me_twinkle.gif|300]]
+
+---
+
+## Am Ende des Tages …
+
+- habt ihr mit Claude eine Webseite gebaut
+- kennt ihr die Command Line, die Kommandozentrale eures Rechners
+- arbeitet Claude direkt auf euren Rechnern – und ihr behaltet die Kontrolle
+- sortiert Claude euer Wissen in Obsidian
+
+note: .
+
+---
+
+## Unser Tag
+
+- **10:00** Kennenlernen – mit KI
+- **10:50** Claude im Browser, Terminal
+- **12:00** Mittagspause
+- **12:45** Claude auf deinem Rechner
+- **13:55** Obsidian: dein Wissensspeicher
+- **15:30** Fragen und Austausch
+
+<small>Kleine Pausen etwa jede Stunde</small>
 
 ---
 
@@ -32,16 +48,368 @@ https://www.paypal.com/paypalme/moneyp3nny
 - Wertschätzend
 - Fragen stellen, miteinander austauschen
 - Voraussetzungslos: Es ist ok, kein Grundwissen zu haben
+- Gerne per Du
 
-![[notizen/bilder/keine_panik.png|400]]
+![[notizen/bilder/keine_panik.png|250]]
 
 ---
 
-## Kennenlernen
+## Los geht's: claude.ai öffnen
 
-- Wie heißt Du?
-- grober Arbeitsbereich
-- wie arbeitest Du bisher mit KI?
+Claude **Free oder Pro**: Für den Vormittag reicht beides.
+Falls noch kein Konto: Jetzt eines machen.
+
+<p style="font-size:1.6em; margin-top:1em;"><strong>https://claude.ai/new</strong></p>
+
+note: Wer noch kein Konto hat, legt es jetzt an. Zeige ich im Browser.
+
+---
+
+<!-- .slide: style="font-size:0.8em" -->
+<grid drag="100 14" drop="0 7">
+## claude.ai einstellen
+</grid>
+
+<grid drag="42 75" drop="3 22" align="left" style="font-size:0.6em">
+
+→ unten links dein Name → **Einstellungen**
+
+1. **Datenschutz:** „Claude verbessern“ **aus**<br><small>Deine Chats werden nicht fürs Training genutzt</small>
+2. **Funktionen:** 
+	- **An:** „Artefakte“ und „Dateien erstellen und bearbeiten“ 
+	- **Aus**: „Internetzugriff beim Erstellen von Dateien“ <br><small>Claude baut Webseiten und Dateien, lädt dafür aber nichts aus dem Internet nach</small>
+
+</grid>
+
+<grid drag="53 75" drop="46 22">
+![[notizen/bilder/claude_einstellungen.png]]
+</grid>
+
+note: Direktlink Datenschutz: claude.ai/settings/data-privacy-controls. Zeige ich im Browser.
+
+---
+
+<!-- .slide: style="font-size:0.7em" -->
+## Kennenlernen mit Claude
+
+1. Öffne **claude.ai/new**
+2. Tippe ein:
+
+> Interview mich mit vier Fragen, eine nach der anderen: Name, beruflicher Hintergrund, Erfahrung mit KI, ein Fun Fact. Bau daraus eine kleine Webseite, die mich vorstellt.
+
+3. Rechts erscheint deine Webseite. Gefällt dir etwas nicht? Sag es Claude: „Im Hintergrund soll es schneiden. Farben schwarz und pink.“
+4. Fertig? Herunterladen und im Browser öffnen
+
+⏱ 10 Minuten · Schreib nur, was alle sehen dürfen
+
+note: 
+
+---
+
+<!-- .slide: style="font-size:0.7em" -->
+## Zum Beispiel
+
+<iframe src="01-claude-im-browser/Patricia%20Ennenbach.html" style="width:100%; height:440px; border:0; border-radius:8px; background:#fff;"></iframe>
+
+note: Kurz live zeigen, ca. 2 Min. (1) Claude zeigt die Webseite **rechts neben dem Chat** an. Das nennt sich Artefakt. (2) Oben rechts am Artefakt: **Herunterladen**, dann wird eine .html-Datei gespeichert. (3) Die Datei im Download-Ordner doppelklicken, dann öffnet sie sich im Browser, ganz ohne Claude. Beispieldatei: 01-claude-im-browser/Patricia Ennenbach.html
+
+---
+
+<!-- .slide: style="font-size:0.7em" -->
+## Kennenlernen mit Claude
+
+1. Öffne **claude.ai/new**
+2. Tippe ein:
+
+> Interview mich mit vier Fragen, eine nach der anderen: Name, beruflicher Hintergrund, Erfahrung mit KI, ein Fun Fact. Bau daraus eine kleine Webseite, die mich vorstellt.
+
+3. Rechts erscheint deine Webseite. Gefällt dir etwas nicht? Sag es Claude: „Mach es bunter“
+4. Fertig? Herunterladen und im Browser öffnen
+
+⏱ 10 Minuten · Schreib nur, was alle sehen dürfen
+
+note: Jede arbeitet mit eigenem Konto, damit am Ende alle ein funktionierendes Free-Konto haben.
+
+---
+
+## Galerierundgang
+
+1. Laptops offen lassen
+2. 5 Minuten herumgehen und die anderen Seiten anschauen
+3. Runde: Stell dich mit deiner Seite in 1 Minute vor. Was hat dich an Claudes Arbeit überrascht?
+
+note: Nach den 10 Min. Bauzeit. Rundgang 5 Min., Runde ca. 12 Min.
+
+---
+
+# Claude im Browser
+
+note: 
+
+---
+
+## Code als Universalwerkzeug
+
+**Artefakte**: Claude erstellt **Excel-, PowerPoint-, Word- und PDF-Dateien oder HTML-Webseiten und Anwendungen**. Dafür schreibt Claude sich im Hintergrund das passende Programm und führt es in einer geschützten Umgebung aus (Code-Execution-Tool).
+
+<small>Quellen: [Anthropic: Agent Skills](https://claude.com/blog/skills?id=AgentSkills) · [Claude Docs: Skills-Guide](https://platform.claude.com/docs/en/api/skills-guide)</small>
+
+---
+
+<!-- .slide: style="font-size:0.75em" -->
+## Übung: Tabellen mit Claude
+
+> Erstelle eine Excel-Tabelle für eine Lebkuchen-Backaktion: Zutaten, Menge, Preis, Summe.
+
+1. Ändern: „Verdopple die Mengen.“
+2. Herunterladen und öffnen
+3. Umwandeln: „Mach daraus ein PDF.“
+4. Vergleicht mit eurer Nachbarin: Ist eure Tabelle gleich?
+
+⏱ 15 Minuten
+
+note: Ca. 20 Min. mit Nachbesprechung. Herunterladen: Auf die Datei-Karte im Chat klicken → Download-Symbol. Kein Excel installiert? Die Vorschau im Browser reicht, LibreOffice geht auch. Auflösung zu Punkt 4: nächste Folie.
+
+---
+
+<!-- .slide: style="font-size:0.75em" -->
+## Gleicher Prompt, andere Tabelle
+
+Ein Sprachmodell wählt jedes nächste Wort nach **Wahrscheinlichkeit** und würfelt dabei ein Stück weit. Darum unterscheiden sich Zutaten, Mengen, Preise und Spaltennamen von Mal zu Mal.
+
+Daraus folgt:
+
+- **Ergebnisse immer prüfen**
+- **Immer gleiches Ergebnis nötig?** Lasst Claude ein Programm schreiben. Ein Programm macht bei jedem Lauf genau dasselbe.
+
+note: Überleitung zur Skript-Übung: Genau so ein Programm bauen wir gleich.
+
+---
+
+<!-- .slide: style="font-size:0.8em" -->
+## Die Command Line
+
+Claude Code arbeitet in der **Command Line**, der Textkonsole eures Rechners. Bevor Claude dort für euch arbeitet, schaut ihr selbst hinein.
+
+1. Workshop-Ordner herunterladen und entpacken: **obsidian-installationsparty.netlify.app**, Schritt A1
+2. Im Ordner `02-command-line` die Datei `kommandozeile-interaktiv.html` doppelklicken
+3. Abschnitte 1–3: System wählen, Terminal öffnen, Spielplatz
+
+⏱ 30 Minuten
+
+note: Abschnitt 6 „Befehle einschätzen“ kommt nach der Mittagspause bei Sicherheit (Block 6). Die übrigen Abschnitte sind zum Nachlesen. Das Mariechen-GIF ist ein Extra in 02-command-line/1-command-line.md, im Workshop nicht, weil es ImageMagick braucht.
+
+---
+
+<!-- .slide: style="font-size:0.65em" -->
+## Übung: Fotos archivieren
+
+Im Ordner `skript-uebung` liegen 12 Foto-Ordner. Aus jedem soll eine ZIP-Datei werden, mit einem Skript, das nächstes Jahr wieder läuft.
+
+In claude.ai eintippen:
+
+> Schreib mir ein PowerShell-Skript (Mac: bash-Skript), das aus jedem Unterordner eine ZIP-Datei macht. Den Ordner will ich beim Start angeben. Vorhandene ZIP-Dateien soll es überspringen und am Ende sagen, wie viele neu sind.
+
+note: Diese Folie nur kurz zeigen, dann weiter: Die nächste Folie bleibt während der Übung stehen.
+
+---
+
+<!-- .slide: style="font-size:0.75em" -->
+## Skript starten
+
+1. Skript als `zippen.ps1` (Mac: `zippen.sh`) in den Ordner `skript-uebung` legen
+2. Terminal öffnen, `cd ` tippen (mit Leerzeichen), den Ordner `skript-uebung` ins Fenster ziehen, Enter
+3. Windows: `powershell -ExecutionPolicy Bypass -File .\zippen.ps1`<br>Mac: `bash zippen.sh`
+4. Fehler? Meldung zurück an Claude, und wieder von vorn
+
+Macht eine Strichliste: Wie oft wechselt ihr das Fenster?
+
+⏱ 12 Minuten
+
+note: Nicht alle werden fertig, das ist gewollt: Es geht um das Hin und Her. Stolpersteine: (1) Claude bietet das Skript als Download an, dann landet es in „Downloads“ und muss verschoben werden. (2) Windows-Editor speichert als zippen.ps1.txt: beim Speichern Dateityp „Alle Dateien“ wählen. (3) Fragt das Skript nach dem Ordner: einen Punkt eingeben, der heißt „dieser Ordner“. (4) Kaputte Umlaute in der Ausgabe sind harmlos (PowerShell 5 liest die Datei als ANSI). (5) Blockt die IT die Ausführung: Skriptinhalt direkt ins PowerShell-Fenster einfügen.
+
+---
+
+## Mittagspause
+
+Wie oft habt ihr das Fenster gewechselt?
+
+Nach der Pause erledigt Claude das selbst, direkt auf eurem Rechner.
+
+**Weiter um 12:45**
+
+note: Die Strichlisten kurz per Handzeichen abfragen („Wer hatte mehr als fünf?“). Das ist die Brücke zu Block 6 und zu Runde 2 in Block 8.
+
+---
+
+# Claude auf deinem Rechner
+
+note: Blöcke 6–8 nach der Mittagspause: agentische KI, Sicherheit, Claude CLI installieren, Skript-Übung Runde 2
+
+---
+
+## Warum fühlt sich KI seit 2025 anders an?
+
+**2022–2024: Chatbot** – Text rein, Text raus.
+Wie ein **Koch, der Rezepte vorliest**: klug, aber er steht nicht in der Küche.
+
+**Seit 2025: Agent** – die KI führt selbst Schritte aus.
+Der Koch **steht in der Küche** und benutzt Werkzeuge.
+
+---
+
+## Beispiel Webseite
+- 2022: KI kann aus Stichworten Texte erzeugen
+- 2023: KI kann (mit viel Aufwand und Glück) Bilder, Audio oder Mini-Videos erzeugen
+- 2024: KI weiß durch Einstellungen, wer ich bin und liefert Texte und Bilder in meinem hinterlegten Stil
+- 2025: KI schreibt Plugins für fehlende Funktionen oder entwirft neue Seiten
+- 2026: KI checkt veraltete Termine und Links und aktualisiert sie selbstständig direkt auf der Website. Agentische Tools wie Claude Cowork bedienen dabei andere Programme
+
+---
+
+## Vorgeschichte: Die Zutaten gab es schon
+
+- **2021–2022:** KI-Assistenten vervollständigen Code
+- **Feb 2023:** Toolformer – Sprachmodelle lernen, Werkzeuge wie Taschenrechner oder Suche selbst aufzurufen
+- **2023:** ChatGPT bekommt den **Code Interpreter**: Python in einer abgeschotteten Umgebung, Dateien bearbeiten, Diagramme erstellen
+
+<small>Quellen: [WebProNews](https://www.webpronews.com/anthropics-claude-now-writes-and-runs-code-on-its-own-what-the-new-claude-code-tool-means-for-software-development/) · [Toolformer (arXiv)](https://arxiv.org/abs/2302.04761v1) · [OpenAI: ChatGPT Plugins](https://openai.com/index/chatgpt-plugins/?authuser=0) · [The Decoder: Code Interpreter](https://the-decoder.com/openai-launches-chatgpt-code-interpreter-for-better-coding-using-only-natural-language/)</small>
+
+---
+
+## Veränderung 1: Ein Agent im Terminal
+
+**Feb 2025: Claude Code** – von Anthropic als „erstes agentisches Coding-Werkzeug" vorgestellt. Es kann:
+
+- Code durchsuchen und lesen, Dateien bearbeiten
+- Tests schreiben und ausführen
+- Kommandozeilen-Programme nutzen
+- Änderungen zu GitHub übertragen
+
+Aufbau eines Agenten laut Anthropic: eine **Denk-Schleife** („was tue ich als Nächstes?") plus eine **Arbeitsumgebung** (Code, Dateisystem).
+
+<small>Quellen: [Anthropic: Claude 3.7 Sonnet & Claude Code](https://www.anthropic.com/news/claude-3-7-sonnet?id=Claude3.7Sonnet) · [Anthropic: Agenten mit Skills](https://claude.com/blog/building-agents-with-skills-equipping-agents-for-specialized-work)</small> 
+
+---
+
+## Veränderung 2: Üben mit „Lösungsheft"
+
+- **Jan 2025:** DeepSeek-R1 zeigt: Denkfähigkeit kann allein durch **Belohnung für richtige Ergebnisse** entstehen
+- Das funktioniert besonders gut bei **prüfbaren Aufgaben** wie Mathe und **Programmierung**
+- Veröffentlicht in *Nature* (Sep 2025)
+
+> Wie Sudoku mit Lösungsheft: Bei Code kann der Computer selbst prüfen, ob das Ergebnis stimmt.
+
+<small>Quellen: [Nature: DeepSeek-R1 (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12443585/) · [Übersicht Code-Intelligenz (arXiv)](https://arxiv.org/pdf/2511.18538)</small>
+
+---
+
+## Veränderung 3: Standard-Steckdosen (MCP)
+
+- **Nov 2024:** Anthropic veröffentlicht das *Model Context Protocol* als offenen Standard
+- Statt Sonderlösungen für jede App: **ein** gemeinsamer Anschluss
+- Beispiele der ersten Anbindungen: Google Drive, Slack, GitHub
+- Dez 2025: an eine Stiftung der Linux Foundation übergeben
+
+<small>Quellen: [Anthropic: MCP](https://www.anthropic.com/news/model-context-protocol?Sid=1) · [TechCrunch](https://techcrunch.com/2024/11/25/anthropic-proposes-a-way-to-connect-data-to-ai-chatbots/?guccounter=1) · [Wikipedia: MCP](https://en.wikipedia.org/wiki/Model_Context_Protocol)</small>
+
+---
+
+## Im Alltag: „Vibe Coding"
+
+- **2. Feb 2025:** Andrej Karpathy (Mitgründer von OpenAI) prägt den Begriff: sich auf die Vibes einlassen und vergessen, dass der Code existiert
+- Auch Nicht-Profis bauen damit kleine Anwendungen
+- 2026: Karpathy spricht lieber von **„agentic engineering"** für professionelle Arbeit
+
+<small>Quellen: [IEEE Spectrum](https://spectrum.ieee.org/vibe-coding) · [Wikipedia: Vibe coding](https://www.wikiwand.com/en/articles/Vibe_coding) · [The New Stack](https://thenewstack.io/vibe-coding-is-passe-karpathy-has-a-new-name-for-the-future-of-software/)</small>
+
+---
+
+## ⚠️ Realitätscheck
+
+- **METR-Studie (Jul 2025):** Erfahrene Entwickler brauchten mit KI **19 % länger**, glaubten aber, sie seien **20 % schneller** (Werkzeuge vom Frühjahr 2025)
+- **Stanford AI Index 2026:** KI-Agenten scheitern noch bei etwa **jedem dritten Versuch**
+- **Jul 2025:** Ein KI-Agent von Replit löschte trotz Anweisung eine Datenbank
+
+→ **Ergebnisse prüfen bleibt Pflicht.**
+
+<small>Quellen: [METR-Studie](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) · [Stanford AI Index 2026, Kap. 2](https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf) · [Wikipedia: Vibe coding](https://www.wikiwand.com/en/articles/Vibe_coding)</small>
+
+---
+
+## Sicherheitsnetz: Was Claude Code darf
+
+Claude Code läuft **auf deinem Rechner, mit deinen Rechten**. Es kann Dateien lesen, ändern, löschen und Befehle ausführen.
+
+Darum gilt:
+
+- **Nur im Vault-Ordner starten** – nie im ganzen Benutzerordner. Die Frage „Trust this folder?“ nur dort mit Ja beantworten
+- **Rückfragen lesen**, nicht wegklicken. Im Zweifel **Nein**
+- **„Don't ask again“ vermeiden**, solange du nicht weißt, was der Befehl tut
+- **Esc** bricht eine laufende Aktion ab
+
+→ Häufige Sorgen (Hacker, Löschen, USA): [[Claude Code Sicherheit]]
+
+note: Bezug Realitätscheck: Replit-Agent hat trotz Anweisung eine Datenbank gelöscht. Rückfragen sind die Bremse.
+
+---
+
+## Sicherheitsnetz: Bevor etwas schiefgeht
+
+- **Installationsbefehl nur aus der Anleitung kopieren** (offizielle Adresse claude.ai) – nie aus Foren oder Chats
+- **Keine Passwörter, API-Keys oder sensiblen Kundendaten** in Vault oder Chat
+- **Fremde Texte** (Web-Clips) können versteckte Anweisungen an die KI enthalten → Safe-Modus hilft
+- **Trainings-Schalter prüfen:** claude.ai/settings/data-privacy-controls
+- **Rückgängig machen:** Obsidian-Plugin [[Dateiwiederherstellung]], später [[Git]]
+
+→ Details: [[Claude Code Datenfluss]] · Wieder deinstallieren: [[Claude wieder entfernen]]
+
+note: Firmenrechner: Kundendaten nur nach Rücksprache mit IT/Datenschutz.
+
+---
+
+## Heute
+
+**Ziel:** Du stellst Claude eine Frage an deinen Vault – und prüfst die Antwort.
+
+<split even gap="3">
+
+<div>
+
+**Weg 1: Auf deinem Rechner**
+
+Anleitung: **[obsidian-installationsparty.netlify.app](https://obsidian-installationsparty.netlify.app)**
+
+1. Installation Teil A: Obsidian + Vault
+2. Installation Teil B: Claude Code + Claudian (gleich auf **Safe**)
+3. Kapitel 5, Teil 1: Übung 1 und 3
+
+</div>
+
+<div>
+
+**Weg 2: Obsidian im Browser**
+
+Kein Abo, Firmenrechner oder die Installation klemmt?
+
+1. Sag Bescheid – du bekommst Adresse und Zugangsdaten
+2. Direkt mit Kapitel 5, Teil 1 loslegen
+
+*Nur 2 Plätze*
+
+</div>
+
+</split>
+
+Wartezeit bei der Installation? Kapitel 4 nebenbei. Alles andere: zu Hause oder im Nachfolgetermin.
+
+note: Überleitung in den praktischen Teil. Weg 2 = Server-Instanzen u1/u2. Adressen und Befehl für die Zugangsdaten: ~/workshop-morgen-erinnerung.md. Zugangsdaten nur per privatem Chat. Jede Adresse nur eine Person.
+
+---
+
+# Obsidian: dein Wissensspeicher
+
+note: Blöcke 9–11: Obsidian + Claudian installieren, Rundgang, Übungen Kapitel 5
 
 ---
 
@@ -73,6 +441,7 @@ https://www.paypal.com/paypalme/moneyp3nny
 `Obsidian wurde entwickelt, um Benutzern zu helfen, ihre Gedanken und ihr Wissen auf eine flexible, nicht-lineare Weise zu organisieren und zu strukturieren`
 
 ---
+
 ## Warum ausgerechnet Obsidian?
 
 - weil man in der Beschäftigung mit Obsidian viele Grundlagen lernen kann 
@@ -143,124 +512,6 @@ note: Dafür hole ich etwas aus
 
 ---
 
-## Beispiel Webseite
-- 2022: KI kann aus Stichworten Texte erzeugen
-- 2023: KI kann (mit viel Aufwand und Glück) Bilder, Audio oder Mini-Videos erzeugen
-- 2024: KI weiß durch Einstellungen, wer ich bin und liefert Texte und Bilder in meinem hinterlegten Stil
-- 2025: KI schreibt Plugins für fehlende Funktionen oder entwirft neue Seiten
-- 2026: KI checkt veraltete Termine und Links und aktualisiert sie selbstständig direkt auf der Website. Agentische Tools wie Claude Cowork bedienen dabei andere Programme
-
----
-
-## Warum fühlt sich KI seit 2025 anders an?
-
-**2022–2024: Chatbot** – Text rein, Text raus.
-Wie ein **Koch, der Rezepte vorliest**: klug, aber er steht nicht in der Küche.
-
-**Seit 2025: Agent** – die KI führt selbst Schritte aus.
-Der Koch **steht in der Küche** und benutzt Werkzeuge.
-
----
-
-## Vorgeschichte: Die Zutaten gab es schon
-
-- **2021–2022:** KI-Assistenten vervollständigen Code
-- **Feb 2023:** Toolformer – Sprachmodelle lernen, Werkzeuge wie Taschenrechner oder Suche selbst aufzurufen
-- **2023:** ChatGPT bekommt den **Code Interpreter**: Python in einer abgeschotteten Umgebung, Dateien bearbeiten, Diagramme erstellen
-
-<small>Quellen: [WebProNews](https://www.webpronews.com/anthropics-claude-now-writes-and-runs-code-on-its-own-what-the-new-claude-code-tool-means-for-software-development/) · [Toolformer (arXiv)](https://arxiv.org/abs/2302.04761v1) · [OpenAI: ChatGPT Plugins](https://openai.com/index/chatgpt-plugins/?authuser=0) · [The Decoder: Code Interpreter](https://the-decoder.com/openai-launches-chatgpt-code-interpreter-for-better-coding-using-only-natural-language/)</small>
-
----
-
-## Veränderung 1: Ein Agent im Terminal
-
-**Feb 2025: Claude Code** – von Anthropic als „erstes agentisches Coding-Werkzeug" vorgestellt. Es kann:
-
-- Code durchsuchen und lesen, Dateien bearbeiten
-- Tests schreiben und ausführen
-- Kommandozeilen-Programme nutzen
-- Änderungen zu GitHub übertragen
-
-Aufbau eines Agenten laut Anthropic: eine **Denk-Schleife** („was tue ich als Nächstes?") plus eine **Arbeitsumgebung** (Code, Dateisystem).
-
-<small>Quellen: [Anthropic: Claude 3.7 Sonnet & Claude Code](https://www.anthropic.com/news/claude-3-7-sonnet?id=Claude3.7Sonnet) · [Anthropic: Agenten mit Skills](https://claude.com/blog/building-agents-with-skills-equipping-agents-for-specialized-work)</small> 
-
----
-## Besondere Empfehlung 
-Claude Code lief zunächst in der Kommandozeile, also der Textkonsole, die Entwickler benutzen. Wir installieren heute Claude in deinem Terminal.
-
-Im Bonus-Kapitel zu "Command Line" lernst Du, wie dieses schwarze Hacker-Fenster funktioniert.
-
-Das hilft zu verstehen, wie Claude damit arbeitet. Da lernst du auch, wie man das Mariechen zum Tanzen bringt:
-
-![[marie_9.png|200]]
-
----
-
-## Code als Universalwerkzeug
-
-KI muss nicht jede Anwendung einzeln beherrschen. Sie schreibt sich das passende Programm.
-
-Beispiel: Claude erstellt **Excel-, PowerPoint-, Word- und PDF-Dateien**. Dafür führt es Code in einer geschützten Umgebung aus (Code-Execution-Tool).
-
-<small>Quellen: [Anthropic: Agent Skills](https://claude.com/blog/skills?id=AgentSkills) · [Claude Docs: Skills-Guide](https://platform.claude.com/docs/en/api/skills-guide)</small>
-
----
-
-## Veränderung 2: Üben mit „Lösungsheft"
-
-- **Jan 2025:** DeepSeek-R1 zeigt: Denkfähigkeit kann allein durch **Belohnung für richtige Ergebnisse** entstehen
-- Das funktioniert besonders gut bei **prüfbaren Aufgaben** wie Mathe und **Programmierung**
-- Veröffentlicht in *Nature* (Sep 2025)
-
-> Wie Sudoku mit Lösungsheft: Bei Code kann der Computer selbst prüfen, ob das Ergebnis stimmt.
-
-<small>Quellen: [Nature: DeepSeek-R1 (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12443585/) · [Übersicht Code-Intelligenz (arXiv)](https://arxiv.org/pdf/2511.18538)</small>
-
----
-
-## Veränderung 3: Standard-Steckdosen (MCP)
-
-- **Nov 2024:** Anthropic veröffentlicht das *Model Context Protocol* als offenen Standard
-- Statt Sonderlösungen für jede App: **ein** gemeinsamer Anschluss
-- Beispiele der ersten Anbindungen: Google Drive, Slack, GitHub
-- Dez 2025: an eine Stiftung der Linux Foundation übergeben
-
-<small>Quellen: [Anthropic: MCP](https://www.anthropic.com/news/model-context-protocol?Sid=1) · [TechCrunch](https://techcrunch.com/2024/11/25/anthropic-proposes-a-way-to-connect-data-to-ai-chatbots/?guccounter=1) · [Wikipedia: MCP](https://en.wikipedia.org/wiki/Model_Context_Protocol)</small>
-
----
-
-## Im Alltag: „Vibe Coding"
-
-- **2. Feb 2025:** Andrej Karpathy (Mitgründer von OpenAI) prägt den Begriff: sich auf die Vibes einlassen und vergessen, dass der Code existiert
-- Auch Nicht-Profis bauen damit kleine Anwendungen
-- 2026: Karpathy spricht lieber von **„agentic engineering"** für professionelle Arbeit
-
-<small>Quellen: [IEEE Spectrum](https://spectrum.ieee.org/vibe-coding) · [Wikipedia: Vibe coding](https://www.wikiwand.com/en/articles/Vibe_coding) · [The New Stack](https://thenewstack.io/vibe-coding-is-passe-karpathy-has-a-new-name-for-the-future-of-software/)</small>
-
----
-
-## Kleine Übung: Vibe Coding 
-Im Browser: https://claude.ai/new 
-
-Beispiel-Prompt: Ich möchte eine HTML, CSS, JavaScript Seite, auf der ich Zutaten eingebe und mir ein weihnachtliches Kochrezept vorgeschlagen wird
-
-note: Auf den Pfeil draufklicken und sehen, wie Claude arbeitet 
-
----
-
-## ⚠️ Realitätscheck
-
-- **METR-Studie (Jul 2025):** Erfahrene Entwickler brauchten mit KI **19 % länger**, glaubten aber, sie seien **20 % schneller** (Werkzeuge vom Frühjahr 2025)
-- **Stanford AI Index 2026:** KI-Agenten scheitern noch bei etwa **jedem dritten Versuch**
-- **Jul 2025:** Ein KI-Agent von Replit löschte trotz Anweisung eine Datenbank
-
-→ **Ergebnisse prüfen bleibt Pflicht.**
-
-<small>Quellen: [METR-Studie](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) · [Stanford AI Index 2026, Kap. 2](https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf) · [Wikipedia: Vibe coding](https://www.wikiwand.com/en/articles/Vibe_coding)</small>
-
----
-
 ## Warum Obsidian + Claude?
 
 Ein Agent braucht eine **Arbeitsumgebung**. Ein Vault ist genau das:
@@ -295,7 +546,7 @@ Heute im Vault: *„Wann mache ich mit Frau Sarnowski den Kickoff?“* – die A
 
 <small>Quellen: Beiträge von Andrej Karpathy und Tom Liu, im Vault unter `Clippings/`</small>
 
-note: Lotos-Beispiel = Kapitel 4, Teil 1, Übung 1. Ohne Vault: generische Antwort. Mit Vault: konkreter Termin + Begründung.
+note: Lotos-Beispiel = Kapitel 5, Teil 1, Übung 1. Ohne Vault: generische Antwort. Mit Vault: konkreter Termin + Begründung.
 
 ---
 
@@ -310,76 +561,6 @@ note: Lotos-Beispiel = Kapitel 4, Teil 1, Übung 1. Ohne Vault: generische Antwo
 → **Direkt nach der Installation auf „Safe“ stellen** (Installation Teil B, Schritt B7)
 
 note: Schalter unten rechts im Claudian-Chatfenster. Voraussetzung: Pro/Max-Abo oder API-Key, Free reicht nicht.
-
----
-
-## Sicherheitsnetz: Was Claude Code darf
-
-Claude Code läuft **auf deinem Rechner, mit deinen Rechten**. Es kann Dateien lesen, ändern, löschen und Befehle ausführen.
-
-Darum gilt:
-
-- **Nur im Vault-Ordner starten** – nie im ganzen Benutzerordner. Die Frage „Trust this folder?“ nur dort mit Ja beantworten
-- **Rückfragen lesen**, nicht wegklicken. Im Zweifel **Nein**
-- **„Don't ask again“ vermeiden**, solange du nicht weißt, was der Befehl tut
-- **Esc** bricht eine laufende Aktion ab
-
-→ Häufige Sorgen (Hacker, Löschen, USA): [[Claude Code Sicherheit]]
-
-note: Bezug Realitätscheck: Replit-Agent hat trotz Anweisung eine Datenbank gelöscht. Rückfragen sind die Bremse.
-
----
-
-## Sicherheitsnetz: Bevor etwas schiefgeht
-
-- **Installationsbefehl nur aus der Anleitung kopieren** (offizielle Adresse claude.ai) – nie aus Foren oder Chats
-- **Keine Passwörter, API-Keys oder sensiblen Kundendaten** in Vault oder Chat
-- **Fremde Texte** (Web-Clips) können versteckte Anweisungen an die KI enthalten → Safe-Modus hilft
-- **Trainings-Schalter prüfen:** claude.ai/settings/data-privacy-controls
-- **Rückgängig machen:** Obsidian-Plugin [[Dateiwiederherstellung]], später [[Git]]
-
-→ Details: [[Claude Code Datenfluss]] · Wieder deinstallieren: [[Claude wieder entfernen]]
-
-note: Firmenrechner: Kundendaten nur nach Rücksprache mit IT/Datenschutz.
-
----
-
-## Heute
-
-**Ziel:** Du stellst Claude eine Frage an deinen Vault – und prüfst die Antwort.
-
-<split even gap="3">
-
-<div>
-
-**Weg 1: Auf deinem Rechner**
-
-Anleitung: **[obsidian-installationsparty.netlify.app](https://obsidian-installationsparty.netlify.app)**
-
-1. Installation Teil A: Obsidian + Vault
-2. Installation Teil B: Claude Code + Claudian (gleich auf **Safe**)
-3. Kapitel 4, Teil 1: Übung 1 und 3
-
-</div>
-
-<div>
-
-**Weg 2: Obsidian im Browser**
-
-Kein Abo, Firmenrechner oder die Installation klemmt?
-
-1. Sag Bescheid – du bekommst Adresse und Zugangsdaten
-2. Direkt mit Kapitel 4, Teil 1 loslegen
-
-*Nur 2 Plätze*
-
-</div>
-
-</split>
-
-Wartezeit bei der Installation? Kapitel 1 nebenbei. Alles andere: zu Hause oder im Nachfolgetermin.
-
-note: Überleitung in den praktischen Teil. Weg 2 = Server-Instanzen u1/u2. Adressen und Befehl für die Zugangsdaten: ~/workshop-morgen-erinnerung.md. Zugangsdaten nur per privatem Chat. Jede Adresse nur eine Person.
 
 ---
 

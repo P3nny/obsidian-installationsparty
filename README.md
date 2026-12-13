@@ -36,9 +36,11 @@ Auch wenn du nicht live dabei bist: Das Material hier ist so geschrieben, dass e
 **Der Weg für den Workshop-Termin:**
 
 1. [`00-installation.md`](./00-installation.md), Teil A und B
-2. Kapitel 4, Teil 1: [`04-ki-second-brain/1-plugin-setup-und-chat.md`](./04-ki-second-brain/1-plugin-setup-und-chat.md)
+2. Kapitel 5, Teil 1: [`05-ki-second-brain/1-plugin-setup-und-chat.md`](./05-ki-second-brain/1-plugin-setup-und-chat.md)
 
-Kapitel 1 passt gut in Wartezeiten während der Installation. Alles Weitere (Kapitel 2, 3, 4 ab Teil 2, Bonus-Kapitel) kannst du danach in deinem Tempo durcharbeiten.
+Kapitel 4 (`04-obsidian/`) passt gut in Wartezeiten während der Installation. Alles Weitere (Kapitel 1–3, Kapitel 5 ab Teil 2, Bonus-Kapitel) kannst du danach in deinem Tempo durcharbeiten.
+
+**Die Kapitel:** `01-claude-im-browser` · `02-command-line` · `03-claude-code` · `04-obsidian` · `05-ki-second-brain` · Bonus: `bonus-sync`, `bonus-power-usecases-obsidian`, `bonus-git`
 
 ## Herkunft & Community
 

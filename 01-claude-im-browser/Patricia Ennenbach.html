@@ -1,0 +1,158 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Patricia Ennenbach – Speakerin</title>
+<meta name="claude:search" content="Speakerinnen-Seite für Patricia Ennenbach: Journalistin, Entwicklerin und Druckgraphikerin. KI- und Coding-Kurse, Linoldruck-Workshops, Druckkunst aus Köln-Kalk. Deutsch.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: zwei gleichberechtigte Spalten, links Druck-Motiv (versetzte Farbflächen), rechts Netz-Motiv; auf dem Handy untereinander */
+:root {
+  --bg: #eef1f5;
+  --surface: #ffffff;
+  --fg: #151b2e;
+  --muted: #55607a;
+  --line: #d3d9e4;
+  --ink-a: #2a4bd7;      /* Patricia: Druckfarbe Blau */
+  --ink-a-soft: #dfe6fb;
+  --ink-b: #12806a;      /* Marie: Netz-Grün */
+  --ink-b-soft: #d9f0ea;
+  --font-display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1424; --surface: #171e33; --fg: #eef1fa; --muted: #a2adc8; --line: #2a3454;
+    --ink-a: #7f98ff; --ink-a-soft: #222c55; --ink-b: #4fd1b3; --ink-b-soft: #16403a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1424; --surface: #171e33; --fg: #eef1fa; --muted: #a2adc8; --line: #2a3454;
+  --ink-a: #7f98ff; --ink-a-soft: #222c55; --ink-b: #4fd1b3; --ink-b-soft: #16403a;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.6;
+  padding-block: 40px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 980px; margin: 0 auto; }
+header { margin-bottom: 32px; }
+.kicker { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+h1 { font-family: var(--font-display); font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.05; margin: 8px 0 0; text-wrap: balance; }
+h1 .a { color: var(--ink-a); }
+h1 .b { color: var(--ink-b); }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+@media (max-width: 760px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 22px; min-width: 0; }
+.card.a { --c: var(--ink-a); --cs: var(--ink-a-soft); }
+.card.b { --c: var(--ink-b); --cs: var(--ink-b-soft); }
+.motif { height: 120px; border-radius: 4px; background: var(--cs); position: relative; overflow: hidden; }
+/* Druck-Motiv: zwei versetzte Passer-Flächen */
+.print i { position: absolute; display: block; width: 92px; height: 92px; border-radius: 50%; mix-blend-mode: multiply; }
+.print i:nth-child(1) { background: var(--c); left: 28px; top: 14px; opacity: .85; }
+.print i:nth-child(2) { background: transparent; border: 3px solid var(--c); left: 44px; top: 22px; }
+.print span { position: absolute; right: 18px; bottom: 12px; font-family: var(--font-display); font-weight: 700; font-size: 13px; letter-spacing: .08em; color: var(--c); text-transform: uppercase; }
+.net svg { width: 100%; height: 100%; display: block; }
+.net line { stroke: var(--c); stroke-width: 1.5; opacity: .55; }
+.net circle { fill: var(--c); }
+.net circle.big { fill: var(--surface); stroke: var(--c); stroke-width: 3; }
+h2 { font-family: var(--font-display); font-size: 2rem; line-height: 1.1; margin: 0; color: var(--c); }
+.role { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
+h3 { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; font-weight: 600; }
+p { margin: 0; max-width: 65ch; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.tag { font-size: 13px; padding: 3px 10px; border-radius: 999px; background: var(--cs); color: var(--fg); border: 1px solid var(--line); }
+.tag.wish { border-style: dashed; background: transparent; color: var(--muted); }
+.fun { margin-top: auto; display: flex; gap: 16px; align-items: center; background: var(--cs); border-radius: 4px; padding: 14px 16px; }
+.fun p { font-weight: 500; }
+.cube { display: grid; grid-template-columns: repeat(3, 14px); gap: 2px; flex: none; }
+.cube b { width: 14px; height: 14px; border-radius: 2px; display: block; }
+.logic { font-family: var(--font-display); font-weight: 700; font-size: 26px; color: var(--c); flex: none; letter-spacing: .04em; }
+footer { margin-top: 28px; color: var(--muted); font-size: 14px; }
+a:focus-visible { outline: 3px solid var(--ink-a); outline-offset: 2px; }
+.grid.one { grid-template-columns: minmax(0, 1fr); }
+.cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 32px; }
+@media (max-width: 760px) { .cols { grid-template-columns: minmax(0, 1fr); } }
+ul.plain { margin: 0; padding-left: 1.1em; }
+ul.plain li { margin: 2px 0; }
+a { color: var(--c, var(--ink-a)); }
+.timeline { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--cs); }
+.timeline li { position: relative; padding: 0 0 12px 18px; }
+.timeline li::before { content: ""; position: absolute; left: -6px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
+.timeline .when { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.timeline .what { font-weight: 600; }
+.timeline .where { color: var(--muted); }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="kicker">Speakerin · Lebkuchen und LLMs · TGZ Ilmenau, 18.12.2026</div>
+    <h1><span class="a">Patricia Ennenbach</span></h1>
+  </header>
+  <main class="grid one">
+    <article class="card a">
+      <div class="motif print" aria-hidden="true"><i></i><i></i><span>Linoldruck &amp; Code</span></div>
+      <div>
+        <h2>Patricia</h2>
+        <p class="role">Daten&shy;journalistin, Entwicklerin und Druckgraphikerin aus Köln · Koordinatorin MINT-Förderung im zdi-Zentrum Köln</p>
+      </div>
+      <div class="cols">
+        <div>
+          <h3>Beruf</h3>
+          <p>Patricia gibt Coding- und KI-Kurse, am liebsten für Frauen* sowie für Kinder und Jugendliche. Ihr Ziel: genug Data- und Coding-Literacy, damit Frauen die KI-Transformation mitgestalten statt nur zuzuschauen.</p>
+        </div>
+        <div>
+          <h3>Erfahrung mit KI</h3>
+          <p>Sie baut mit Claude Code Lernreisen, automatisiert Abläufe und ordnet ihr Wissen in Obsidian. Dazu kommen Copilot und Experimente mit Suno für Musik.</p>
+          <div class="tags">
+            <span class="tag">Claude Code</span>
+            <span class="tag">Obsidian</span>
+            <span class="tag">Copilot</span>
+            <span class="tag">Suno</span>
+          </div>
+        </div>
+        <div>
+          <h3>Druckkunst</h3>
+          <p>Handgefertigte Linoldrucke, Postkarten, bedruckte Geschirrtücher und wetterfeste „Eggshell-Sticker“, auch als Custom-Drucke oder Blanko-Packs.</p>
+          <div class="tags">
+            <span class="tag">Instagram: @p3nny.love.print</span>
+            <span class="tag">@p3nny.love.postcards</span>
+          </div>
+        </div>
+        <div>
+          <h3>Workshops &amp; Projekte</h3>
+          <p>Regelmäßig Linoldruck-Workshops und Kreativprojekte, unter anderem im Sozialpsychiatrischen Zentrum (SPZ). Dort setzen Teilnehmende eigene Zeichnungen, teils mit Hilfe von KI, in Linolschnitte um. Aktiv in Köln-Kalk, zum Beispiel bei der KalkKunst.</p>
+        </div>
+      </div>
+      <div>
+        <h3>Stationen</h3>
+        <ul class="timeline">
+          <li><div class="when">seit 07/2026</div><div class="what">Koordinatorin MINT-Förderung</div><div class="where">zdi-Zentrum Köln</div></li>
+          <li><div class="when">seit 02/2026</div><div class="what">Programmieren mit der Maus</div><div class="where">WDR, selbstständig · Medienkompetenz, Digitale Bildung</div></li>
+          <li><div class="when">09/2025 – 01/2026</div><div class="what">Datenjournalistin</div><div class="where">VRM</div></li>
+          <li><div class="when">07/2025 – 08/2025</div><div class="what">Freiberuflich</div><div class="where">„Fangen wir etwas Neues an.“</div></li>
+          <li><div class="when">11/2023 – 07/2025</div><div class="what">Föderales Datenqualitätsmanagement</div><div class="where">FITKO (Föderale IT-Kooperation), Frankfurt</div></li>
+          <li><div class="when">01/2021 – 10/2023</div><div class="what">Software Developer</div><div class="where">Railslove, Köln</div></li>
+          <li><div class="when">01/2019 – 01/2021</div><div class="what">Datenjournalistin</div><div class="where">WDR-Data</div></li>
+          <li><div class="when">2012 – 2021</div><div class="what">Journalistin: HackingStudio, Podcast-Prozess- und Produktmanagement</div><div class="where">WDR, Köln</div></li>
+        </ul>
+      </div>
+      <div class="fun">
+        <div class="cube" aria-hidden="true">
+          <b style="background:#d92d2d"></b><b style="background:#f2f2f2"></b><b style="background:#2a4bd7"></b>
+          <b style="background:#f4a300"></b><b style="background:#22a559"></b><b style="background:#d92d2d"></b>
+          <b style="background:#2a4bd7"></b><b style="background:#f2f2f2"></b><b style="background:#f4a300"></b>
+        </div>
+        <div>
+          <h3>Fun Fact</h3>
+          <p>Patricia kann einen Rubik's Cube lösen.</p>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer><a href="https://www.linkedin.com/in/patricia-ennenbach/" target="_blank" rel="noopener">LinkedIn: Patricia Ennenbach</a></footer>
+</div>
+</body></html>

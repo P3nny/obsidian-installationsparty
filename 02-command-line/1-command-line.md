@@ -1,4 +1,4 @@
-# Bonus: Command Line
+# Command Line
 
 *Du bist hier, weil Claudian im Hintergrund genau dieses Werkzeug benutzt, um in deinem Vault zu lesen und zu schreiben. Damit Du besser verstehst, was da passiert, ist Wissen über die Command Line hilfreich und was sie alles kann. *
 
@@ -130,7 +130,7 @@ grep -h "^type:" notizen/*.md | sort | uniq -c | sort -rn
 
 *Windows-Hinweis: In PowerShell funktioniert die Bestandsaufnahme ähnlich mit `Select-String -Path notizen\*.md -Pattern "^type:" | Group-Object Line | Sort-Object Count -Descending`. Für die Original-Unix-Befehle empfiehlt sich Git Bash.*
 
-### 2. Aus Einzelbildern ein GIF bauen: dein Pixel-Einhorn wird lebendig
+### 2. Aus Einzelbildern ein GIF bauen: dein Pixel-Einhorn wird lebendig (Extra zum Nachlesen)
 
 ![[code4girls.png|150]]
 
@@ -221,6 +221,6 @@ Diese Liste orientiert sich am Aufbau des Buches [*Automate the Boring Stuff wit
 - Sich wiederholende Maus- und Tastatur-Aktionen automatisieren
 - Text vorlesen lassen oder Sprache automatisch in Text umwandeln
 
-Vieles davon ist mit den Grundlagen aus diesem Kapitel schon in Reichweite — den Rest übernimmt die KI aus `04-ki-second-brain`.
+Vieles davon ist mit den Grundlagen aus diesem Kapitel schon in Reichweite — den Rest übernimmt die KI aus `03-claude-code` und `05-ki-second-brain`.
 
 [^1]: Idee und Bildmaterial für die GIF-Übung aus P3nny, „Code4Girls – Command Line" ([GitHub](https://github.com/P3nny/Code4Girls_4U/blob/master/Code4Girls%20-%20Command%20Line.ipynb)).

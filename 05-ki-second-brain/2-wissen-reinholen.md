@@ -50,7 +50,7 @@ Mehr ist es nicht. Und weil es simpler Text ist, kann eine KI diese Felder genau
 
 *Optional — die Erweiterung ist kein Pflicht-Install. Ohne sie arbeitest du einfach mit den zwei Beispiel-Clips in `Clippings/` weiter, alles Folgende funktioniert genauso.*
 
-Installation siehe [[00-installation#Teil B: Vor Kapitel 4 (KI-Second-Brain)|Installation, Teil B, Schritt B7b]].
+Installation siehe [[00-installation#Teil B: Claude Code und Claudian|Installation, Teil B, Schritt B7b]].
 
 1. Such dir eine Seite, die dich wirklich interessiert — ein Blogpost, ein Rezept, eine Doku-Seite.
 2. Klick auf das Clipper-Symbol im Browser. Du siehst eine Vorschau des Markdowns und die erkannten Eigenschaften.
@@ -66,7 +66,7 @@ Ein Second Brain ist kein Lesezeichen-Archiv. Das Wertvollste darin sind die eig
 
 **Öffne `notizen/Rohnotiz-Telefonat-Lotos.md`.** So sehen echte Notizen aus: hastig getippt, klein geschrieben, kein Frontmatter, keine Links, mittendrin ein Gedanke, der eigentlich gar nichts mehr mit dem Telefonat zu tun hat.
 
-**Übung:** Öffne die Graph-Ansicht aus Kapitel 3. Die Rohnotiz hängt als einzelner Punkt völlig ohne Verbindung da — obwohl sie inhaltlich klar zu `Kundenprojekt-Lotos` gehört und ein Termin-Thema anspricht, zu dem es längst eine Notiz gibt.
+**Übung:** Öffne die Graph-Ansicht aus Kapitel 4. Die Rohnotiz hängt als einzelner Punkt völlig ohne Verbindung da — obwohl sie inhaltlich klar zu `Kundenprojekt-Lotos` gehört und ein Termin-Thema anspricht, zu dem es längst eine Notiz gibt.
 
 **Das ist der Normalzustand, nicht das Versäumnis.** Wer sich beim Schreiben schon Struktur abverlangt, schreibt irgendwann nichts mehr auf — und genau daran sterben die meisten Notizsysteme. Erfassen muss billig sein.
 

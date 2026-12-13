@@ -19,5 +19,5 @@ In Obsidians Live-Vorschau erscheint Frontmatter als „Eigenschaften"-Block; in
 
 Übrigens: Diese Notiz über Frontmatter hat selbst eins — schau oben.
 
-[[1-vaults-und-graph-view]]
+[[3-vaults-und-graph-view]]
 
