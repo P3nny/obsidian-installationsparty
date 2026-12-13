@@ -53,7 +53,7 @@ Rein optional:
 
 **Keine Adminrechte?** Beide gehen auch ohne — siehe [[Ohne Adminrechte]]. Blockt die IT auch das: kein Problem, rein optional.
 
-**Weiter geht's:** Auf zu [[1-command-line|Kapitel 2: Command Line]].
+**Weiter geht's:** Auf zu [Kapitel 2: Terminal lernen](02-command-line/1-terminal-lernen.html).
 
 ---
 

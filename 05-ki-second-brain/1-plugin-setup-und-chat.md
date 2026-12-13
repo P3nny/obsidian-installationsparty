@@ -99,6 +99,6 @@ Schau in der Dateiliste nach — die Notiz ist wirklich da, ganz ohne dass du se
 
 Dafür nutzt Claudian im Hintergrund dieselbe Kommandozeile, die du in der Installation ([[00-installation#Teil B: Claude Code und Claudian|Teil B, Schritt B5]]) mit `claude --version` kurz angetestet hast — nur eben automatisiert statt von dir selbst getippt.
 
-**Was da im Hintergrund passiert**, hast du in Kapitel 2 ([[1-command-line|Command Line]]) und Kapitel 3 (Claude Code) selbst ausprobiert.
+**Was da im Hintergrund passiert**, hast du in Kapitel 2 ([Terminal lernen](../02-command-line/1-terminal-lernen.html)) und Kapitel 3 (Claude Code) selbst ausprobiert.
 
 **Weiter geht's in Teil 2 [[2-wissen-reinholen]]:** Wie Wissen überhaupt in den Vault kommt — per Web Clipper aus dem Browser und als hingekritzelte Rohnotiz.

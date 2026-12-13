@@ -79,7 +79,7 @@ const STEPS = [
     <p><small>Wer Git kennt, darf auch <code>git clone</code> nehmen.</small></p>` },
   { id: "V2", part: "Vormittag", title: "Das Terminal kennenlernen", body: () => `
     <p>Claude arbeitet auf deinem Rechner im Terminal. Darum schaust du dort erst selbst hinein, in einem sicheren Übungsordner.</p>
-    <p>Öffne <a href="../02-command-line/terminal-lernen.html" target="_blank" rel="noopener">Kommandozeile Schritt für Schritt</a> und mach die Abschnitte 1–3: System wählen, Terminal öffnen, Spielplatz.</p>` },
+    <p>Öffne <a href="../02-command-line/1-terminal-lernen.html" target="_blank" rel="noopener">Terminal lernen</a> und mach die Abschnitte 1–3: System wählen, Terminal öffnen, Spielplatz.</p>` },
   { id: "V3", part: "Vormittag", title: "Skript-Übung Runde 1", body: () => `
     <p>Aus 12 Foto-Ordnern sollen ZIP-Dateien werden. Claude schreibt im Browser das Skript, du startest es im Terminal.</p>
     <p>Aufgabe: <a href="${REPO}/blob/main/02-command-line/skript-uebung/Aufgabe.md" target="_blank" rel="noopener">skript-uebung/Aufgabe.md</a>, Runde 1. Zähl mit, wie oft du zwischen Browser und Terminal wechselst.</p>` },

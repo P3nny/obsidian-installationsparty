@@ -200,7 +200,7 @@ note: Überleitung zur Skript-Übung: Genau so ein Programm bauen wir gleich.
 Um besser zu verstehen, wie Claude auf eurem Rechner arbeitet, lernen wir jetzt die **Command Line**, das Terminal, kennen.
 
 1. Workshop-Ordner herunterladen: **github.com/P3nny/obsidian-installationsparty** → grüner Button **Code** → **Download ZIP**, dann entpacken (Windows: Rechtsklick → Alle extrahieren)
-2. Im Workshop-Ordner `02-command-line` öffnen, dann `terminal-lernen.html` doppelklicken (öffnet sich im Browser)
+2. Im Workshop-Ordner `02-command-line` öffnen, dann `1-terminal-lernen.html` doppelklicken (öffnet sich im Browser)
 3. Abschnitte 1–3: System wählen, Terminal öffnen, Spielplatz
 
 ⏱ 30 Minuten
@@ -221,7 +221,7 @@ note: Abschnitt 7 „Befehle einschätzen“ kommt nach der Mittagspause bei Sic
 | 2 | **obsidian-installationsparty-main** | nach „Alle extrahieren“ |
 | 3 | **obsidian-installationsparty-main** | Windows: noch einmal, **den inneren nehmen** |
 | 4 | **02-command-line** | |
-| 5 | **terminal-lernen.html** | doppelklicken, öffnet sich im Browser |
+| 5 | **1-terminal-lernen.html** | doppelklicken, öffnet sich im Browser |
 
 </grid>
 
@@ -229,7 +229,7 @@ note: Abschnitt 7 „Befehle einschätzen“ kommt nach der Mittagspause bei Sic
 **Richtig angekommen?** Im Workshop-Ordner siehst du `01-claude-im-browser`, `02-command-line`, `03-claude-code` … Das ist ab jetzt euer Ordner für den ganzen Tag.
 </grid>
 
-note: Live am Beamer vormachen, langsam: ZIP laden, im Explorer Downloads öffnen, Rechtsklick → Alle extrahieren → Extrahieren, in den inneren Ordner, 02-command-line, Doppelklick auf terminal-lernen.html. Den Browser-Tab offen lassen. Mac: Doppelklick auf die ZIP reicht, dort gibt es nur einen Ordner.
+note: Live am Beamer vormachen, langsam: ZIP laden, im Explorer Downloads öffnen, Rechtsklick → Alle extrahieren → Extrahieren, in den inneren Ordner, 02-command-line, Doppelklick auf 1-terminal-lernen.html. Den Browser-Tab offen lassen. Mac: Doppelklick auf die ZIP reicht, dort gibt es nur einen Ordner.
 
 ---
 
@@ -335,7 +335,7 @@ Wer unsicher ist: Nein sagen und Claude fragen, was der Befehl tut.
 
 Auch Agenten irren sich: 2025 hat ein KI-Agent trotz Anweisung eine Datenbank gelöscht. Die Rückfrage ist eure Bremse.
 
-<small>Mehr Beispiele für Wartezeiten: `terminal-lernen.html`, Abschnitt 7 „Befehle einschätzen“</small>
+<small>Mehr Beispiele für Wartezeiten: `1-terminal-lernen.html`, Abschnitt 7 „Befehle einschätzen“</small>
 
 note: Per Handzeichen abstimmen. Windows-Rechner ohne Git Bash zeigen PowerShell-Befehle, darum steht Remove-Item daneben. Datenbank-Beispiel: Replit, Juli 2025 (Realitätscheck-Folie ist ausgeblendet). (1) liest nur, ja. (2) legt eine ZIP-Datei im Übungsordner an, ja, genau das wollen wir nachher. (3) löscht alles im aktuellen Ordner ohne Rückfrage: Nein! Wer unsicher ist: Nein sagen und Claude fragen, was der Befehl tut.
 
@@ -388,7 +388,7 @@ Kein Abo, Firmenrechner oder die Installation klemmt? Sagt Bescheid, ihr bekommt
 
 </split>
 
-⏱ 30 Minuten · Wartezeit? `terminal-lernen.html`, Abschnitt 7
+⏱ 30 Minuten · Wartezeit? `1-terminal-lernen.html`, Abschnitt 7
 
 note: Weg 2 = Hetzner-Instanzen (Einrichtung offen, siehe Plan). Zugangsdaten nur per privater Nachricht, eine Person pro Instanz. Wer nach 15 Minuten noch hängt: auf Weg 2 wechseln statt warten. Teil A (Obsidian) und B7 (Claudian) kommen erst in Block 10, im Kurs einfach überspringen.
 ---

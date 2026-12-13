@@ -21,4 +21,4 @@ Danach: „Verdopple die Mengen.“ · Herunterladen und öffnen · „Mach dara
 
 **Auflösung:** Fast nie. Ein Sprachmodell wählt jedes nächste Wort nach Wahrscheinlichkeit und würfelt dabei ein Stück weit. Daraus folgt: Ergebnisse immer prüfen. Und wer jedes Mal dasselbe Ergebnis braucht, lässt Claude ein Programm schreiben, denn ein Programm macht bei jedem Lauf genau dasselbe.
 
-**Weiter geht's:** Wie dein Rechner solche Programme ausführt, zeigt Kapitel 2, [[1-command-line|Command Line]].
+**Weiter geht's:** Wie dein Rechner solche Programme ausführt, zeigt Kapitel 2, [Terminal lernen](../02-command-line/1-terminal-lernen.html).
