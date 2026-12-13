@@ -482,16 +482,22 @@ note: Blöcke 9–11: Obsidian + Claudian installieren, Rundgang, Übungen Kapit
 
 ---
 
+<!-- .slide: style="font-size:0.8em" -->
 ## Was ist Obsidian?
 
-- eine Wissensdatenbank für persönliches Wissensmanagement
-- Notizen als [Markdown](2-cheatsheet-markdown)
+- eine Notizen-App für euer Wissen, kostenlos, auch beruflich
+- Notizen sind [Markdown](2-cheatsheet-markdown): ganz normale Textdateien in einem Ordner auf eurem Rechner, dem **Vault**
+- Notizen verlinken sich untereinander, die **Graph-Ansicht** zeigt die Verbindungen
 
-`Markdown ist  eine maschinenlesbare Sprache für die Gliederung und Formatierung von Texten und anderen Daten`
+Kennt ihr schon: `Aufgabe.md` und euer Playbook `aufraeumen.md` sind Markdown.
 
+note: Brücke zum Vormittag: Das Playbook war schon Markdown. Obsidian ist im Grunde ein komfortabler Editor für einen Ordner voller solcher Dateien. Die frühere zweite Folie „Was ist Obsidian?“ ist ausgeblendet.
 ---
-
+<grid drag="100 14" drop="0 8">
 ## Beispiel Markdown
+</grid>
+
+<grid drag="90 76" drop="5 22" style="font-size:0.8em">
 
 | Was                      | Syntax                                     | Ergebnis                |
 | ------------------------ | ------------------------------------------ | ----------------------- |
@@ -501,8 +507,11 @@ note: Blöcke 9–11: Obsidian + Claudian installieren, Rundgang, Übungen Kapit
 | Kursiv                   | `*Text*`                                   | *Text*                  |
 | Liste (ungeordnet)       | `- Punkt`                                  | • Punkt                 |
 
+</grid>
+
 ---
 
+<!-- .slide: data-visibility="hidden" -->
 ## Was ist Obsidian?
 - interne Links für Notizen erstellen und Verbindungen als interaktives Diagramm
 - Vollversion seit Oktober 2022, Nutzung für persönlichen und kommerziellen Gebrauch ist kostenlos (optional kostenpflichtige Sychronisations-Dienste)
@@ -511,6 +520,7 @@ note: Blöcke 9–11: Obsidian + Claudian installieren, Rundgang, Übungen Kapit
 
 ---
 
+<!-- .slide: style="font-size:0.65em" -->
 ## Warum ausgerechnet Obsidian?
 
 - weil man in der Beschäftigung mit Obsidian viele Grundlagen lernen kann 
@@ -522,6 +532,7 @@ note: Blöcke 9–11: Obsidian + Claudian installieren, Rundgang, Übungen Kapit
 
 ---
 
+<!-- .slide: style="font-size:0.7em" -->
 ## Dieselbe Einkaufsliste – so sieht sie die Maschine
 
 <split even gap="2">
@@ -569,10 +580,11 @@ PDF: *wo* steht *welcher* Text in *welcher* Schrift · Word: Inhalt versteckt im
 
 Weniger Ballast heißt weniger Tokens und weniger Fehler
 
-note: PDF beschreibt nur Positionen und Schriftgrößen. Dass „Einkaufsliste“ eine Überschrift ist, muss die KI aus der Schriftgröße 18 erraten. Meist ist der Teil zusätzlich komprimiert, dann ist es reiner Zeichensalat. Eine .docx-Datei ist ein ZIP-Archiv; der Text steckt in word/document.xml, umgeben von Formatierungs-Tags (vereinfacht dargestellt). Markdown: die Datei *ist* der Text. Weniger Ballast heißt weniger Tokens und weniger Fehler. Ausführlicher Vergleich: Kapitel 4, Teil 1.
+note: PDF beschreibt nur Positionen und Schriftgrößen. Dass „Einkaufsliste“ eine Überschrift ist, muss die KI aus der Schriftgröße 18 erraten. Meist ist der Teil zusätzlich komprimiert, dann ist es reiner Zeichensalat. Eine .docx-Datei ist ein ZIP-Archiv; der Text steckt in word/document.xml, umgeben von Formatierungs-Tags (vereinfacht dargestellt). Markdown: die Datei *ist* der Text. Weniger Ballast heißt weniger Tokens und weniger Fehler. Ausführlicher Vergleich: Kapitel 5, Teil 1.
 
 ---
 
+<!-- .slide: data-visibility="hidden" -->
 ## Warum Obsidian und Claude?
 
 Erst ein Blick zurück: Was hat sich bei KI seit 2022 verändert?
@@ -581,6 +593,7 @@ note: Dafür hole ich etwas aus
 
 ---
 
+<!-- .slide: style="font-size:0.65em" -->
 ## Warum Obsidian + Claude?
 
 Ein Agent braucht eine **Arbeitsumgebung**. Ein Vault ist genau das:
@@ -596,11 +609,14 @@ Ein Agent braucht eine **Arbeitsumgebung**. Ein Vault ist genau das:
 
 </split>
 
-note: Rückgriff auf die Folie „Veränderung 1“: Denk-Schleife + Arbeitsumgebung. Obsidian liefert die Arbeitsumgebung, Claude die Denk-Schleife.
+note: Rückgriff auf „Chatbot oder Agent?“ und das Playbook: Claude Code braucht einen Ordner, in dem es arbeiten kann. Obsidian liefert diesen Ordner, Claude die Arbeit darin.
 
 ---
+<grid drag="100 14" drop="0 8">
+## Was das bringt
+</grid>
 
-## Was das praktisch bringt
+<grid drag="90 72" drop="5 24" style="font-size:0.55em">
 
 **Der Engpass ist nicht das Lesen, sondern die Fleißarbeit danach** (Tom Liu)
 
@@ -615,10 +631,13 @@ Heute im Vault: *„Wann mache ich mit Frau Sarnowski den Kickoff?“* – die A
 
 <small>Quellen: Beiträge von Andrej Karpathy und Tom Liu, im Vault unter `Clippings/`</small>
 
+</grid>
+
 note: Lotos-Beispiel = Kapitel 5, Teil 1, Übung 1. Ohne Vault: generische Antwort. Mit Vault: konkreter Termin + Begründung.
 
 ---
 
+<!-- .slide: style="font-size:0.75em" -->
 ## Claudian: Claude in Obsidian
 
 - **Plugin** in Obsidian (Community-Plugin, kein offizielles Anthropic-Produkt)
