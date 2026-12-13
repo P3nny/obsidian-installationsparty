@@ -63,6 +63,26 @@ const shellName = () => (win() ? LABELS.shell[variant()] : "Terminal");
 // ---------- Schritte ----------
 // part: Gruppe in der Seitenleiste · show: Bedingung · body: HTML · pick: Profil-Frage
 const STEPS = [
+  { id: "V1", part: "Vormittag", title: "Claude im Browser", body: () => `
+    <p>Konto auf <a href="https://claude.ai/new" target="_blank" rel="noopener">claude.ai</a> anlegen. Der kostenlose Tarif reicht für den Vormittag.</p>
+    <p>Übungen: eine Steckbrief-Webseite und eine Excel-Tabelle bauen lassen. Anleitung: <a href="${REPO}/blob/main/01-claude-im-browser/1-claude-im-browser.md" target="_blank" rel="noopener">Kapitel 1</a>.</p>
+    ${hint("Im Workshop dabei?", "<p>Dann hast du das heute Vormittag gemacht. Klick dich mit <b>Erledigt – weiter</b> durch bis zu den Fragen zu deinem Rechner.</p>")}` },
+  { id: "A1", part: "Vormittag", title: "Workshop-Ordner herunterladen", body: () => `
+    <ol>
+      <li>Öffne <a href="${REPO}" target="_blank" rel="noopener">das Workshop-Repo auf GitHub</a>.</li>
+      <li>Klicke auf den grünen Button <b>Code</b> → <b>Download ZIP</b>.</li>
+      <li>Entpacke die ZIP-Datei an einen Ort, an dem du damit arbeiten möchtest (z. B. <i>Dokumente</i>).</li>
+      <li>Merk dir den Ordner, in dem <code>01-claude-im-browser</code> liegt. Das ist ab jetzt dein <b>Workshop-Ordner</b>.</li>
+    </ol>
+    <img src="${IMG}github_code_zip.png" alt="GitHub: grüner Code-Button, darunter Download ZIP">
+    ${win() ? hint("Wichtig unter Windows", "<p>Rechtsklick auf die ZIP → <b>Alle extrahieren</b>. Nicht direkt aus der ZIP heraus arbeiten. Windows legt oft einen Ordner im gleichnamigen Ordner an: Nimm den inneren.</p>") : ""}
+    <p><small>Wer Git kennt, darf auch <code>git clone</code> nehmen.</small></p>` },
+  { id: "V2", part: "Vormittag", title: "Das Terminal kennenlernen", body: () => `
+    <p>Claude arbeitet auf deinem Rechner im Terminal. Darum schaust du dort erst selbst hinein, in einem sicheren Übungsordner.</p>
+    <p>Öffne <a href="../02-command-line/kommandozeile-interaktiv.html" target="_blank" rel="noopener">Kommandozeile Schritt für Schritt</a> und mach die Abschnitte 1–3: System wählen, Terminal öffnen, Spielplatz.</p>` },
+  { id: "V3", part: "Vormittag", title: "Skript-Übung Runde 1", body: () => `
+    <p>Aus 12 Foto-Ordnern sollen ZIP-Dateien werden. Claude schreibt im Browser das Skript, du startest es im Terminal.</p>
+    <p>Aufgabe: <a href="${REPO}/blob/main/02-command-line/skript-uebung/Aufgabe.md" target="_blank" rel="noopener">skript-uebung/Aufgabe.md</a>, Runde 1. Zähl mit, wie oft du zwischen Browser und Terminal wechselst.</p>` },
   { id: "P1", part: "Profil", title: "Welches Betriebssystem hast du?", pick: "os",
     intro: "Danach zeigt dir der Kurs nur die Befehle, die auf deinem Rechner funktionieren." },
   { id: "P2", part: "Profil", title: "Hast du Adminrechte auf diesem Rechner?", pick: "admin",
@@ -72,35 +92,7 @@ const STEPS = [
     intro: "Für Claude in Obsidian brauchst du ein Claude-Pro/Max-Abo oder einen API-Key. Der kostenlose Tarif reicht nicht.",
     sub: { abo: "Abo auf claude.ai", api: "von console.anthropic.com", anders: "Langdock, ChatGPT, Firmen-KI …", keiner: "oder nur den kostenlosen Tarif" } },
 
-  { id: "A1", part: "Teil A · Obsidian", title: "Das Vault herunterladen", body: () => `
-    <ol>
-      <li>Öffne <a href="${REPO}" target="_blank" rel="noopener">das Workshop-Repo auf GitHub</a>.</li>
-      <li>Klicke auf den grünen Button <b>Code</b> → <b>Download ZIP</b>.</li>
-      <li>Entpacke die ZIP-Datei an einen Ort, an dem du damit arbeiten möchtest (z. B. <i>Dokumente</i>).</li>
-    </ol>
-    <img src="${IMG}github_code_zip.png" alt="GitHub: grüner Code-Button, darunter Download ZIP">
-    ${win() ? hint("Wichtig unter Windows", "<p>Rechtsklick auf die ZIP → <b>Alle extrahieren</b>. Nicht direkt aus der ZIP heraus arbeiten.</p>") : ""}
-    <p><small>Wer Git kennt, darf auch <code>git clone</code> nehmen.</small></p>` },
-  { id: "A2", part: "Teil A · Obsidian", title: "Obsidian installieren", body: () => `
-    <ol>
-      <li>Auf <a href="https://obsidian.md/download" target="_blank" rel="noopener">obsidian.md/download</a> die Version für <b>${LABELS.os[p().os] || "dein System"}</b> laden.</li>
-      <li>Installieren wie andere Programme auch.</li>
-      <li>Obsidian startet mit einem Startdialog – <b>noch nichts anklicken</b>, weiter zum nächsten Schritt.</li>
-    </ol>
-    ${adminHint(win()
-      ? "<p>Der Windows-Installer fragt nach „Für alle Benutzer“ oder „Nur für mich“: <b>Nur für mich</b> wählen – dann braucht es keine Adminrechte.</p><p>Blockt die IT trotzdem: Mentorin fragen, im Workshop gibt es Obsidian im Browser.</p>"
-      : "<p>Klappt die Installation nicht: Mentorin fragen, im Workshop gibt es Obsidian im Browser.</p>")}` },
-  { id: "A3", part: "Teil A · Obsidian", title: "Vault in Obsidian öffnen", body: () => `
-    <ol>
-      <li>Im Startdialog <b>nicht</b> auf „Schnellstart“, sondern auf <b>„Ordner als Vault öffnen“</b>.</li>
-      <li>Den entpackten Ordner aus Schritt A1 auswählen: den, in dem <code>01-claude-im-browser</code> liegt. Unter Windows steckt er oft noch einmal in einem gleichnamigen Ordner.</li>
-      <li>Links siehst du jetzt die Kapitel-Ordner.</li>
-    </ol>
-    <img src="${IMG}vault.png" alt="Obsidian mit geöffnetem Workshop-Vault">
-    ${fold("Schon auf „Schnellstart“ geklickt?", "<p>Unten links aufs Vault-Symbol → <b>Vaults verwalten</b> → <b>Ordner als Vault öffnen</b>.</p>")}
-    ${hint("Teil A geschafft!", "<p>Weiter geht es mit Teil B – Claude in Obsidian. Pause nötig? Seite einfach schließen, dein Fortschritt bleibt gespeichert.</p>")}` },
-
-  { id: "B0", part: "Teil B · Claude", title: "Ohne Claude-Zugang mitmachen", show: () => !hasAccess(), body: () => `
+  { id: "B0", part: "Claude Code", title: "Ohne Claude-Zugang mitmachen", show: () => !hasAccess(), body: () => `
     <p>Für Claude Code (und später Claude in Obsidian) braucht es ein Pro/Max-Abo oder einen API-Key. Das kostenlose claude.ai-Konto reicht nicht. Ohne geht es trotzdem:</p>
     <ul>
       <li><b>Obsidian im Browser:</b> Im Workshop Bescheid sagen – du bekommst Adresse und Zugangsdaten für eine fertig eingerichtete Umgebung (wenige Plätze).</li>
@@ -108,7 +100,7 @@ const STEPS = [
     </ul>
     ${p().ki === "anders" ? "<p>Langdock, ChatGPT &amp; Co. lassen sich mit Claudian nicht verbinden.</p>" : ""}
     <p>Installieren kannst du auch ohne Zugang – nur die Anmeldung (B6) bleibt dann offen.</p>` },
-  { id: "B4", part: "Teil B · Claude", title: () => (win() ? "Terminal finden" : "Terminal öffnen"), body: () => win() ? `
+  { id: "B4", part: "Claude Code", title: () => (win() ? "Terminal finden" : "Terminal öffnen"), body: () => win() ? `
     <ol>
       <li>Windows-Taste drücken, <b>Terminal</b> eintippen. Gefunden? → öffnen.</li>
       <li>Sonst: <b>PowerShell</b> eintippen und öffnen.</li>
@@ -125,7 +117,7 @@ const STEPS = [
     : `<p>${p().os === "mac" ? "<b>Cmd + Leertaste</b>, <code>Terminal</code> eintippen, Enter." : "<b>Strg + Alt + T</b> oder im Anwendungsmenü nach <i>Terminal</i> suchen."}</p>
     <p>Ein Fenster mit blinkendem Cursor – mehr braucht es nicht. Lass es offen.</p>
     ${hint("Tipp: Fenster nebeneinander", `<p>${win() ? "Terminal anklicken, dann <b>Windows-Taste + Pfeil links</b>. Diese Anleitung anklicken, <b>Windows-Taste + Pfeil rechts</b>." : p().os === "mac" ? "Maus auf den <b>grünen Punkt</b> oben links im Terminal-Fenster → <b>Fenster links anordnen</b>. Die Anleitung kommt nach rechts." : "Terminal anklicken, dann <b>Super-Taste + Pfeil links</b>, die Anleitung mit <b>Super-Taste + Pfeil rechts</b>."} So siehst du Anleitung und Terminal gleichzeitig.</p>`)}` },
-  { id: "B5", part: "Teil B · Claude", title: "Claude Code installieren", body: () => `
+  { id: "B5", part: "Claude Code", title: "Claude Code installieren", body: () => `
     <p>Das Programm, mit dem Claude auf deinem Rechner arbeitet: erst direkt im Terminal, später über Claudian auch in Obsidian. Kopiere diesen Befehl in dein <b>${shellName()}</b> und drücke Enter:</p>
     ${code(CMD.install[variant()])}
     <p>Warten, bis der Installer fertig ist. Kein Adminrecht nötig.</p>
@@ -135,7 +127,7 @@ const STEPS = [
       + fold("Irgendwas mit „Execution Policy“ / „Ausführungsrichtlinie“", `<p>Sicherheitseinstellung vieler Firmenrechner. Öffne <b>cmd</b> (Windows-Taste + R, <code>cmd</code>, Enter) und nimm den cmd-Befehl:</p>${goto("set-cmd", "Auf cmd umstellen")}<p>Klappt das auch nicht: IT oder Mentorin fragen.</p>`)
       : fold("Andere Fehlermeldung", "<p>Meldung kopieren und der Mentorin zeigen – oder in Teil B6 Claude selbst fragen, sobald es läuft.</p>")}
     ${fold("Muss ich dem Befehl trauen?", `<p>Nur diesen Befehl von dieser Seite kopieren, keine aus Foren oder Chats. Mehr dazu: ${note("Claude Code Sicherheit")}.</p>`)}` },
-  { id: "B5b", part: "Teil B · Claude", title: "Claude im PATH eintragen", body: () => {
+  { id: "B5b", part: "Claude Code", title: "Claude im PATH eintragen", body: () => {
     const v = variant();
     return `
     <p><b>Dieser Schritt ist fast immer nötig.</b> Claude ist jetzt installiert, aber dein Terminal weiß noch nicht, wo es liegt. Das trägst du einmal von Hand ein. Das Warum: ${note("PATH")}.</p>
@@ -161,7 +153,7 @@ const STEPS = [
     <p>Terminal <b>komplett schließen und neu öffnen</b>, dann:</p>
     ${code(CMD.version)}
     <p>Versionsnummer da? Geschafft!</p>`; } },
-  { id: "B6", part: "Teil B · Claude", title: "Bei Claude anmelden", body: () => {
+  { id: "B6", part: "Claude Code", title: "Bei Claude anmelden", body: () => {
     const abo = `
       <p>Im Terminal tippen und Enter:</p>${code("claude")}
       <p>Es öffnet sich der Browser – dort mit deinem Claude-Konto anmelden und bestätigen.</p>
@@ -183,7 +175,34 @@ const STEPS = [
     if (p().ki === "api") return api;
     return `<p>Ohne eigenen Zugang bleibt dieser Schritt offen, bis du im Workshop einen Key bekommst.</p>
       ${fold("Workshop-Key bekommen", workshopKey)}${fold("Doch ein Pro/Max-Abo?", abo)}${fold("Eigenen API-Key anlegen", api)}`; } },
-  { id: "B7", part: "Teil B · Claude", title: "Claudian in Obsidian installieren", body: () => `
+  { id: "B6b", part: "Claude Code", title: "Übung: Claude macht's selbst", body: () => `
+    <p>Jetzt arbeitet Claude direkt auf deinem Rechner und fragt vor jedem Befehl nach.</p>
+    <ol>
+      <li><b>Runde 2</b> der <a href="${REPO}/blob/main/02-command-line/skript-uebung/Aufgabe.md" target="_blank" rel="noopener">Skript-Übung</a>: Terminal im Ordner <code>skript-uebung</code> öffnen, <code>claude</code> starten, dieselbe Aufgabe stellen.</li>
+      <li><b>Erstes Playbook:</b> im Ordner <code>03-claude-code/playbook-uebung</code> <code>claude</code> starten und eintippen: „Führe aufraeumen.md aus.“ Mehr dazu in <a href="${REPO}/blob/main/03-claude-code/1-claude-code.md" target="_blank" rel="noopener">Kapitel 3</a>.</li>
+    </ol>
+    ${hint("Rückfragen", "<p>Lies, was Claude ausführen will. Unsicher? <b>Nein</b> sagen und Claude fragen, was der Befehl tut.</p>")}` },
+  { id: "A2", part: "Obsidian", title: "Obsidian installieren", body: () => `
+    <p><small>Was Obsidian ist und warum es gut zu Claude passt: <a href="${REPO}/blob/main/04-obsidian/1-obsidian-grundlagen.md" target="_blank" rel="noopener">Kapitel 4</a>.</small></p>
+    <ol>
+      <li>Auf <a href="https://obsidian.md/download" target="_blank" rel="noopener">obsidian.md/download</a> die Version für <b>${LABELS.os[p().os] || "dein System"}</b> laden.</li>
+      <li>Installieren wie andere Programme auch.</li>
+      <li>Obsidian startet mit einem Startdialog – <b>noch nichts anklicken</b>, weiter zum nächsten Schritt.</li>
+    </ol>
+    ${adminHint(win()
+      ? "<p>Der Windows-Installer fragt nach „Für alle Benutzer“ oder „Nur für mich“: <b>Nur für mich</b> wählen – dann braucht es keine Adminrechte.</p><p>Blockt die IT trotzdem: Mentorin fragen, im Workshop gibt es Obsidian im Browser.</p>"
+      : "<p>Klappt die Installation nicht: Mentorin fragen, im Workshop gibt es Obsidian im Browser.</p>")}` },
+  { id: "A3", part: "Obsidian", title: "Vault in Obsidian öffnen", body: () => `
+    <ol>
+      <li>Im Startdialog <b>nicht</b> auf „Schnellstart“, sondern auf <b>„Ordner als Vault öffnen“</b>.</li>
+      <li>Den Workshop-Ordner aus Schritt A1 auswählen: den, in dem <code>01-claude-im-browser</code> liegt. Unter Windows steckt er oft noch einmal in einem gleichnamigen Ordner.</li>
+      <li>Links siehst du jetzt die Kapitel-Ordner.</li>
+    </ol>
+    <img src="${IMG}vault.png" alt="Obsidian mit geöffnetem Workshop-Vault">
+    ${fold("Schon auf „Schnellstart“ geklickt?", "<p>Unten links aufs Vault-Symbol → <b>Vaults verwalten</b> → <b>Ordner als Vault öffnen</b>.</p>")}
+    ${hint("Teil A geschafft!", "<p>Weiter geht es mit Teil B – Claude in Obsidian. Pause nötig? Seite einfach schließen, dein Fortschritt bleibt gespeichert.</p>")}` },
+
+  { id: "B7", part: "Obsidian", title: "Claudian in Obsidian installieren", body: () => `
     <ol>
       <li>In Obsidian: <b>Einstellungen</b> (Zahnrad unten links) → <b>Externe Erweiterungen</b>.</li>
       <li>Falls <b>eingeschränkter Modus</b> aktiv: <b>Eingeschränkten Modus verlassen</b>.</li>
@@ -203,7 +222,7 @@ const STEPS = [
     <h3>Sicherheitsnetz</h3>
     <p><b>Einstellungen → Obsidian-Erweiterungen → Dateiwiederherstellung</b> einschalten. Wie du damit eine alte Fassung zurückholst: ${note("Dateiwiederherstellung")}.</p>
     ${fold("Antworten wirken schwach?", "<p>In Claudian <code>/model</code> eintippen und <b>Sonnet</b> mit Effort <b>Medium</b> wählen – läuft sehr zuverlässig.</p>")}` },
-  { id: "B7b", part: "Teil B · Claude", title: "Web Clipper (optional)", body: () => `
+  { id: "B7b", part: "Obsidian", title: "Web Clipper (optional)", body: () => `
     <p>Damit speicherst du Webseiten direkt als Notiz. Brauchst du erst in Kapitel 5, Teil 2 – und auch dort nicht zwingend: Zwei fertige Beispiel-Clips liegen schon im Ordner <code>Clippings/</code>.</p>
     <ol>
       <li><a href="https://obsidian.md/clipper" target="_blank" rel="noopener">obsidian.md/clipper</a> → Version für deinen Browser installieren.</li>
@@ -212,10 +231,10 @@ const STEPS = [
     </ol>
     ${adminHint(`<p>Firmenbrowser erlauben oft nur freigegebene Erweiterungen. Dann einfach überspringen – die Beispiel-Clips reichen. Mehr: ${note("Ohne Adminrechte")}.</p>`)}` },
   { id: "END", part: "Fertig", title: "Geschafft! 🎉", body: () => `
-    <p>Alles installiert. So geht es weiter – in Obsidian, links im Dateibaum:</p>
+    <p>Alles eingerichtet. So geht es weiter, in Obsidian links im Dateibaum:</p>
     <ul>
-      <li><b>Workshop-Weg:</b> <code>05-ki-second-brain</code> → <code>1-plugin-setup-und-chat</code></li>
-      <li><b>Wartezeit überbrücken:</b> <code>04-obsidian</code></li>
+      <li><b>Workshop-Weg:</b> <code>05-ki-second-brain</code> → <code>1-plugin-setup-und-chat</code>: Fragt euren Vault, aus roh wird Wissen</li>
+      <li><b>Obsidian-Grundlagen:</b> <code>04-obsidian</code></li>
       <li><b>Später:</b> Bonus-Kapitel – Installation dafür in <a href="${REPO}/blob/main/00-installation-bonus.md" target="_blank" rel="noopener">00-installation-bonus</a></li>
     </ul>
     <p><small>Claude wieder loswerden? ${note("Claude wieder entfernen")}.</small></p>
@@ -322,8 +341,10 @@ function copy(btn) {
   t.value = text; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); ok();
 }
 
-// Start: Anker aus der URL hat Vorrang, aber Profilfragen kommen zuerst, wenn noch offen.
+// Start: Anker aus der URL hat Vorrang, ohne Anker der erste offene Schritt (Vormittag, dann Profil).
 const start = location.hash.slice(1);
 const missing = STEPS.find((s) => s.pick && !p()[s.pick]);
-state.current = missing ? missing.id : visible().some((s) => s.id === start) ? start : state.current;
+const target = STEPS.find((s) => s.id === start && (!s.show || s.show()));
+// Vormittag geht ohne Profil; alles danach braucht erst die Profilfragen.
+state.current = target ? (missing && target.part !== "Vormittag" && !target.pick ? missing.id : target.id) : state.current;
 render(false);

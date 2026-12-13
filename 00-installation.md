@@ -10,7 +10,7 @@ Was der Workshop insgesamt bietet, steht im [[README]] — hier geht's direkt an
 
 **→ [Installation Schritt für Schritt](https://obsidian-installationsparty.netlify.app)**
 
-Der Kurs fragt zuerst nach Betriebssystem, Adminrechten und KI-Zugang und zeigt dir dann nur die Befehle, die bei dir funktionieren. Dein Fortschritt bleibt gespeichert. Ziel ist **Teil A + B**.
+Der Kurs folgt dem Ablauf des Workshop-Tages: Vormittag (claude.ai, Workshop-Ordner, Terminal), dann Fragen zu deinem Rechner, Claude Code, Obsidian und Claudian. Ab den Fragen zeigt er dir nur die Befehle, die bei dir funktionieren. Dein Fortschritt bleibt gespeichert. So geht er auch im Selbststudium.
 
 ## Was wird wann gebraucht?
 

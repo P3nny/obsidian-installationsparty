@@ -227,17 +227,27 @@ ol.plain, ul.plain { margin: 0; padding-left: 1.2rem; display: flex; flex-direct
   var SYSTEMS = [{ id: 'win', label: 'Windows' }, { id: 'mac', label: 'macOS' }, { id: 'linux', label: 'Linux' }];
   var SHELLS = {
     win: [
-      { id: 'gb', label: 'Git Bash (empfohlen)', hint: 'Git Bash ist ein eigenes Fenster (Windows-Taste, "Git Bash"). Hier gelten dieselben Befehle wie auf Mac und Linux.' },
-      { id: 'ps', label: 'PowerShell', hint: 'Die Zeile beginnt mit PS und einem Pfad, zum Beispiel PS C:\\Users\\Name>.' },
-      { id: 'cmd', label: 'Eingabeaufforderung (cmd)', hint: 'Die Zeile beginnt nur mit dem Pfad, zum Beispiel C:\\Users\\Name>.' }
+      { id: 'ps', label: 'PowerShell (per Rechtsklick geöffnet)', hint: 'Die Zeile beginnt mit PS und einem Pfad, zum Beispiel PS C:\\Users\\Name>.' },
+      { id: 'cmd', label: 'Eingabeaufforderung (cmd)', hint: 'Die Zeile beginnt nur mit dem Pfad, zum Beispiel C:\\Users\\Name>.' },
+      { id: 'gb', label: 'Git Bash', hint: 'Git Bash ist ein eigenes Fenster (Windows-Taste, "Git Bash"). Hier gelten dieselben Befehle wie auf Mac und Linux.' }
     ],
     mac: [{ id: 'zsh', label: 'Terminal (zsh)', hint: 'Das Terminal von macOS nutzt standardmäßig zsh. Die Befehle gelten auch für bash.' }],
     linux: [{ id: 'bash', label: 'Terminal (bash)', hint: 'Die meisten Linux-Terminals nutzen bash. Die Befehle gelten auch für zsh.' }]
   };
   var OPEN = {
-    win: 'Windows-Taste drücken und "Git Bash" tippen. Gibt es das nicht: "Terminal", sonst "PowerShell", sonst "cmd". Notfalls Windows-Taste + R, <code>cmd</code> tippen, Enter. Nicht sicher, was du offen hast? Tippe <code>$PSVersionTable.PSVersion</code>. Kommt eine Versionsnummer, ist es PowerShell. Meldet das Fenster, dass der Befehl nicht als interner oder externer Befehl erkannt wird, ist es cmd. Meldet es "command not found", ist es Git Bash.',
-    mac: 'Cmd + Leertaste, "Terminal" tippen, Enter. Oder Launchpad, Andere, Terminal.',
-    linux: 'Meist Strg + Alt + T, sonst im Anwendungsmenü nach "Terminal" suchen.'
+    win: '<ol><li>Den <b>Workshop-Ordner</b> im Explorer öffnen, dort, wo du die ZIP entpackt hast.</li>'
+      + '<li><b>Windows 11:</b> Rechtsklick auf eine freie Stelle im Ordner → <b>In Terminal öffnen</b>.<br><b>Windows 10:</b> Umschalt-Taste gedrückt halten + Rechtsklick → <b>PowerShell-Fenster hier öffnen</b>.</li>'
+      + '<li>Ein Fenster mit blinkendem Cursor geht auf: Das ist dein Terminal. Lass es offen.</li>'
+      + '<li><b>Nebeneinander stellen:</b> Terminal anklicken, <b>Windows-Taste + Pfeil links</b>. Dann dieses Browserfenster anklicken, <b>Windows-Taste + Pfeil rechts</b>.</li></ol>'
+      + '<p>So geöffnet ist es <b>PowerShell</b>. Kein passender Eintrag im Rechtsklick-Menü? Windows-Taste drücken, „Terminal“ tippen (sonst „PowerShell“, sonst „cmd“), Enter.</p>',
+    mac: '<ol><li>Den <b>Workshop-Ordner</b> im Finder suchen.</li>'
+      + '<li>Rechtsklick auf den Ordner → <b>Dienste</b> → <b>Neues Terminal beim Ordner</b>.</li>'
+      + '<li>Ein Fenster mit blinkendem Cursor geht auf: Das ist dein Terminal. Lass es offen.</li>'
+      + '<li><b>Nebeneinander stellen:</b> Maus auf den <b>grünen Punkt</b> oben links im Terminal → <b>Fenster links anordnen</b>. Dann das Browserfenster rechts daneben auswählen.</li></ol>'
+      + '<p>Kein Eintrag unter Dienste? Cmd + Leertaste, „Terminal“ tippen, Enter.</p>',
+    linux: '<ol><li>Den <b>Workshop-Ordner</b> im Dateimanager öffnen.</li>'
+      + '<li>Rechtsklick auf eine freie Stelle → <b>Im Terminal öffnen</b>. Sonst Strg + Alt + T.</li>'
+      + '<li><b>Nebeneinander stellen:</b> Terminal anklicken, <b>Super-Taste + Pfeil links</b>, dann den Browser mit <b>Super-Taste + Pfeil rechts</b>.</li></ol>'
   };
   var UNIX = { zsh: 1, bash: 1, gb: 1 };
 
@@ -387,7 +397,7 @@ ol.plain, ul.plain { margin: 0; padding-left: 1.2rem; display: flex; flex-direct
       });
       box.appendChild(b);
     });
-    $('open-hint').innerHTML = state.system ? '<strong>Terminal öffnen:</strong> ' + OPEN[state.system] : 'Wähle oben dein System. Dann zeige ich dir, wie du das Terminal öffnest.';
+    $('open-hint').innerHTML = state.system ? '<strong>So öffnest du das Terminal:</strong>' + OPEN[state.system] : 'Wähle oben dein System. Dann zeige ich dir, wie du das Terminal öffnest.';
   }
   function renderShells() {
     var sec = $('shell-section');

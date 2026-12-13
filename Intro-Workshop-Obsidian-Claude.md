@@ -209,6 +209,31 @@ note: Abschnitt 6 „Befehle einschätzen“ kommt nach der Mittagspause bei Sic
 
 ---
 
+<grid drag="100 14" drop="0 8" style="font-size:0.7em">
+## Fenster nebeneinander
+</grid>
+
+<grid drag="36 22" drop="12 26" style="border:3px solid #e6a23c; border-radius:8px; font-size:0.8em">
+**Terminal** · links
+</grid>
+
+<grid drag="36 22" drop="52 26" style="border:3px solid #888; border-radius:8px; font-size:0.8em">
+**Browser mit Anleitung** · rechts
+</grid>
+
+<grid drag="90 40" drop="5 54" style="font-size:0.6em">
+
+| | Terminal nach links | Browser nach rechts |
+|---|---|---|
+| **Windows** | anklicken, **Windows-Taste + ←** | anklicken, **Windows-Taste + →** |
+| **Mac** | grüner Punkt oben links → **Fenster links anordnen** | rechts daneben anklicken |
+
+</grid>
+
+note: Live am Beamer vormachen: Terminal per Rechtsklick im Workshop-Ordner öffnen, dann beide Fenster nebeneinander. Windows 11 bietet nach Windows-Taste + ← die übrigen Fenster zur Auswahl an, einfach den Browser anklicken. Das brauchen wir den ganzen Tag: Spielplatz, Skript-Übung, Installation.
+
+---
+
 <!-- .slide: style="font-size:0.65em" -->
 ## Übung: Fotos archivieren
 

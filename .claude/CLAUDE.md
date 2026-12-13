@@ -8,7 +8,7 @@ Live-Workshop (Zoom + Breakout-Rooms) für eine technisch heterogene, überwiege
 
 ```
 00-installation.md      Kurzseite: Link zum Kurs + Tabelle „Was wird wann gebraucht?"
-installation-interaktiv/ Pflichtteil A+B als interaktiver HTML/CSS/JS-Kurs (Netlify, netlify.toml im Root). Fragt OS/Admin/KI-Zugang ab, zeigt nur passende Befehle. Schritt-IDs A1–A3, B0, B4, B5, B5b (PATH, regulär nötig), B6, B7, B7b; Anker #B5, Vorbelegung ?os=win&shell=cmd&admin=nein&ki=abo
+installation-interaktiv/ Pflichtteil A+B als interaktiver HTML/CSS/JS-Kurs (Netlify, netlify.toml im Root). Fragt OS/Admin/KI-Zugang ab, zeigt nur passende Befehle. Reihenfolge = Tagesablauf: Vormittag V1, A1, V2, V3 → Profil → B0, B4, B5, B5b (PATH, regulär nötig), B6, B6b (Übung Runde 2 + Playbook) → A2, A3, B7, B7b. IDs bleiben trotz Umsortierung, weil Kapitel darauf verlinken; Anker #B5, Vorbelegung ?os=win&shell=cmd&admin=nein&ki=abo
 00-installation-bonus.md Optionale Teile: C=Kern-Plugins+Cron (vor Power-Usecase), D=Command-Line-Werkzeuge, E=Git — bewusst getrennt gehalten, damit Teilnehmerinnen, die nur A+B brauchen, nicht durch die Bonus-Schritte scrollen müssen
 01-claude-im-browser/       claude.ai (Free reicht): Steckbrief-Webseite, Excel-Tabelle; Beispiel „Patricia Ennenbach.html" (Speakerin-Seite)
 02-command-line/            kommandozeile-interaktiv.html (Workshop: Abschnitte 1–3), 1-command-line.md (Nachlesen, inkl. Mariechen-GIF als Extra), Cheatsheet, skript-uebung/ (12 Foto-Ordner + Aufgabe.md, Runde 1 Browser)
