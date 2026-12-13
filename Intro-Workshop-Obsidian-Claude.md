@@ -652,6 +652,54 @@ note: Schalter unten rechts im Claudian-Chatfenster. Voraussetzung: Pro/Max-Abo 
 
 ---
 
+<!-- .slide: style="font-size:0.62em" -->
+## Obsidian und Claudian einrichten
+
+**Ziel:** Claudian beantwortet eine Frage zu eurem Vault.
+
+<split even gap="3">
+
+<div>
+
+**Weg 1: Auf eurem Rechner**
+
+Kurs: **obsidian-installationsparty.netlify.app**
+
+1. Schritte **A2 und A3**: Obsidian installieren, den Workshop-Ordner vom Vormittag als Vault öffnen
+2. Schritt **B7**: Claudian installieren und gleich auf **Safe** stellen
+
+</div>
+
+<div>
+
+**Weg 2: Fertige Umgebung im Browser**
+
+Obsidian und Claudian sind dort schon eingerichtet. Direkt weiter zum Rundgang.
+
+</div>
+
+</split>
+
+⏱ 20 Minuten, danach Rundgang
+
+note: Workshop-Key-Nutzerinnen: in B7 „Mit Workshop-Key“ aufklappen (Claudian-Einstellungen → Providers → Claude Code → Environment → Custom variables). Die Zeile am Ende des Tages wieder löschen, der Key liegt sonst im Vault. A1 ist schon erledigt: Der Vault ist der Ordner vom Vormittag, inklusive ZIP-Dateien und aufgeräumtem Chaos-Ordner.
+
+---
+
+<!-- .slide: style="font-size:0.75em" -->
+## Rundgang durch euren Vault
+
+1. Links die Ordner: `01` bis `05` sind die Kapitel von heute
+2. `notizen/Agentische KI` öffnen, einen Link anklicken
+3. **Graph-Ansicht**: Strg + G (Mac: Cmd + G)
+4. **Rückverweise** in der rechten Seitenleiste: Wer verlinkt auf diese Notiz?
+5. Claudian öffnen (Symbol in der linken Leiste) und fragen: „Was steht in diesem Vault?“
+
+⏱ 10 Minuten
+
+note: Live am Beamer vormachen, alle machen mit. Bei 5 prüfen, ob der Schalter auf Safe steht. Ab hier Block 11: Kapitel 5, Teil 1.
+---
+
 ## Quellen
 
 - Anthropic: [Claude 3.7 Sonnet & Claude Code](https://www.anthropic.com/news/claude-3-7-sonnet?id=Claude3.7Sonnet) · [MCP](https://www.anthropic.com/news/model-context-protocol?Sid=1) · [Agent Skills](https://claude.com/blog/skills?id=AgentSkills) · [Agenten mit Skills](https://claude.com/blog/building-agents-with-skills-equipping-agents-for-specialized-work) · [Skills-Guide](https://platform.claude.com/docs/en/api/skills-guide)

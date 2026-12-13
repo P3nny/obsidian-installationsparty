@@ -197,6 +197,7 @@ const STEPS = [
         <li>Sonst Pfad von Hand eintragen. Im Terminal:</li>
       </ol>${code(win() ? "where claude" : "which claude")}
       <p>Ausgabe kopieren → Obsidian: <b>Einstellungen → Claudian</b> → Anbieter <b>Claude</b> → Feld <b>CLI path</b> einfügen.</p>`)}
+    ${!hasAccess() ? fold("Mit Workshop-Key", `<p><b>Einstellungen → Claudian → Providers → Claude Code → Environment → Custom variables</b>, dort eintragen (Key statt Platzhalter):</p>${code("ANTHROPIC_API_KEY=HIER-DEN-KEY-EINFÜGEN")}<p><small>Der Key wird in deinem Vault gespeichert. Am Ende des Workshops die Zeile wieder löschen.</small></p>`) : ""}
     <h3>Gleich danach: auf „Safe“ stellen</h3>
     <p>Claudian startet im <b>YOLO-Modus</b> und führt alles ohne Nachfrage aus. Schalter <b>unten rechts im Claudian-Chat</b> auf <b>Safe</b> stellen – dann fragt Claude vor jeder Änderung.</p>
     <h3>Sicherheitsnetz</h3>
