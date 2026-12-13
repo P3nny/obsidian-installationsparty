@@ -96,7 +96,7 @@ const STEPS = [
     <p>Für Claude Code (und später Claude in Obsidian) braucht es ein Pro/Max-Abo oder einen API-Key. Das kostenlose claude.ai-Konto reicht nicht. Ohne geht es trotzdem:</p>
     <ul>
       <li><b>Obsidian im Browser:</b> Im Workshop Bescheid sagen – du bekommst Adresse und Zugangsdaten für eine fertig eingerichtete Umgebung (wenige Plätze).</li>
-      <li><b>API-Key für den Tag:</b> In Ausnahmefällen gibt dir die Organisatorin einen Workshop-Key. Dann installierst du jetzt ganz normal weiter.</li>
+      <li><b>Workshop-Key:</b> Du bekommst einen Key für den Tag per E-Mail. Dann installierst du jetzt ganz normal weiter und hinterlegst ihn in Schritt B6.</li>
     </ul>
     ${p().ki === "anders" ? "<p>Langdock, ChatGPT &amp; Co. lassen sich mit Claudian nicht verbinden.</p>" : ""}
     <p>Installieren kannst du auch ohne Zugang – nur die Anmeldung (B6) bleibt dann offen.</p>` },
@@ -165,12 +165,22 @@ const STEPS = [
         <li>Im Terminal starten:</li>
       </ol>${code("claude")}
       <p>Bei der Anmeldung <b>Anthropic Console account</b> wählen und im Browser bestätigen. Den Key legt Claude dabei selbst an.</p>`;
-    const keyCmd = { ps: '$env:ANTHROPIC_API_KEY = "HIER-DEN-KEY-EINFÜGEN"', cmd: "set ANTHROPIC_API_KEY=HIER-DEN-KEY-EINFÜGEN", unix: 'export ANTHROPIC_API_KEY="HIER-DEN-KEY-EINFÜGEN"' }[variant()];
+    const keyCmd = {
+      ps: '[Environment]::SetEnvironmentVariable("ANTHROPIC_API_KEY", (Read-Host "Key einfügen"), "User")',
+      cmd: 'set /p K=Key einfuegen: \nsetx ANTHROPIC_API_KEY "%K%"',
+      unix: p().os === "mac" ? `read "K?Key einfügen: " && echo "export ANTHROPIC_API_KEY=\\"$K\\"" >> ~/.zshrc` : `read -p "Key einfügen: " K && echo "export ANTHROPIC_API_KEY=\\"$K\\"" >> ~/.bashrc`,
+    }[variant()];
     const workshopKey = `
-      <p>Du bekommst den Key per privater Nachricht. Im selben Terminal-Fenster nacheinander (Key statt Platzhalter einsetzen):</p>
-      ${code(keyCmd)}${code("claude")}
-      <p>Claude fragt, ob es den gefundenen Key benutzen soll: <b>Yes</b>.</p>
-      <p><small>Der Key gilt nur in diesem Fenster. Neues Fenster? Beide Befehle wiederholen. Den Key nirgends speichern oder weitergeben.</small></p>`;
+      <p>Du bekommst deinen Key per E-Mail. Einmal hinterlegen, dann gilt er in jedem neuen Terminal${win() ? " und in Claudian" : ""}. Befehl einfügen, Enter. Bei „Key einfügen“ deinen Key einfügen, Enter:</p>
+      ${code(keyCmd)}
+      ${variant() === "cmd" ? "<p><small>In cmd sind es zwei Zeilen: erst die erste, Key einfügen, dann die zweite.</small></p>" : ""}
+      <ol>
+        <li><b>Alle</b> Terminal-Fenster schließen und eines neu öffnen.</li>
+        <li><code>claude</code> eintippen, Enter.</li>
+        <li>Claude fragt, ob es den gefundenen Key benutzen soll. Mit den Pfeiltasten <b>Yes</b> wählen (vorausgewählt ist No), Enter.</li>
+      </ol>
+      ${hint("Stattdessen ein Anmeldemenü?", "<p>Dann hat Claude den Key nicht gefunden: mit <b>Esc</b> abbrechen, wirklich alle Terminal-Fenster schließen, neu öffnen, nochmal <code>claude</code>.</p>")}
+      <p><small>Den Key nirgends sonst speichern oder weitergeben. Wieder entfernen: ${note("Claude wieder entfernen")}.</small></p>`;
     if (p().ki === "abo") return abo;
     if (p().ki === "api") return api;
     return `<p>Ohne eigenen Zugang bleibt dieser Schritt offen, bis du im Workshop einen Key bekommst.</p>
@@ -217,7 +227,9 @@ const STEPS = [
         <li>Sonst Pfad von Hand eintragen. Im Terminal:</li>
       </ol>${code(win() ? "where claude" : "which claude")}
       <p>Ausgabe kopieren → Obsidian: <b>Einstellungen → Claudian</b> → Anbieter <b>Claude</b> → Feld <b>CLI path</b> einfügen.</p>`)}
-    ${!hasAccess() ? fold("Mit Workshop-Key", `<p><b>Einstellungen → Claudian → Providers → Claude Code → Environment → Custom variables</b>, dort eintragen (Key statt Platzhalter):</p>${code("ANTHROPIC_API_KEY=HIER-DEN-KEY-EINFÜGEN")}<p><small>Der Key wird in deinem Vault gespeichert. Am Ende des Workshops die Zeile wieder löschen.</small></p>`) : ""}
+    ${!hasAccess() ? fold("Mit Workshop-Key", win()
+      ? "<p>Hast du den Key in Schritt B6 hinterlegt, ist nichts zu tun. Obsidian nur einmal <b>komplett schließen und neu öffnen</b>, damit es den Key sieht.</p>"
+      : `<p>Programme aus dem Dock lesen den Key aus dem Terminal nicht. Darum hier noch einmal: <b>Einstellungen → Claudian → Providers → Claude Code → Environment → Custom variables</b>, eintragen (Key statt Platzhalter):</p>${code("ANTHROPIC_API_KEY=HIER-DEN-KEY-EINFÜGEN")}<p><small>Der Key liegt dann in deinem Vault. Entfernen: ${note("Claude wieder entfernen")}.</small></p>`) : ""}
     <h3>Gleich danach: auf „Safe“ stellen</h3>
     <p>Claudian startet im <b>YOLO-Modus</b> und führt alles ohne Nachfrage aus. Schalter <b>unten rechts im Claudian-Chat</b> auf <b>Safe</b> stellen – dann fragt Claude vor jeder Änderung.</p>
     <h3>Sicherheitsnetz</h3>

@@ -9,7 +9,7 @@ In den 12 Ordnern `2026-01` bis `2026-12` liegen Fotos. Ziel: Aus jedem Ordner w
 ## Runde 1: Im Browser
 
 1. Auf claude.ai eintippen:
-   > Schreib mir ein PowerShell-Skript (Mac: bash-Skript), das aus jedem Unterordner eine ZIP-Datei macht. Den Ordner will ich beim Start angeben. Vorhandene ZIP-Dateien soll es überspringen und am Ende sagen, wie viele neu sind.
+   > Schreib mir ein PowerShell-Skript namens zippen.ps1 (Mac: bash-Skript namens zippen.sh), das aus jedem Unterordner eine ZIP-Datei macht. Den Ordner will ich beim Start angeben. Vorhandene ZIP-Dateien soll es überspringen und am Ende sagen, wie viele neu sind.
 2. Skript als `zippen.ps1` (Mac: `zippen.sh`) hier im Ordner speichern. Windows-Editor: beim Speichern Dateityp „Alle Dateien“ wählen, sonst heißt die Datei `zippen.ps1.txt`.
 3. Das [[Terminal]] in diesem Ordner öffnen: Ordner im Explorer/Finder öffnen → Rechtsklick → **In Terminal öffnen** (Mac: Rechtsklick auf den Ordner → Dienste → **Neues Terminal beim Ordner**). Dann starten:
    - Windows: `powershell -ExecutionPolicy Bypass -File .\zippen.ps1`

@@ -199,9 +199,12 @@ note: Überleitung zur Skript-Übung: Genau so ein Programm bauen wir gleich.
 
 Um besser zu verstehen, wie Claude auf eurem Rechner arbeitet, lernen wir jetzt die **Command Line**, das Terminal, kennen.
 
-1. Workshop-Ordner herunterladen: **github.com/P3nny/obsidian-installationsparty** → grüner Button **Code** → **Download ZIP**, dann entpacken (Windows: Rechtsklick → Alle extrahieren)
-2. Im Workshop-Ordner `02-command-line` öffnen, dann `1-terminal-lernen.html` doppelklicken (öffnet sich im Browser)
-3. Abschnitte 1–3: System wählen, Terminal öffnen, Spielplatz
+1. Workshop-Ordner herunterladen: 
+> **github.com/P3nny/obsidian-installationsparty**
+
+2.  → grüner Button **Code** → **Download ZIP**, dann entpacken (Windows: Rechtsklick → Alle extrahieren)
+3. Im Workshop-Ordner `02-command-line` öffnen, dann `1-terminal-lernen.html` doppelklicken (öffnet sich im Browser)
+4. Abschnitte 1–3: System wählen, Terminal öffnen, Spielplatz
 
 ⏱ 30 Minuten
 
@@ -260,6 +263,43 @@ note: Live am Beamer vormachen: Terminal per Rechtsklick im Workshop-Ordner öff
 
 ---
 
+<grid drag="100 14" drop="0 8" style="font-size:0.7em">
+## Drei Tasten sparen Tipparbeit
+</grid>
+
+<grid drag="90 50" drop="5 26" style="font-size:0.65em">
+
+| Taste | Was sie tut |
+|---|---|
+| **Tab** | ergänzt Ordner- und Dateinamen: `02` tippen, Tab, fertig |
+| **Pfeil nach oben** | holt den letzten Befehl zurück |
+| **Strg + C** | bricht einen laufenden Befehl ab, auch wenn Claude gerade arbeitet |
+
+</grid>
+
+<grid drag="90 10" drop="5 80" style="font-size:0.45em">
+Alle Tasten und Befehle: `1-terminal-lernen.html`, Abschnitt 4 · `3-cheatsheet-command-line.md`
+</grid>
+
+note: Live vormachen: im Terminal `cd 02` + Tab, dann Pfeil nach oben. Strg + C ist der Notausgang, den wir nachmittags bei Claude Code wieder brauchen.
+
+---
+
+<!-- .slide: style="font-size:0.8em" -->
+## Warum jetzt wieder in den Browser?
+
+Ein Befehl im Terminal ist **weg, sobald das Fenster zu ist**.
+
+Schreibt man die Befehle in eine **Datei**, wird daraus ein **Skript**: Nächstes Jahr startet ihr es einfach wieder.
+
+Skripte für PowerShell und Mac schreibt **Claude sehr gut**. Davon gibt es Millionen Beispiele, aus denen es gelernt hat.
+
+**Also: Claude schreibt das Skript, ihr startet es im Terminal.**
+
+note: Brücke vom Spielplatz zur Übung. Der Spielplatz hat gezeigt, wie Befehle aussehen; jetzt lassen wir sie von Claude schreiben und bündeln. Rückgriff auf „Code als Universalwerkzeug“: Claude schreibt sich Programme, diesmal für euren Rechner.
+
+---
+
 <!-- .slide: style="font-size:0.65em" -->
 ## Übung: Fotos archivieren
 
@@ -267,7 +307,7 @@ Im Ordner `skript-uebung` liegen 12 Foto-Ordner. Aus jedem soll eine ZIP-Datei w
 
 In claude.ai eintippen:
 
-> Schreib mir ein PowerShell-Skript (Mac: bash-Skript), das aus jedem Unterordner eine ZIP-Datei macht. Den Ordner will ich beim Start angeben. Vorhandene ZIP-Dateien soll es überspringen und am Ende sagen, wie viele neu sind.
+> Schreib mir ein PowerShell-Skript namens zippen.ps1 (Mac: bash-Skript namens zippen.sh), das aus jedem Unterordner eine ZIP-Datei macht. Den Ordner will ich beim Start angeben. Vorhandene ZIP-Dateien soll es überspringen und am Ende sagen, wie viele neu sind.
 
 note: Diese Folie nur kurz zeigen, dann weiter: Die nächste Folie bleibt während der Übung stehen.
 
@@ -354,11 +394,10 @@ Claude Code läuft **auf eurem Rechner, mit euren Rechten**.
 - **Installationsbefehle nur aus der Anleitung**, Vorsicht mit Foren oder Chats
 - **Keine Passwörter oder Kundendaten** in Ordner oder Chat
 
-Mehr Abschottung braucht es erst, wenn ihr nicht mehr hinschaut oder Fremdes auf Wertvolles trifft.
+Mehr Abschottung: Claude arbeitet auf externen Servern mit Sicherheitsnetz (Harness)
 
 <small>[[Claude Code Sicherheit]] · [[Claude Code Datenfluss]] · [[Claude wieder entfernen]]</small>
 
-note: Der letzte Satz ist die „lethal trifecta“ von Simon Willison: Zugriff auf Privates + fremde Inhalte + Weg nach draußen. Safe-Modus und Web-Clips kommen bei Claudian (Block 10). Firmenrechner: Kundendaten nur nach Rücksprache mit IT/Datenschutz.
 ---
 
 <!-- .slide: style="font-size:0.62em" -->
@@ -370,9 +409,12 @@ note: Der letzte Satz ist die „lethal trifecta“ von Simon Willison: Zugriff 
 
 <div>
 
-**Weg 1: Auf eurem Rechner**
+**Weg 1: Auf eurem Rechner installieren**
 
-Kurs: **obsidian-installationsparty.netlify.app**, Schritte **B4 bis B6**
+Anleitung: 
+>**obsidian-installationsparty.netlify.app**
+
+Schritte **B4 bis B6**
 
 Braucht Claude Pro/Max oder einen Workshop-Key. Free reicht hier nicht.
 
@@ -501,47 +543,27 @@ note: PDF beschreibt nur Positionen und Schriftgrößen. Dass „Einkaufsliste�
 
 ---
 
-<!-- .slide: style="font-size:0.65em" -->
-## Warum Obsidian + Claude?
-
-Ein Agent braucht eine **Arbeitsumgebung**. Ein Vault ist genau das:
-
-<split left="3" right="1" gap="2">
-
-- **ein normaler Ordner** mit Textdateien → Claude Code kann ihn lesen und bearbeiten, ohne Schnittstelle
-- **Markdown** → Mensch und KI lesen dieselbe Datei, ohne Umwandlung. LLMs lieben Markdown
-- **Links, Frontmatter, Ordner** → Struktur, an der sich die KI orientiert
-- **lokal und offen** → kein Anbieter-Lock-in, Claude ist austauschbar, die Notizen bleiben
-
-![[notizen/bilder/vault.png|220]]
-
-</split>
-
-note: Rückgriff auf „Chatbot oder Agent?“ und das Playbook: Claude Code braucht einen Ordner, in dem es arbeiten kann. Obsidian liefert diesen Ordner, Claude die Arbeit darin.
-
----
-<grid drag="100 14" drop="0 8">
-## Was das bringt
+<grid drag="100 14" drop="0 8" style="font-size:0.7em">
+## Jeder Chat fängt bei null an
 </grid>
 
-<grid drag="90 72" drop="5 24" style="font-size:0.55em">
+<grid drag="58 66" drop="5 22" style="font-size:0.55em" align="left">
 
-**Der Engpass ist nicht das Lesen, sondern die Fleißarbeit danach** (Tom Liu)
+**Das Problem:** Claude kennt euch nicht. Jeder neue Chat startet leer, also kommen allgemeine Antworten.
 
-| Schritt (Karpathy) | Wer macht's? |
-|---|---|
-| Material sammeln (Web Clipper) | du |
-| Zusammenfassen, verlinken, einsortieren | Claude |
-| Fragen ans eigene Wissen | du fragst, Claude sucht im Vault |
-| Antwort als neue Notiz ablegen | Claude, du prüfst |
+**Die Lösung:** ein Ordner mit eurem Wissen, ein **Vault**. Claude liest darin **und schreibt hinein**.
 
-Heute im Vault: *„Wann mache ich mit Frau Sarnowski den Kickoff?“* – die Antwort steht in **keiner** Notiz allein.
-
-<small>Quellen: Beiträge von Andrej Karpathy und Tom Liu, im Vault unter `Clippings/`</small>
+- **Markdown** → Mensch und KI lesen dieselbe Datei
+- **lokal und offen** → euer Wissen gehört euch, nicht einem Anbieter
+- **wächst mit** → jede Notiz macht die nächste Antwort besser
 
 </grid>
 
-note: Lotos-Beispiel = Kapitel 5, Teil 1, Übung 1. Ohne Vault: generische Antwort. Mit Vault: konkreter Termin + Begründung.
+<grid drag="30 50" drop="66 30">
+![[notizen/bilder/vault.png|260]]
+</grid>
+
+note: Gleich im Vault der Beweis: „Wann mache ich mit Frau Sarnowski den Kickoff?“ Die Antwort steht in keiner Notiz allein. Rückgriff auf „Chatbot oder Agent?“: Claude Code braucht einen Ordner, in dem es arbeiten kann. Obsidian liefert den Ordner. Hintergrund für Nachfragen: Karpathy-Kreislauf (sammeln, verdichten, fragen, zurücklegen) und Tom Liu („der Engpass ist die Fleißarbeit nach dem Lesen“), beide in Clippings/ und Kapitel 5, Teil 3.
 
 ---
 
@@ -610,7 +632,7 @@ Obsidian und Claudian sind dort schon eingerichtet. Direkt weiter zum Rundgang.
 
 ⏱ 20 Minuten, danach Rundgang
 
-note: Workshop-Key-Nutzerinnen: in B7 „Mit Workshop-Key“ aufklappen (Claudian-Einstellungen → Providers → Claude Code → Environment → Custom variables). Die Zeile am Ende des Tages wieder löschen, der Key liegt sonst im Vault. A1 ist schon erledigt: Der Vault ist der Ordner vom Vormittag, inklusive ZIP-Dateien und aufgeräumtem Chaos-Ordner.
+note: Workshop-Key-Nutzerinnen unter Windows: Key ist seit B6 dauerhaft gesetzt, Obsidian nur einmal neu starten. Mac: in B7 „Mit Workshop-Key“ aufklappen, Custom variables in Claudian. A1 ist schon erledigt: Der Vault ist der Ordner vom Vormittag, inklusive ZIP-Dateien und aufgeräumtem Chaos-Ordner.
 
 ---
 
@@ -621,12 +643,11 @@ note: Workshop-Key-Nutzerinnen: in B7 „Mit Workshop-Key“ aufklappen (Claudia
 2. `notizen/Agentische KI` öffnen, einen Link anklicken
 3. **Graph-Ansicht**: Strg + G (Mac: Cmd + G)
 4. **Rückverweise** in der rechten Seitenleiste: Wer verlinkt auf diese Notiz?
-5. Oben in der Notiz stehen **Eigenschaften**, z. B. `type: Konzept`. Das nennt sich **Frontmatter**: Steckbrief-Daten für die Notiz
-6. Claudian öffnen (Symbol in der linken Leiste) und fragen: „Was steht in diesem Vault?“
+5. Claudian öffnen (Symbol in der linken Leiste) und fragen: „Was steht in diesem Vault?“
 
 ⏱ 10 Minuten
 
-note: Live am Beamer vormachen, alle machen mit. Bei 5 prüfen, ob der Schalter auf Safe steht. Ab hier Block 11: Kapitel 5, Teil 1.
+note: Live am Beamer vormachen, alle machen mit. Bei 5 prüfen, ob der Schalter auf Safe steht. Frontmatter nur bei Nachfrage: [[Frontmatter]]. Ab hier Block 11: Kapitel 5, Teil 1.
 ---
 
 <!-- .slide: style="font-size:0.75em" -->
@@ -637,14 +658,30 @@ Nennt die Antwort einen Zeitraum **und** begründet ihn? Die Antwort steht in ke
 
 **2.** Dieselbe Frage an Claudian **und** an claude.ai im Browser: *„Was weißt du über das Kundenprojekt Lotos?“*
 
-**Schneller fertig?** Notiz mit eurem Eindruck vom Workshop anlegen und Claudian danach fragen.
-
 ⏱ 15 Minuten
 
 note: Details: 05-ki-second-brain/1-plugin-setup-und-chat.md. Übung 1 braucht Kundenprojekt-Lotos.md und Arbeitspräferenzen.md (keine Termine vor 10 Uhr, freitags keine Workshops). Übung 3: claude.ai kennt Lotos nicht, das Projekt ist erfunden. Bonus = Übung 2 „Live-Wachstum“: Das Gedächtnis wächst ohne Training mit.
 
 ---
 
+<!-- .slide: style="font-size:0.7em" -->
+## Euer Second Brain fängt an
+
+In Claudian nacheinander:
+
+1. *„Stell mir drei kurze Fragen zu mir und meiner Arbeit. Leg aus meinen Antworten die Notiz Über mich.md an.“*
+2. *„Schreib mir mit Hilfe von Über mich.md eine kurze Einladung an Kolleginnen zu einem Lebkuchen-Nachmittag.“*
+3. Stört euch etwas? *„Ich mag keine Ausrufezeichen. Merk dir das in Über mich.md.“* Dann `Über mich.md` öffnen und Prompt 2 wiederholen.
+
+<small>Nur, was ihr teilen wollt. Mehr dazu: `05-ki-second-brain/4-dein-eigenes-wissen.md`</small>
+
+⏱ 15 Minuten
+
+note: Die Pointe: Claude hat die Regel selbst eingetragen, und beim zweiten Mal hält es sich daran. Genauso funktioniert CLAUDE.md im Hauptordner: Claude liest sie bei jedem Start. Kurz öffnen und zeigen. Weg 2 (Browser): Über mich.md wird am 19.12. mit dem Server gelöscht. Kürzen: nur Prompt 1 und 3.
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
 <!-- .slide: style="font-size:0.7em" -->
 ## Aus roh wird Wissen
 
@@ -682,10 +719,11 @@ note: Rückgriff auf die Ziele-Folie vom Morgen. Kurz fragen: Was davon war am �
 - **Alles zum Nachlesen** liegt in eurem Workshop-Ordner: Kapitel 1–5, dazu Bonus-Kapitel zu Sync, Vorlagen und Automatisierung, Git
 - **Claude Academy:** academy.claude.com, kostenlos, z. B. *Claude Code 101*
 - **Wieder entfernen?** Anleitung in [[Claude wieder entfernen]]
+- **Drei Gewohnheiten:** klein anfangen (fünf Notizen reichen), „Merk dir das“ sagen, `CLAUDE.md` ab und zu nachschärfen lassen
 
-**Mit Workshop-Key gearbeitet?** Bitte jetzt löschen: Einstellungen → Claudian → Providers → Claude Code → Environment → Custom variables → Zeile `ANTHROPIC_API_KEY` entfernen
+**Mit Workshop-Key gearbeitet?** Bitte jetzt entfernen: [[Claude wieder entfernen]], Abschnitt „Workshop-Key entfernen“
 
-note: Workshop-Keys werden am 19.12. ohnehin gesperrt. Das Terminal-Fenster vergisst den Key beim Schließen von selbst.
+note: Workshop-Keys werden am 19.12. ohnehin gesperrt, ein liegen gebliebener Key ist danach wertlos.
 
 ---
 
@@ -712,6 +750,7 @@ note: Bei 10–12 Personen etwa 5 Minuten. Danach offenes Ende.
 - IEEE Spectrum: [Vibe Coding](https://spectrum.ieee.org/vibe-coding) · The New Stack: [Karpathy](https://thenewstack.io/vibe-coding-is-passe-karpathy-has-a-new-name-for-the-future-of-software/)
 - TechCrunch: [MCP](https://techcrunch.com/2024/11/25/anthropic-proposes-a-way-to-connect-data-to-ai-chatbots/?guccounter=1) · WebProNews: [Claude Code](https://www.webpronews.com/anthropics-claude-now-writes-and-runs-code-on-its-own-what-the-new-claude-code-tool-means-for-software-development/)
 - Wikipedia: [MCP](https://en.wikipedia.org/wiki/Model_Context_Protocol) · [Vibe coding](https://www.wikiwand.com/en/articles/Vibe_coding)
+- YouTube: [Obsidian + Claude Code: So baust du dein zweites Gehirn](https://www.youtube.com/watch?v=NVUCQ-pzBn4)
 
 ---
 

@@ -15,6 +15,24 @@ Im Terminal `claude` starten, dann eintippen:
 ```
 Danach mit `/exit` beenden.
 
+## 1b. Workshop-Key entfernen
+
+Hast du im Workshop einen Key bekommen und dauerhaft gesetzt (Kurs, Schritt B6), lösch ihn wieder. Er wird am 19.12. ohnehin gesperrt, sauberer ist es trotzdem.
+
+**Windows PowerShell:**
+```
+[Environment]::SetEnvironmentVariable("ANTHROPIC_API_KEY", $null, "User")
+```
+
+**Windows cmd:**
+```
+reg delete HKCU\Environment /v ANTHROPIC_API_KEY /f
+```
+
+**macOS:** `sed -i '' '/ANTHROPIC_API_KEY/d' ~/.zshrc` · **Linux:** `sed -i '/ANTHROPIC_API_KEY/d' ~/.bashrc`
+
+Auf Mac/Linux steht der Key außerdem in Claudian: **Einstellungen → Claudian → Providers → Claude Code → Environment → Custom variables**, Zeile löschen.
+
 ## 2. Claudian aus Obsidian entfernen
 
 1. **Einstellungen** → **Externe Erweiterungen** → bei **Claudian** auf **Deinstallieren**
