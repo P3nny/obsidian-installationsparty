@@ -101,7 +101,7 @@ const STEPS = [
     ${hint("Teil A geschafft!", "<p>Weiter geht es mit Teil B – Claude in Obsidian. Pause nötig? Seite einfach schließen, dein Fortschritt bleibt gespeichert.</p>")}` },
 
   { id: "B0", part: "Teil B · Claude", title: "Ohne Claude-Zugang mitmachen", show: () => !hasAccess(), body: () => `
-    <p>Für Claude in Obsidian braucht es ein Pro/Max-Abo oder einen API-Key. Ohne geht es trotzdem:</p>
+    <p>Für Claude Code (und später Claude in Obsidian) braucht es ein Pro/Max-Abo oder einen API-Key. Das kostenlose claude.ai-Konto reicht nicht. Ohne geht es trotzdem:</p>
     <ul>
       <li><b>Obsidian im Browser:</b> Im Workshop Bescheid sagen – du bekommst Adresse und Zugangsdaten für eine fertig eingerichtete Umgebung (wenige Plätze).</li>
       <li><b>API-Key für den Tag:</b> In Ausnahmefällen gibt dir die Organisatorin einen Workshop-Key. Dann installierst du jetzt ganz normal weiter.</li>
@@ -120,11 +120,13 @@ const STEPS = [
       <button class="choice" type="button" data-set="shell" data-val="cmd" aria-pressed="${p().shell === "cmd"}"><b>cmd</b><pre>C:\\Users\\Anna&gt;</pre></button>
     </div>
     <p><small>Mit <code>PS</code> vorne = PowerShell, ohne = cmd. Davon hängt ab, welchen Befehl du gleich kopierst.</small></p>
+    ${hint("Tipp: Fenster nebeneinander", `<p>${win() ? "Terminal anklicken, dann <b>Windows-Taste + Pfeil links</b>. Diese Anleitung anklicken, <b>Windows-Taste + Pfeil rechts</b>." : p().os === "mac" ? "Maus auf den <b>grünen Punkt</b> oben links im Terminal-Fenster → <b>Fenster links anordnen</b>. Die Anleitung kommt nach rechts." : "Terminal anklicken, dann <b>Super-Taste + Pfeil links</b>, die Anleitung mit <b>Super-Taste + Pfeil rechts</b>."} So siehst du Anleitung und Terminal gleichzeitig.</p>`)}
     ${adminHint("<p>Blockt die IT jedes Terminal? Dann gibt es den Notausgang <a href=\"https://claude.com/download\" target=\"_blank\" rel=\"noopener\">Claude Desktop App</a> (nur mit Pro/Max, läuft außerhalb von Obsidian) – oder Obsidian im Browser. Sag im Workshop Bescheid.</p>")}`
     : `<p>${p().os === "mac" ? "<b>Cmd + Leertaste</b>, <code>Terminal</code> eintippen, Enter." : "<b>Strg + Alt + T</b> oder im Anwendungsmenü nach <i>Terminal</i> suchen."}</p>
-    <p>Ein Fenster mit blinkendem Cursor – mehr braucht es nicht. Lass es offen.</p>` },
+    <p>Ein Fenster mit blinkendem Cursor – mehr braucht es nicht. Lass es offen.</p>
+    ${hint("Tipp: Fenster nebeneinander", `<p>${win() ? "Terminal anklicken, dann <b>Windows-Taste + Pfeil links</b>. Diese Anleitung anklicken, <b>Windows-Taste + Pfeil rechts</b>." : p().os === "mac" ? "Maus auf den <b>grünen Punkt</b> oben links im Terminal-Fenster → <b>Fenster links anordnen</b>. Die Anleitung kommt nach rechts." : "Terminal anklicken, dann <b>Super-Taste + Pfeil links</b>, die Anleitung mit <b>Super-Taste + Pfeil rechts</b>."} So siehst du Anleitung und Terminal gleichzeitig.</p>`)}` },
   { id: "B5", part: "Teil B · Claude", title: "Claude Code installieren", body: () => `
-    <p>Das Programm, über das Claudian später mit Claude spricht. Kopiere diesen Befehl in dein <b>${shellName()}</b> und drücke Enter:</p>
+    <p>Das Programm, mit dem Claude auf deinem Rechner arbeitet: erst direkt im Terminal, später über Claudian auch in Obsidian. Kopiere diesen Befehl in dein <b>${shellName()}</b> und drücke Enter:</p>
     ${code(CMD.install[variant()])}
     <p>Warten, bis der Installer fertig ist. Kein Adminrecht nötig.</p>
     <h3>Fehlermeldung?</h3>
@@ -168,13 +170,19 @@ const STEPS = [
       <ol>
         <li><a href="https://console.anthropic.com" target="_blank" rel="noopener">console.anthropic.com</a> öffnen, registrieren.</li>
         <li>Unter <b>Billing</b> Zahlungsmethode hinterlegen, Guthaben aufladen (5 $ reichen).</li>
-        <li>Unter <b>API Keys</b> → <b>Create Key</b>, Key <b>sofort kopieren</b> (beginnt mit <code>sk-ant-api03-</code>).</li>
-        <li>Im Terminal starten und den Key einfügen, wenn danach gefragt wird:</li>
-      </ol>${code("claude")}`;
+        <li>Im Terminal starten:</li>
+      </ol>${code("claude")}
+      <p>Bei der Anmeldung <b>Anthropic Console account</b> wählen und im Browser bestätigen. Den Key legt Claude dabei selbst an.</p>`;
+    const keyCmd = { ps: '$env:ANTHROPIC_API_KEY = "HIER-DEN-KEY-EINFÜGEN"', cmd: "set ANTHROPIC_API_KEY=HIER-DEN-KEY-EINFÜGEN", unix: 'export ANTHROPIC_API_KEY="HIER-DEN-KEY-EINFÜGEN"' }[variant()];
+    const workshopKey = `
+      <p>Du bekommst den Key per privater Nachricht. Im selben Terminal-Fenster nacheinander (Key statt Platzhalter einsetzen):</p>
+      ${code(keyCmd)}${code("claude")}
+      <p>Claude fragt, ob es den gefundenen Key benutzen soll: <b>Yes</b>.</p>
+      <p><small>Der Key gilt nur in diesem Fenster. Neues Fenster? Beide Befehle wiederholen. Den Key nirgends speichern oder weitergeben.</small></p>`;
     if (p().ki === "abo") return abo;
     if (p().ki === "api") return api;
-    return `<p>Ohne eigenen Zugang bleibt dieser Schritt offen, bis du im Workshop einen Key bekommst. Dann im Terminal <code>claude</code> eintippen und den Key einfügen.</p>
-      ${fold("Doch ein Pro/Max-Abo?", abo)}${fold("Eigenen API-Key anlegen", api)}`; } },
+    return `<p>Ohne eigenen Zugang bleibt dieser Schritt offen, bis du im Workshop einen Key bekommst.</p>
+      ${fold("Workshop-Key bekommen", workshopKey)}${fold("Doch ein Pro/Max-Abo?", abo)}${fold("Eigenen API-Key anlegen", api)}`; } },
   { id: "B7", part: "Teil B · Claude", title: "Claudian in Obsidian installieren", body: () => `
     <ol>
       <li>In Obsidian: <b>Einstellungen</b> (Zahnrad unten links) → <b>Externe Erweiterungen</b>.</li>

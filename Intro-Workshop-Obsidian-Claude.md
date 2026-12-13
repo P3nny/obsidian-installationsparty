@@ -248,6 +248,20 @@ note: Blöcke 6–8 nach der Mittagspause: agentische KI, Sicherheit, Claude CLI
 
 ---
 
+<!-- .slide: style="font-size:0.75em" -->
+## Chatbot oder Agent?
+
+**Heute Vormittag: Chatbot.** Claude schreibt das Skript. Ihr kopiert, speichert, startet und tragt Fehler zurück. Ihr seid Claudes Hände.
+
+**Gleich: Agent.** Claude Code schaut selbst in eure Ordner, schreibt das Skript, startet es, liest die Fehlermeldung und verbessert, bis es läuft.
+
+Wie ein Koch, der bisher nur Rezepte vorgelesen hat und jetzt selbst in der Küche steht.
+
+note: Anknüpfen an die Strichlisten vor der Pause. Hintergrund-Folien (Vorgeschichte, Lösungsheft, MCP, Vibe Coding, Beispiel Webseite) sind ausgeblendet (data-visibility="hidden"), für den Online-Workshop wieder einblendbar. Definition für Nachfragen: [[Agentische KI]].
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
 ## Warum fühlt sich KI seit 2025 anders an?
 
 **2022–2024: Chatbot** – Text rein, Text raus.
@@ -258,6 +272,7 @@ Der Koch **steht in der Küche** und benutzt Werkzeuge.
 
 ---
 
+<!-- .slide: data-visibility="hidden" -->
 ## Beispiel Webseite
 - 2022: KI kann aus Stichworten Texte erzeugen
 - 2023: KI kann (mit viel Aufwand und Glück) Bilder, Audio oder Mini-Videos erzeugen
@@ -267,6 +282,7 @@ Der Koch **steht in der Küche** und benutzt Werkzeuge.
 
 ---
 
+<!-- .slide: data-visibility="hidden" -->
 ## Vorgeschichte: Die Zutaten gab es schon
 
 - **2021–2022:** KI-Assistenten vervollständigen Code
@@ -277,6 +293,7 @@ Der Koch **steht in der Küche** und benutzt Werkzeuge.
 
 ---
 
+<!-- .slide: data-visibility="hidden" -->
 ## Veränderung 1: Ein Agent im Terminal
 
 **Feb 2025: Claude Code** – von Anthropic als „erstes agentisches Coding-Werkzeug" vorgestellt. Es kann:
@@ -292,6 +309,7 @@ Aufbau eines Agenten laut Anthropic: eine **Denk-Schleife** („was tue ich als 
 
 ---
 
+<!-- .slide: data-visibility="hidden" -->
 ## Veränderung 2: Üben mit „Lösungsheft"
 
 - **Jan 2025:** DeepSeek-R1 zeigt: Denkfähigkeit kann allein durch **Belohnung für richtige Ergebnisse** entstehen
@@ -304,6 +322,7 @@ Aufbau eines Agenten laut Anthropic: eine **Denk-Schleife** („was tue ich als 
 
 ---
 
+<!-- .slide: data-visibility="hidden" -->
 ## Veränderung 3: Standard-Steckdosen (MCP)
 
 - **Nov 2024:** Anthropic veröffentlicht das *Model Context Protocol* als offenen Standard
@@ -315,6 +334,7 @@ Aufbau eines Agenten laut Anthropic: eine **Denk-Schleife** („was tue ich als 
 
 ---
 
+<!-- .slide: data-visibility="hidden" -->
 ## Im Alltag: „Vibe Coding"
 
 - **2. Feb 2025:** Andrej Karpathy (Mitgründer von OpenAI) prägt den Begriff: sich auf die Vibes einlassen und vergessen, dass der Code existiert
@@ -325,6 +345,7 @@ Aufbau eines Agenten laut Anthropic: eine **Denk-Schleife** („was tue ich als 
 
 ---
 
+<!-- .slide: style="font-size:0.75em" -->
 ## ⚠️ Realitätscheck
 
 - **METR-Studie (Jul 2025):** Erfahrene Entwickler brauchten mit KI **19 % länger**, glaubten aber, sie seien **20 % schneller** (Werkzeuge vom Frühjahr 2025)
@@ -337,23 +358,39 @@ Aufbau eines Agenten laut Anthropic: eine **Denk-Schleife** („was tue ich als 
 
 ---
 
-## Sicherheitsnetz: Was Claude Code darf
+## Erlauben oder nicht?
 
-Claude Code läuft **auf deinem Rechner, mit deinen Rechten**. Es kann Dateien lesen, ändern, löschen und Befehle ausführen.
+Claude Code fragt, bevor es einen Befehl ausführt. Was antwortet ihr?
 
-Darum gilt:
+1. `ls`
+2. `Compress-Archive 2026-01 2026-01.zip`
+3. `rm -rf *`
 
-- **Nur im Vault-Ordner starten** – nie im ganzen Benutzerordner. Die Frage „Trust this folder?“ nur dort mit Ja beantworten
-- **Rückfragen lesen**, nicht wegklicken. Im Zweifel **Nein**
-- **„Don't ask again“ vermeiden**, solange du nicht weißt, was der Befehl tut
-- **Esc** bricht eine laufende Aktion ab
+<small>Mehr Beispiele für Wartezeiten: `kommandozeile-interaktiv.html`, Abschnitt 6 „Befehle einschätzen“</small>
 
-→ Häufige Sorgen (Hacker, Löschen, USA): [[Claude Code Sicherheit]]
-
-note: Bezug Realitätscheck: Replit-Agent hat trotz Anweisung eine Datenbank gelöscht. Rückfragen sind die Bremse.
+note: Per Handzeichen abstimmen. (1) liest nur, ja. (2) legt eine ZIP-Datei im Übungsordner an, ja, genau das wollen wir nachher. (3) löscht alles im aktuellen Ordner ohne Rückfrage: Nein! Wer unsicher ist: Nein sagen und Claude fragen, was der Befehl tut.
 
 ---
 
+<!-- .slide: style="font-size:0.7em" -->
+## Sicherheitsnetz
+
+Claude Code läuft **auf eurem Rechner, mit euren Rechten**.
+
+- **Nur im Übungs- oder Vault-Ordner starten**, nie im ganzen Benutzerordner
+- **Rückfragen lesen.** Im Zweifel **Nein**, kein „Don't ask again“
+- **Esc** bricht eine laufende Aktion ab
+- **Installationsbefehl nur aus der Anleitung**, nie aus Foren oder Chats
+- **Keine Passwörter oder Kundendaten** in Ordner oder Chat
+
+Mehr Abschottung braucht es erst, wenn ihr nicht mehr hinschaut oder Fremdes auf Wertvolles trifft.
+
+<small>[[Claude Code Sicherheit]] · [[Claude Code Datenfluss]] · [[Claude wieder entfernen]]</small>
+
+note: Bezug Realitätscheck: Der Replit-Agent hat trotz Anweisung eine Datenbank gelöscht, Rückfragen sind die Bremse. Der letzte Satz ist die „lethal trifecta“ von Simon Willison: Zugriff auf Privates + fremde Inhalte + Weg nach draußen. Safe-Modus und Web-Clips kommen bei Claudian (Block 10). Firmenrechner: Kundendaten nur nach Rücksprache mit IT/Datenschutz.
+---
+
+<!-- .slide: data-visibility="hidden" -->
 ## Sicherheitsnetz: Bevor etwas schiefgeht
 
 - **Installationsbefehl nur aus der Anleitung kopieren** (offizielle Adresse claude.ai) – nie aus Foren oder Chats
@@ -368,43 +405,38 @@ note: Firmenrechner: Kundendaten nur nach Rücksprache mit IT/Datenschutz.
 
 ---
 
-## Heute
+<!-- .slide: style="font-size:0.62em" -->
+## Claude Code installieren
 
-**Ziel:** Du stellst Claude eine Frage an deinen Vault – und prüfst die Antwort.
+**Ziel:** Im Terminal `claude` eintippen, und Claude antwortet.
 
 <split even gap="3">
 
 <div>
 
-**Weg 1: Auf deinem Rechner**
+**Weg 1: Auf eurem Rechner**
 
-Anleitung: **[obsidian-installationsparty.netlify.app](https://obsidian-installationsparty.netlify.app)**
+Kurs: **obsidian-installationsparty.netlify.app**, Schritte **B4 bis B6**
 
-1. Installation Teil A: Obsidian + Vault
-2. Installation Teil B: Claude Code + Claudian (gleich auf **Safe**)
-3. Kapitel 5, Teil 1: Übung 1 und 3
+Braucht Claude Pro/Max oder einen Workshop-Key. Free reicht hier nicht.
 
 </div>
 
 <div>
 
-**Weg 2: Obsidian im Browser**
+**Weg 2: Fertige Umgebung im Browser**
 
-Kein Abo, Firmenrechner oder die Installation klemmt?
+Kein Abo, Firmenrechner oder die Installation klemmt? Sagt Bescheid, ihr bekommt Adresse und Zugangsdaten.
 
-1. Sag Bescheid – du bekommst Adresse und Zugangsdaten
-2. Direkt mit Kapitel 5, Teil 1 loslegen
-
-*Nur 2 Plätze*
+*5 Plätze*
 
 </div>
 
 </split>
 
-Wartezeit bei der Installation? Kapitel 4 nebenbei. Alles andere: zu Hause oder im Nachfolgetermin.
+⏱ 30 Minuten · Wartezeit? `kommandozeile-interaktiv.html`, Abschnitt 6
 
-note: Überleitung in den praktischen Teil. Weg 2 = Server-Instanzen u1/u2. Adressen und Befehl für die Zugangsdaten: ~/workshop-morgen-erinnerung.md. Zugangsdaten nur per privatem Chat. Jede Adresse nur eine Person.
-
+note: Weg 2 = Hetzner-Instanzen (Einrichtung offen, siehe Plan). Zugangsdaten nur per privater Nachricht, eine Person pro Instanz. Wer nach 15 Minuten noch hängt: auf Weg 2 wechseln statt warten. Teil A (Obsidian) und B7 (Claudian) kommen erst in Block 10, im Kurs einfach überspringen.
 ---
 
 # Obsidian: dein Wissensspeicher
