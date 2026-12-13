@@ -11,7 +11,7 @@ In den 12 Ordnern `2026-01` bis `2026-12` liegen Fotos. Ziel: Aus jedem Ordner w
 1. Auf claude.ai eintippen:
    > Schreib mir ein PowerShell-Skript (Mac: bash-Skript), das aus jedem Unterordner eine ZIP-Datei macht. Den Ordner will ich beim Start angeben. Vorhandene ZIP-Dateien soll es überspringen und am Ende sagen, wie viele neu sind.
 2. Skript als `zippen.ps1` (Mac: `zippen.sh`) hier im Ordner speichern. Windows-Editor: beim Speichern Dateityp „Alle Dateien“ wählen, sonst heißt die Datei `zippen.ps1.txt`.
-3. Im [[Terminal]] `cd ` tippen (mit Leerzeichen), diesen Ordner ins Fenster ziehen, Enter. Dann starten:
+3. Das [[Terminal]] in diesem Ordner öffnen: Ordner im Explorer/Finder öffnen → Rechtsklick → **In Terminal öffnen** (Mac: Rechtsklick auf den Ordner → Dienste → **Neues Terminal beim Ordner**). Dann starten:
    - Windows: `powershell -ExecutionPolicy Bypass -File .\zippen.ps1`
    - Mac: `bash zippen.sh`
 4. Fragt das Skript nach dem Ordner: `.` eingeben, das heißt „dieser Ordner“.
@@ -21,7 +21,7 @@ Mach eine Strichliste: Wie oft wechselst du zwischen den Fenstern? Nicht fertig 
 
 ## Runde 2: Mit Claude im Terminal
 
-ZIP-Dateien und Skript erst löschen. Dann im Terminal in diesem Ordner `claude` starten:
+ZIP-Dateien und Skript erst löschen. Dann im Terminal in diesem Ordner `claude` starten („Trust this folder?“ → Ja, nur hier):
 
 > Mach aus jedem Foto-Ordner hier eine ZIP-Datei und speichere das als wiederverwendbares Skript. Zeig mir erst den Plan.
 

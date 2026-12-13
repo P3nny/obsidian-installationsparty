@@ -12,7 +12,7 @@ installation-interaktiv/ Pflichtteil A+B als interaktiver HTML/CSS/JS-Kurs (Netl
 00-installation-bonus.md Optionale Teile: C=Kern-Plugins+Cron (vor Power-Usecase), D=Command-Line-Werkzeuge, E=Git — bewusst getrennt gehalten, damit Teilnehmerinnen, die nur A+B brauchen, nicht durch die Bonus-Schritte scrollen müssen
 01-claude-im-browser/       claude.ai (Free reicht): Steckbrief-Webseite, Excel-Tabelle; Beispiel „Patricia Ennenbach.html" (Speakerin-Seite)
 02-command-line/            kommandozeile-interaktiv.html (Workshop: Abschnitte 1–3), 1-command-line.md (Nachlesen, inkl. Mariechen-GIF als Extra), Cheatsheet, skript-uebung/ (12 Foto-Ordner + Aufgabe.md, Runde 1 Browser)
-03-claude-code/             Claude Code CLI: Sicherheit, Skript-Übung Runde 2 (Playbook folgt)
+03-claude-code/             Claude Code CLI: Sicherheit, Skript-Übung Runde 2, playbook-uebung/ (aufraeumen.md + Chaos-Ordner mit 12 Beispieldateien)
 04-obsidian/                Grundlagen, Markdown-Cheatsheet, Vaults & Graph-Ansicht
 05-ki-second-brain/         (5 Teile: Plugin-Setup&Chat, Wissen-reinholen/Web-Clipper, Verdichten&Wiederfinden, Eigenes-Wissen, OKF)
 bonus-sync/                 Sync auf mehreren Geräten

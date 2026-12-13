@@ -16,4 +16,18 @@ Dieselbe Aufgabe wie in Kapitel 2, diesmal mit Claude im Terminal: `02-command-l
 
 **Erwartung:** Kein Hin- und Herkopieren mehr. Claude sieht deine Ordner selbst, schreibt das Skript, führt es aus und prüft das Ergebnis.
 
+## Übung: Dein erstes Playbook
+
+Ein Skript ist ein Programm und macht jedes Mal genau dasselbe. Ein **Playbook** ist eine Arbeitsanweisung in normaler Sprache: Claude arbeitet sie ab und entscheidet im Rahmen deiner Regeln.
+
+Im Ordner `playbook-uebung` liegt das Playbook `aufraeumen.md` und ein unordentlicher Ordner `Chaos`. Starte dort `claude`:
+
+> Führe aufraeumen.md aus.
+
+**Erwartung:** Claude zeigt erst den Plan und wartet auf dein OK. Bei Zweifelsfällen fragt es nach, zum Beispiel ob ein Protokoll eher Dokument oder Notiz ist. Am Ende liegt in `Chaos` eine `bericht.md`, und die Datei, die Claude nicht zuordnen konnte, steht darin.
+
+Danach: Ändere eine Regel in `aufraeumen.md` (zum Beispiel „Sortiere Bilder zusätzlich nach Monat“) und führe das Playbook nochmal aus.
+
+Übrigens: Die Datei `CLAUDE.md` in deinem Vault ist auch ein Playbook. Claude liest sie bei jedem Start (Kapitel 5, Teil 3).
+
 **Weiter geht's:** Dieselbe Arbeitsweise, angewendet auf dein Wissen: Kapitel 4, [[1-obsidian-grundlagen|Obsidian Grundlagen]].

@@ -25,6 +25,7 @@ note: Browser auf 67%
 - kennt ihr die Command Line, die Kommandozentrale eures Rechners
 - arbeitet Claude direkt auf euren Rechnern – und ihr behaltet die Kontrolle
 - sortiert Claude euer Wissen in Obsidian
+- habt ihr die wunderbaren Frauen im Raum kennengelernt und neue Netzwerke geschmiedet
 
 note: .
 
@@ -214,11 +215,11 @@ note: Diese Folie nur kurz zeigen, dann weiter: Die nächste Folie bleibt währe
 
 ---
 
-<!-- .slide: style="font-size:0.75em" -->
+<!-- .slide: style="font-size:0.68em" -->
 ## Skript starten
 
 1. Skript als `zippen.ps1` (Mac: `zippen.sh`) in den Ordner `skript-uebung` legen
-2. Terminal öffnen, `cd ` tippen (mit Leerzeichen), den Ordner `skript-uebung` ins Fenster ziehen, Enter
+2. Terminal im Ordner `skript-uebung` öffnen: Ordner im Explorer/Finder öffnen → Rechtsklick → **In Terminal öffnen** (Mac: Rechtsklick auf den Ordner → Dienste → **Neues Terminal beim Ordner**)
 3. Windows: `powershell -ExecutionPolicy Bypass -File .\zippen.ps1`<br>Mac: `bash zippen.sh`
 4. Fehler? Meldung zurück an Claude, und wieder von vorn
 
@@ -226,7 +227,7 @@ Macht eine Strichliste: Wie oft wechselt ihr das Fenster?
 
 ⏱ 12 Minuten
 
-note: Nicht alle werden fertig, das ist gewollt: Es geht um das Hin und Her. Stolpersteine: (1) Claude bietet das Skript als Download an, dann landet es in „Downloads“ und muss verschoben werden. (2) Windows-Editor speichert als zippen.ps1.txt: beim Speichern Dateityp „Alle Dateien“ wählen. (3) Fragt das Skript nach dem Ordner: einen Punkt eingeben, der heißt „dieser Ordner“. (4) Kaputte Umlaute in der Ausgabe sind harmlos (PowerShell 5 liest die Datei als ANSI). (5) Blockt die IT die Ausführung: Skriptinhalt direkt ins PowerShell-Fenster einfügen.
+note: Windows 10 hat kein „In Terminal öffnen“: dort Umschalt + Rechtsklick in den Ordner → „PowerShell-Fenster hier öffnen“. Nicht alle werden fertig, das ist gewollt: Es geht um das Hin und Her. Stolpersteine: (1) Claude bietet das Skript als Download an, dann landet es in „Downloads“ und muss verschoben werden. (2) Windows-Editor speichert als zippen.ps1.txt: beim Speichern Dateityp „Alle Dateien“ wählen. (3) Fragt das Skript nach dem Ordner: einen Punkt eingeben, der heißt „dieser Ordner“. (4) Kaputte Umlaute in der Ausgabe sind harmlos (PowerShell 5 liest die Datei als ANSI). (5) Blockt die IT die Ausführung: Skriptinhalt direkt ins PowerShell-Fenster einfügen.
 
 ---
 
@@ -437,6 +438,42 @@ Kein Abo, Firmenrechner oder die Installation klemmt? Sagt Bescheid, ihr bekommt
 ⏱ 30 Minuten · Wartezeit? `kommandozeile-interaktiv.html`, Abschnitt 6
 
 note: Weg 2 = Hetzner-Instanzen (Einrichtung offen, siehe Plan). Zugangsdaten nur per privater Nachricht, eine Person pro Instanz. Wer nach 15 Minuten noch hängt: auf Weg 2 wechseln statt warten. Teil A (Obsidian) und B7 (Claudian) kommen erst in Block 10, im Kurs einfach überspringen.
+---
+
+<!-- .slide: style="font-size:0.7em" -->
+## Runde 2: Claude macht's selbst
+
+1. Reste aus Runde 1 im Ordner `skript-uebung` löschen (ZIPs, Skript)
+2. Terminal im Ordner `skript-uebung` öffnen (Rechtsklick → In Terminal öffnen)
+3. `claude` eintippen. „Trust this folder?“ → **Ja**, nur hier
+4. Eintippen:
+
+> Mach aus jedem Foto-Ordner hier eine ZIP-Datei und speichere das als wiederverwendbares Skript. Zeig mir erst den Plan.
+
+5. Rückfragen lesen, wie bei „Erlauben oder nicht?“
+6. Eine ZIP-Datei löschen: „Lass das Skript nochmal laufen.“
+
+Strichliste: Wie oft wechselt ihr diesmal das Fenster? ⏱ 12 Minuten
+
+note: Erwartung zu 6: Nur die fehlende ZIP-Datei wird neu erstellt. Mac/Windows müssen nicht mehr gesagt werden, Claude sieht das System selbst. Wer in Runde 1 nicht fertig wurde, hat nichts zu löschen.
+
+---
+
+<!-- .slide: style="font-size:0.7em" -->
+## Euer erstes Playbook
+
+**Skript:** ein Programm. Macht jedes Mal genau dasselbe.<br>
+**Playbook:** eine Arbeitsanweisung in normaler Sprache. Claude arbeitet sie ab und entscheidet im Rahmen eurer Regeln.
+
+1. `/exit`, dann das Terminal im Ordner `03-claude-code/playbook-uebung` öffnen (Rechtsklick → In Terminal öffnen)
+2. `aufraeumen.md` ansehen (Rechtsklick → Öffnen mit → Editor): Regeln und Schritte
+3. `claude` starten: „Führe aufraeumen.md aus.“
+4. Plan prüfen, OK geben, `Chaos/bericht.md` lesen
+5. Eine Regel ändern, z. B. „Sortiere Bilder zusätzlich nach Monat“, und nochmal ausführen
+
+⏱ 10 Minuten
+
+note: Im Test hat Claude selbst nachgefragt, ob das Protokoll zu Dokumente oder Notizen gehört: genau der Unterschied zum Skript. backup_alt.xyz bleibt liegen und steht im Bericht. Brücke zu Obsidian: Die Datei CLAUDE.md im Vault ist ein Playbook, das Claude bei jedem Start liest (Kapitel 5, Teil 3).
 ---
 
 # Obsidian: dein Wissensspeicher
