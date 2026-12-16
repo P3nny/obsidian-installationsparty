@@ -56,16 +56,16 @@ note:
 - **10:00** Kennenlernen – mit KI
 - **10:45** Claude im Browser, Terminal
 - **ca. 11:50** Kurze Pause, Mittagessen bestellen
-- **12:00** Claude auf deinem Rechner, Obsidian installieren
+- **12:00** Claude auf dem Rechner, Obsidian
 - **ca. 12:45** Mittagspause
-- **13:30** Claude schreibt und startet das Skript selbst
+- **13:30** weiter Claude Code
 - **13:45** Obsidian: dein Wissensspeicher
 - **15:30** Fragen und Austausch
 
 <small>Kleine Pausen etwa jede Stunde</small>
 
 ---
-
+<!-- .slide: style="font-size:0.8em" -->
 ## Wie arbeiten wir?
 
 - Wertschätzend
@@ -221,13 +221,23 @@ note: Überleitung zur Skript-Übung: Genau so ein Programm bauen wir gleich.
 
 Um besser zu verstehen, wie Claude auf eurem Rechner arbeitet, lernen wir jetzt die **Command Line** / das Terminal kennen:
 
-1. **github.com/P3nny/obsidian-installationsparty** → grüner Button **Code** → **Download ZIP** → in **Downloads** speichern
-2. Entpacken: Windows Rechtsklick → **Alle extrahieren**, Mac Doppelklick
-3. `obsidian-installationsparty-main` öffnen. Windows: gibt es zweimal, **den inneren nehmen**
-4. `02-command-line` öffnen, `1-terminal-lernen.html` doppelklicken (öffnet sich im Browser)
+> **github.com/P3nny/obsidian-installationsparty** 
 
-**Richtig angekommen?** Im Ordner liegen `01-claude-im-browser`, `02-command-line` … Das ist euer Ordner für den ganzen Tag.<br>
+---
+<!-- .slide: style="font-size:0.65em" -->
+## Runterladen, speichern, entpacken
+- grüner Button **Code** → **Download ZIP** → in **Downloads** speichern
+- Entpacken: Windows Rechtsklick → **Alle extrahieren**, Mac Doppelklick
+ - `obsidian-installationsparty-main` öffnen. Windows: gibt es zweimal, **den inneren nehmen**
+ 
 **Steht in der Adresszeile „OneDrive“?** Ordner nach **Downloads** verschieben.
+
+---
+<!-- .slide: style="font-size:0.65em" -->
+### Terminal kennenlernen
+
+- `02-command-line` öffnen
+- `1-terminal-lernen.html` doppelklicken (öffnet sich im Browser)
 
 ⏱ 25 Minuten, bis Abschnitt 5 einschließlich · **Bonus:** Abschnitt 7 „Befehle einschätzen“
 
@@ -373,9 +383,7 @@ Das Terminal hat viel Macht, und Claude Code läuft darin **mit euren Rechten**.
 - **Installationsbefehle nur aus der Anleitung**, Vorsicht mit Foren oder Chats
 - **Keine Passwörter oder Kundendaten** in Ordner oder Chat
 
-Zu heikel? Am Ende des Workshops können wir Claude Code wieder **löschen**.
-
-<small>Wenn ihr das dauerhaft und viel nutzen wollt: Claude Code arbeitet sicherer in Virtuellen Maschinen (VM) oder auf externen Servern mit Sicherheitsnetz (Harness). Sprecht mit eurer IT.</small>
+Zu heikel? Am Ende des Workshops können wir Claude Code wieder **löschen**. Wenn ihr das dauerhaft und viel nutzen wollt: Claude Code arbeitet sicherer in Virtuellen Maschinen (VM) oder auf externen Servern mit Sicherheitsnetz (Harness). Sprecht mit eurer IT.
 
 ---
 <!-- .slide: style="font-size:0.68em" -->
@@ -396,17 +404,17 @@ Wer unsicher ist: Nein sagen und Claude fragen, was der Befehl tut.
 
 **Ziel:** Im Terminal `claude` eintippen, und Claude antwortet.
 
+---
+<!-- .slide: style="font-size:0.65em" -->
+
 > 00_obsidian-installationsparty/00_Installations-Anleitung/index.html
 
-| Euer Zugang | So geht's |
-|---|---|
-| **Pro/Max-Abo** | installieren und anmelden |
-| **Workshop-Key** von mir, per E-Mail | installieren, Key in Schritt B6 hinterlegen |
+| Euer Zugang                                                 | So geht's                                                                   |
+| ----------------------------------------------------------- | --------------------------------------------------------------------------- |
+| **Pro/Max-Abo**                                             | installieren und anmelden                                                   |
+| **Workshop-Key** von mir, per E-Mail                        | installieren, Key hinterlegen                                               |
 | **Umgebung im Browser** (5 Plätze), z. B. für Firmenrechner | Bescheid sagen, nichts installieren. Runde 2 macht ihr dort in **Claudian** |
-
-Das kostenlose claude.ai-Konto reicht hier leider nicht.
-
-**Claude antwortet?** Gleich weiter mit Schritt **A2: Obsidian installieren**. Nur installieren, geöffnet wird es am Nachmittag.
+**Claude antwortet?** Gleich weiter mit **Obsidian installieren**
 
 ⏱ 35 Minuten
 
@@ -536,19 +544,13 @@ note: PDF beschreibt nur Positionen und Schriftgrößen. Dass „Einkaufsliste�
 
 </grid>
 
-<grid drag="30 50" drop="66 30">
-![[Beispiel-Wissensnetz/bilder/vault.png|260]]
-</grid>
-
 note: Gleich im Vault der Beweis: „Wann mache ich mit Frau Sarnowski den Kickoff?“ Die Antwort steht in keiner Notiz allein. Rückgriff auf „Chatbot oder Agent?“: Claude Code braucht einen Ordner, in dem es arbeiten kann. Obsidian liefert den Ordner. Hintergrund für Nachfragen: Karpathy-Kreislauf (sammeln, verdichten, fragen, zurücklegen) und Tom Liu („der Engpass ist die Fleißarbeit nach dem Lesen“), beide in Clippings/ und Kapitel 5, Teil 3.
 
 ---
 
-## Wie spielt das zusammen?
+### Wie spielt das zusammen?
 
 ![[Beispiel-Wissensnetz/bilder/claude-zusammenspiel.svg|900]]
-
-Überall dasselbe Modell. Der Unterschied: **Wo darf Claude arbeiten?**
 
 note: claude.ai = im Browser, Free reicht. Claude Code = im Terminal, arbeitet in einem Ordner. Claudian = Plugin in Obsidian, arbeitet im ganzen Vault und nutzt im Hintergrund Claude Code, darum installieren wir beides. Claudian ist ein Community-Plugin, kein offizielles Anthropic-Produkt, Oberfläche auf Englisch. Zwei Modi: Safe (fragt vor jeder Änderung, wie mittags Claude Code) und YOLO (macht einfach). Schalter unten rechts im Chat, gleich nach der Installation auf Safe stellen.
 
@@ -567,7 +569,7 @@ note: claude.ai = im Browser, Free reicht. Claude Code = im Terminal, arbeitet i
  
 > **00_obsidian-installationsparty/00_Installations-Anleitung/index.html**
 
-1. **Obsidian** ist seit dem Vormittag installiert. Noch nicht? Jetzt Schritt A2
+1. **Obsidian** ist installiert
 2. Workshop-Ordner vom Vormittag als Vault öffnen
 3. **Claudian installieren** und auf **Safe** stellen
 
@@ -642,7 +644,8 @@ note: Die Pointe: Claude hat die Regel selbst eingetragen, und beim zweiten Mal 
 Genauso funktioniert die CLAUDE.md im Hauptordner: Claude liest sie bei jedem Start. <br>
 <small>Mehr dazu: `05-ki-second-brain/4-dein-eigenes-wissen.md`</small>
 ---
-## Von der Inbox zur sortierten Notiz
+<!-- .slide: style="font-size:0.68em" -->
+### Von der Inbox zur sortierten Notiz
 
 ![[Beispiel-Wissensnetz/bilder/inbox-workflow.svg|900]]
 <small>https://www.youtube.com/watch?v=NVUCQ-pzBn4</small>
@@ -651,8 +654,8 @@ note: Ihr werft alles ungeordnet in die Inbox, Claude schlägt vor, wohin es geh
 
 ---
 
-<!-- .slide: style="font-size:0.7em" -->
-## Übung: Claude sortiert eure Inbox
+<!-- .slide: style="font-size:0.65em" -->
+#### Übung: Claude sortiert eure Inbox
 
 Ordner `05-ki-second-brain/inbox-uebung`: sechs rohe Notizen und ein **Playbook**, eine Arbeitsanweisung in normaler Sprache.
 
@@ -691,10 +694,11 @@ note: Rückgriff auf die Ziele-Folie vom Morgen. Kurz fragen: Was davon war am �
 
 - **Alles zum Nachlesen** liegt in eurem Workshop-Ordner: Kapitel 1–5, dazu Bonus-Kapitel zu Sync, Vorlagen und Automatisierung, Git
 - **Claude Academy:** academy.claude.com, kostenlos, z. B. *Claude Code 101*
-- **Wieder entfernen?** Anleitung in [[Claude wieder entfernen]]
 - **Drei Gewohnheiten:** klein anfangen (fünf Notizen reichen), „Merk dir das“ sagen, `CLAUDE.md` ab und zu nachschärfen lassen
 
-**Mit Workshop-Key gearbeitet?** Bitte jetzt entfernen: [[Claude wieder entfernen]], Abschnitt „Workshop-Key entfernen“
+Rückbau: 
+- **Mit Workshop-Key gearbeitet?** Bitte melden, entfernen
+- **Claude löschen?** Melden, Anleitung in [[Claude wieder entfernen]]
 
 note: Workshop-Keys werden am 19.12. ohnehin gesperrt, ein liegen gebliebener Key ist danach wertlos.
 
