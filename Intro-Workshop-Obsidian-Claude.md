@@ -54,7 +54,7 @@ note:
 ## Unser Tag
 
 - **10:00** Kennenlernen – mit KI
-- **10:50** Claude im Browser, Terminal
+- **10:45** Claude im Browser, Terminal
 - **ca. 12:00** Kurze Pause, Mittagessen bestellen
 - **12:05** Claude auf deinem Rechner
 - **ca. 12:45** Mittagspause
@@ -207,6 +207,10 @@ Daraus folgt:
 - **Immer gleiches Ergebnis nötig?** Lasst Claude ein Programm schreiben. Ein Programm macht bei jedem Lauf genau dasselbe.
 
 note: Überleitung zur Skript-Übung: Genau so ein Programm bauen wir gleich.
+
+---
+
+## 5 Minuten Pause
 
 ---
 
