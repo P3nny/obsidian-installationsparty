@@ -26,6 +26,8 @@ note: Browser auf 67%
 - arbeitet Claude direkt auf euren Rechnern – und ihr behaltet die Kontrolle
 - sortiert Claude euer Wissen in Obsidian
 
+<small>**Warum Claude?** Weil es nicht nur chattet, sondern direkt in euren Ordnern arbeiten kann. Notizen sortieren ist nur ein Anwendungsfall, aber ein sehr sinnvoller.</small>
+
 note: 
 
 ---
@@ -444,10 +446,12 @@ Claude Code fragt, bevor es einen Befehl ausführt. Was antwortet ihr?
 Wer unsicher ist: Nein sagen und Claude fragen, was der Befehl tut.
 
 ---
+<!-- .slide: style="font-size:0.75em" -->
 ## Alternativen
 
-- **Umgebung im Browser:** Im Workshop Bescheid sagen – du bekommst Adresse und Zugangsdaten für eine fertig eingerichtete Umgebung (6 Plätze).
+- **Umgebung im Browser:** Im Workshop Bescheid sagen – du bekommst Adresse und Zugangsdaten für eine fertig eingerichtete Umgebung (5 Plätze). Dort gibt es kein Terminal: Runde 2 macht ihr im Chat von **Claudian**.
 - **Workshop-Key:** Du bekommst einen Key für den Tag per E-Mail. Dann installierst du ganz normal und hinterlegst den Key später.
+- **Firmenrechner?** Wenn ihr nicht sicher seid, ob ihr Software installieren dürft: Nehmt heute die Umgebung im Browser und klärt es danach mit eurer IT.
 
 ---
 ## Installation
@@ -491,13 +495,13 @@ note:
 2. Lasst euch bei größeren Aufgaben **erst den Plan zeigen**
 3. **Lest die Rückfragen** und prüft das Ergebnis
 
-note: Alle drei kamen in Runde 2 schon vor. Wie Claude sich Regeln dauerhaft merkt (`CLAUDE.md`), kommt später bei „Euer Second Brain fängt an“.
+note: 
 
 ---
 
 # Obsidian: dein Wissensspeicher
 
-note: Blöcke 9–11: Obsidian + Claudian installieren, Rundgang, Übungen Kapitel 5
+note: 
 
 ---
 
@@ -621,6 +625,12 @@ note: Für Einsteigerinnen die größte Verwechslungsgefahr des Tages. Claudians
 → **Direkt nach der Installation auf „Safe“ stellen** (Installation Teil B, Schritt B7)
 
 note: Schalter unten rechts im Claudian-Chatfenster. Voraussetzung: Pro/Max-Abo oder API-Key, Free reicht nicht.
+
+---
+
+## Wie spielt das zusammen?
+
+![[Beispiel-Wissensnetz/bilder/claude-zusammenspiel.svg|900]]
 
 ---
 

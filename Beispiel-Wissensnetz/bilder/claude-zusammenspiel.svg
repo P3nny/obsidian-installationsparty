@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <title>Wie Obsidian, Claudian, Claude Code und Claude zusammenspielen</title>
+  <defs>
+    <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ffd27a"/></marker>
+  </defs>
+  <rect x="10" y="10" width="850" height="540" rx="24" fill="none" stroke="#8a93a8" stroke-width="3" stroke-dasharray="10 8"/>
+  <text x="435" y="52" font-size="26" fill="#c9d1e3">Euer Rechner</text>
+  <rect x="40" y="80" width="340" height="440" rx="18" fill="#3b2a63" stroke="#a78bfa" stroke-width="3"/>
+  <text x="210" y="122" font-size="30" font-weight="bold" fill="#fff">Obsidian</text>
+  <rect x="70" y="150" width="280" height="130" rx="14" fill="#a78bfa"/>
+  <text x="210" y="205" font-size="30" font-weight="bold" fill="#1b1233">Claudian</text>
+  <text x="210" y="242" font-size="23" fill="#1b1233">Chat in Obsidian</text>
+  <rect x="70" y="360" width="280" height="130" rx="14" fill="#f3e9d2"/>
+  <text x="210" y="415" font-size="30" font-weight="bold" fill="#2a1c14">Vault</text>
+  <text x="210" y="452" font-size="23" fill="#2a1c14">Ordner mit Notizen</text>
+  <rect x="560" y="150" width="270" height="130" rx="14" fill="#e08a5b"/>
+  <text x="695" y="205" font-size="30" font-weight="bold" fill="#2a1208">Claude Code</text>
+  <text x="695" y="242" font-size="23" fill="#2a1208">führt Schritte aus</text>
+  <rect x="970" y="150" width="215" height="130" rx="65" fill="#f7d9c4"/>
+  <text x="1077" y="205" font-size="30" font-weight="bold" fill="#2a1208">Claude</text>
+  <text x="1077" y="242" font-size="23" fill="#2a1208">das Modell</text>
+  <text x="1077" y="122" font-size="24" fill="#c9d1e3">bei Anthropic</text>
+  <g stroke="#ffd27a" stroke-width="5" fill="none" marker-start="url(#p)" marker-end="url(#p)">
+    <path d="M356 215 H554"/><path d="M836 215 H964"/><path d="M695 286 V425 H356"/>
+  </g>
+  <g font-size="22" fill="#ffd27a">
+    <text x="470" y="198">gibt weiter</text><text x="912" y="198">fragt</text>
+    <text x="540" y="410">liest und schreibt</text>
+  </g>
+</svg>
