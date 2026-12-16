@@ -53,9 +53,11 @@ note:
 
 - **10:00** Kennenlernen – mit KI
 - **10:50** Claude im Browser, Terminal
-- **12:00** Mittagspause
-- **12:45** Claude auf deinem Rechner
-- **13:55** Obsidian: dein Wissensspeicher
+- **ca. 12:00** Kurze Pause, Mittagessen bestellen
+- **12:05** Claude auf deinem Rechner
+- **ca. 12:45** Mittagspause
+- **13:30** Claude schreibt und startet das Skript selbst
+- **13:45** Obsidian: dein Wissensspeicher
 - **15:30** Fragen und Austausch
 
 <small>Kleine Pausen etwa jede Stunde</small>
@@ -83,7 +85,7 @@ Falls noch kein Konto: Jetzt eines machen.
 
 <p style="font-size:1.6em; margin-top:1em;"><strong>https://claude.ai/new</strong></p>
 
-note: Wer noch kein Konto hat, legt es jetzt an. Zeige ich im Browser. Handzeichen: Wer hat Pro/Max? Wer nicht, bekommt mittags einen Workshop-Key oder einen der 5 Plätze im Browser (Weg 2). 
+note: Wer noch kein Konto hat, legt es jetzt an. Zeige ich im Browser. Handzeichen: Wer hat Pro/Max? Wer nicht, bekommt in der Pause um 12 einen Workshop-Key oder einen der 5 Plätze im Browser (Weg 2). 
 Jetzt schon notieren, wer was braucht.
 
 ---
@@ -229,7 +231,7 @@ note: Odner-Inhalt zeigen, Ordner 00-05 kurz erklären
 	- `02-command-line` öffnen
 	-  dann `1-terminal-lernen.html` doppelklicken (öffnet sich im Browser)
 
-⏱ bis Teil 5 einschließlich - 20 Minuten
+⏱ bis Teil 5 einschließlich - 25 Minuten
 
 note: file:///home/p3nny/00_obsidian-installationsparty/00_Installations-Anleitung/index.html#A1 zeigen, da ist screenshot zum Download 
 ---
@@ -366,7 +368,13 @@ note: Windows 10 hat kein „In Terminal öffnen“: dort Umschalt + Rechtsklick
 
 ---
 
-## 5 Minuten Pause
+## 10 Minuten Pause
+
+Jetzt Mittagessen bestellen: **bravo-pizza-ilmenau.de/menue**
+
+Eigenes Essen dabei? Eine Mikrowelle gibt es im Haus.
+
+note: Bestellung ca. 12:00, Essen ca. 12:45. In dieser Pause auch die Workshop-Keys verschicken.
 
 ---
 
@@ -448,7 +456,12 @@ Wer unsicher ist: Nein sagen und Claude fragen, was der Befehl tut.
 
 Für Claude Code (und später Claude in Obsidian) braucht es ein Pro/Max-Abo oder einen API-Key. Das kostenlose claude.ai-Konto reicht nicht. 
 
-⏱ 20 Minuten 
+⏱ 30 Minuten 
+
+---
+## MITTAGSPAUSE 
+
+![[Beispiel-Wissensnetz/bilder/lebkuchenfrau.svg|260]]
 
 ---
 
@@ -470,27 +483,16 @@ Für Claude Code (und später Claude in Obsidian) braucht es ein Pro/Max-Abo ode
 note: 
 
 ---
-## MITTAGSPAUSE 
 
-![[Beispiel-Wissensnetz/bilder/lebkuchenfrau.svg|260]]
+<!-- .slide: style="font-size:0.8em" -->
+## So arbeitet ihr gut mit Claude Code
 
----
+1. Startet Claude **in dem Ordner, um den es geht**
+2. Lasst euch bei größeren Aufgaben **erst den Plan zeigen**
+3. **Lest die Rückfragen** und prüft das Ergebnis
 
-<!-- .slide: style="font-size:0.7em" -->
-## Euer erstes Playbook
+note: Alle drei kamen in Runde 2 schon vor. Wie Claude sich Regeln dauerhaft merkt (`CLAUDE.md`), kommt später bei „Euer Second Brain fängt an“.
 
-**Skript:** ein Programm. Macht jedes Mal genau dasselbe.<br>
-**Playbook:** eine Arbeitsanweisung in normaler Sprache. Claude arbeitet sie ab und entscheidet im Rahmen eurer Regeln.
-
-1. `/exit`, dann das Terminal im Ordner `03-claude-code/playbook-uebung` öffnen (Rechtsklick → In Terminal öffnen)
-2. `aufraeumen.md` ansehen (Rechtsklick → Öffnen mit → Editor): Regeln und Schritte
-3. `claude` starten: „Führe aufraeumen.md aus.“
-4. Plan prüfen, OK geben, `Chaos/bericht.md` lesen
-5. Eine Regel ändern, z. B. „Sortiere Bilder zusätzlich nach Monat“, und nochmal ausführen
-
-⏱ 10 Minuten
-
-note: Im Test hat Claude selbst nachgefragt, ob das Protokoll zu Dokumente oder Notizen gehört: genau der Unterschied zum Skript. backup_alt.xyz bleibt liegen und steht im Bericht. Brücke zu Obsidian: Die Datei CLAUDE.md im Vault ist ein Playbook, das Claude bei jedem Start liest (Kapitel 5, Teil 3).
 ---
 
 # Obsidian: dein Wissensspeicher
@@ -506,9 +508,9 @@ note: Blöcke 9–11: Obsidian + Claudian installieren, Rundgang, Übungen Kapit
 - Notizen sind [Markdown](2-cheatsheet-markdown): ganz normale Textdateien in einem Ordner auf eurem Rechner, dem **Vault**
 - Notizen verlinken sich untereinander, die **Graph-Ansicht** zeigt die Verbindungen
 
-Kennt ihr schon: `Aufgabe.md` und euer Playbook `aufraeumen.md` sind Markdown.
+Kennt ihr schon: `Aufgabe.md` aus der Skript-Übung ist Markdown.
 
-note: Brücke zum Vormittag: Das Playbook war schon Markdown. Obsidian ist im Grunde ein komfortabler Editor für einen Ordner voller solcher Dateien. Die frühere zweite Folie „Was ist Obsidian?“ ist ausgeblendet.
+note: Brücke zur Skript-Übung: `Aufgabe.md` war schon Markdown. Obsidian ist im Grunde ein komfortabler Editor für einen Ordner voller solcher Dateien. Die frühere zweite Folie „Was ist Obsidian?“ ist ausgeblendet.
 ---
 
 <!-- .slide: style="font-size:0.7em" -->
@@ -650,7 +652,7 @@ Obsidian und Claudian sind dort schon eingerichtet. Direkt weiter zum Rundgang.
 
 </split>
 
-⏱ 20 Minuten, danach Rundgang
+⏱ 30 Minuten, danach Rundgang
 
 note: Workshop-Key-Nutzerinnen unter Windows: Key ist seit B6 dauerhaft gesetzt, Obsidian nur einmal neu starten. Mac: in B7 „Mit Workshop-Key“ aufklappen, Custom variables in Claudian. A1 ist schon erledigt: Der Vault ist der Ordner vom Vormittag, inklusive ZIP-Dateien und aufgeräumtem Chaos-Ordner.
 
@@ -937,3 +939,22 @@ note: Firmenrechner: Kundendaten nur nach Rücksprache mit IT/Datenschutz.
 Erst ein Blick zurück: Was hat sich bei KI seit 2022 verändert?
 
 note: Dafür hole ich etwas aus
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+<!-- .slide: style="font-size:0.7em" -->
+## Euer erstes Playbook
+
+**Skript:** ein Programm. Macht jedes Mal genau dasselbe.<br>
+**Playbook:** eine Arbeitsanweisung in normaler Sprache. Claude arbeitet sie ab und entscheidet im Rahmen eurer Regeln.
+
+1. `/exit`, dann das Terminal im Ordner `03-claude-code/playbook-uebung` öffnen (Rechtsklick → In Terminal öffnen)
+2. `aufraeumen.md` ansehen (Rechtsklick → Öffnen mit → Editor): Regeln und Schritte
+3. `claude` starten: „Führe aufraeumen.md aus.“
+4. Plan prüfen, OK geben, `Chaos/bericht.md` lesen
+5. Eine Regel ändern, z. B. „Sortiere Bilder zusätzlich nach Monat“, und nochmal ausführen
+
+⏱ 10 Minuten
+
+note: Im Test hat Claude selbst nachgefragt, ob das Protokoll zu Dokumente oder Notizen gehört: genau der Unterschied zum Skript. backup_alt.xyz bleibt liegen und steht im Bericht. Brücke zu Obsidian: Die Datei CLAUDE.md im Vault ist ein Playbook, das Claude bei jedem Start liest (Kapitel 5, Teil 3).
