@@ -1,10 +1,10 @@
 {
 	"nodes":[
-		{"id":"n1zettelkasten01","type":"file","file":"Beispiel-Wissensnetz/Zettelkasten.md","x":-460,"y":-120,"width":280,"height":200},
-		{"id":"n2secondbrain0102","type":"file","file":"Beispiel-Wissensnetz/Second Brain.md","x":-80,"y":-120,"width":280,"height":200},
-		{"id":"n3okfformat000103","type":"file","file":"Beispiel-Wissensnetz/OKF.md","x":300,"y":-120,"width":280,"height":200},
-		{"id":"n4obsidiantool0104","type":"file","file":"Beispiel-Wissensnetz/Obsidian.md","x":300,"y":160,"width":280,"height":200},
-		{"id":"n5kiworkflow00105","type":"file","file":"Beispiel-Wissensnetz/Second Brain KI-Workflow.md","x":-80,"y":160,"width":280,"height":200},
+		{"id":"n1zettelkasten01","type":"file","file":"Beispiel-Wissensnetz/Ressourcen/Zettelkasten.md","x":-460,"y":-120,"width":280,"height":200},
+		{"id":"n2secondbrain0102","type":"file","file":"Beispiel-Wissensnetz/Ressourcen/Second Brain.md","x":-80,"y":-120,"width":280,"height":200},
+		{"id":"n3okfformat000103","type":"file","file":"Beispiel-Wissensnetz/Ressourcen/OKF.md","x":300,"y":-120,"width":280,"height":200},
+		{"id":"n4obsidiantool0104","type":"file","file":"Beispiel-Wissensnetz/Ressourcen/Obsidian.md","x":300,"y":160,"width":280,"height":200},
+		{"id":"n5kiworkflow00105","type":"file","file":"Beispiel-Wissensnetz/Ressourcen/Second Brain KI-Workflow.md","x":-80,"y":160,"width":280,"height":200},
 		{"id":"n6kommentarcard06","type":"text","x":-460,"y":160,"width":280,"height":200,"color":"3","text":"**So präsentiere ich das Wissenssystem einer Kundin:**\n\nErst die Methode (Zettelkasten), dann das Prinzip (Second Brain), dann das Format, das es maschinenlesbar macht (OKF) — und am Ende das Werkzeug, in dem alles zusammenläuft (Obsidian).\n\nDieselben fünf Notizen, die du auch in der Graph-Ansicht siehst — hier nur räumlich statt automatisch angeordnet."}
 	],
 	"edges":[

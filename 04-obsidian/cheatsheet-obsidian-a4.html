@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Obsidian und Claudian zu Hause (1 Seite A4)</title>
+<!-- Zum Ausdrucken. Druckfassung: cheatsheet-obsidian-a4.pdf -->
+<style>
+@page{size:A4;margin:11mm 13mm}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:184mm;font:10pt/1.3 Arial,Helvetica,sans-serif;color:#000;background:#fff}
+h1{font-size:18pt;margin:0}
+h2{font-size:11.5pt;margin:3.6mm 0 1.2mm}
+p{margin:1mm 0}
+table{width:100%;border-collapse:collapse}
+th,td{border:.3mm solid #999;padding:1.05mm 1.8mm;text-align:left;vertical-align:top}
+th{background:#eee}
+td:first-child{width:31%}
+code{font:9.2pt Consolas,"DejaVu Sans Mono",monospace}
+.warn{border:.7mm solid #000;padding:1.5mm 3mm;margin-top:3.6mm}
+.warn h2{margin-top:0}
+a{color:#1a4fa3;font-weight:bold}
+/* Lebkuchenfrauen aus 01-claude-im-browser/Workshop-Uhr.html */
+.lk svg{display:block;margin:0;width:100%;height:auto}
+.lk.oben{float:right;width:13mm;margin:1mm 1mm 0 4mm;transform:rotate(8deg)}
+.lk.reihe{display:flex;justify-content:space-between;align-items:flex-end;margin-top:5mm;padding:0 4mm;break-inside:avoid}
+.lk.reihe span{width:14mm}
+.lk.reihe span:nth-child(even){width:10.5mm;transform:rotate(7deg)}
+.lk.reihe span:nth-child(4n+1){transform:rotate(-6deg)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="gb-shape">
+      <line x1="40" y1="68" x2="16" y2="84"/>
+      <line x1="60" y1="68" x2="84" y2="84"/>
+      <line x1="42" y1="106" x2="40" y2="130"/>
+      <line x1="58" y1="106" x2="60" y2="130"/>
+      <polygon points="38,64 62,64 74,108 26,108"/>
+      <circle cx="50" cy="34" r="17"/>
+    </g>
+    <symbol id="gingerbread" viewBox="0 0 100 140">
+      <use href="#gb-shape" fill="#3a2010" stroke="#3a2010" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+      <use href="#gb-shape" fill="#f3dfc3" stroke="#f3dfc3" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Zuckerguss -->
+      <path d="M26.5 106 q4.4 6 8.8 0 t8.8 0 t8.8 0 t8.8 0 t8.8 0" fill="none" stroke="#7a431a" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M43 65 q7 6 14 0" fill="none" stroke="#7a431a" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="16" cy="84" r="3.2" fill="#7a431a"/><circle cx="84" cy="84" r="3.2" fill="#7a431a"/>
+      <circle cx="40" cy="130" r="3.4" fill="#7a431a"/><circle cx="60" cy="130" r="3.4" fill="#7a431a"/>
+      <circle cx="50" cy="77" r="2.8" fill="#b02a2a"/><circle cx="50" cy="89" r="2.8" fill="#2f7d50"/><circle cx="50" cy="99" r="2.8" fill="#b02a2a"/>
+      <circle cx="44" cy="32" r="2.2" fill="#4a2410"/><circle cx="56" cy="32" r="2.2" fill="#4a2410"/>
+      <circle cx="39.5" cy="38" r="3" fill="#e8a0a0" opacity=".8"/><circle cx="60.5" cy="38" r="3" fill="#e8a0a0" opacity=".8"/>
+      <path d="M44 39 Q50 45 56 39" fill="none" stroke="#4a2410" stroke-width="2" stroke-linecap="round"/>
+      <path d="M50 18 L40 11 L40 24 Z M50 18 L60 11 L60 24 Z" fill="#b02a2a"/>
+      <circle cx="50" cy="18" r="3" fill="#a82828"/>
+    </symbol>
+  </defs>
+</svg>
+<div class="lk oben" aria-hidden="true"><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></div>
+<h1>Obsidian und Claudian zu Hause</h1>
+<p>Im Workshop in der fertigen Umgebung im Browser gearbeitet? Dann zuerst zu Hause installieren: <a href="https://obsidian-installationsparty.netlify.app">obsidian-installationsparty.netlify.app</a></p>
+
+<h2>1. Obsidian öffnen</h2>
+<table>
+<tr><td>Starten</td><td>Obsidian öffnen wie jedes andere Programm. Es zeigt den zuletzt benutzten Vault.</td></tr>
+<tr><td>Anderen Vault öffnen</td><td>unten links aufs Vault-Symbol → <b>Vaults verwalten</b> → <b>Ordner als Vault öffnen</b></td></tr>
+</table>
+
+<h2>2. Zurechtfinden</h2>
+<table>
+<tr><td><b>Strg + O</b></td><td>Notiz suchen und öffnen</td></tr>
+<tr><td><b>Strg + N</b></td><td>neue Notiz</td></tr>
+<tr><td><b>Strg + P</b></td><td>Befehlspalette: alle Funktionen per Namen suchen</td></tr>
+<tr><td><b>Strg + G</b></td><td>Graph-Ansicht</td></tr>
+<tr><td><b>Strg + E</b></td><td>zwischen Bearbeiten und Lesen wechseln</td></tr>
+<tr><td><code>[[</code></td><td>andere Notiz verlinken</td></tr>
+</table>
+<p><small>Mac: <b>Cmd</b> statt Strg</small></p>
+
+<h2>3. Claudian öffnen</h2>
+<table>
+<tr><td>Öffnen</td><td>Roboter-Symbol in der linken Leiste. Oder Strg + P → „Open chat view“</td></tr>
+<tr><td>Zuerst prüfen</td><td>Schalter unten rechts im Chat steht auf <b>Safe</b></td></tr>
+<tr><td>Zum Ausprobieren</td><td>„Was steht in diesem Vault?“<br>„Welche Notizen passen zu dieser hier?“<br>„Schreib das Ergebnis als neue Notiz.“</td></tr>
+</table>
+
+<h2>4. Euer eigener Zugang</h2>
+<p>Die Workshop-Keys sind ab dem 19.12. gesperrt. Claudian braucht dann ein <b>Claude-Pro- oder Max-Abo</b> oder einen <b>eigenen API-Key</b>. So wechselt ihr: erst den Workshop-Key löschen (Notiz <a href="https://github.com/P3nny/obsidian-installationsparty/blob/main/Beispiel-Wissensnetz/Ressourcen/Claude%20wieder%20entfernen.md">Claude wieder entfernen</a>), dann neu anmelden (<a href="https://obsidian-installationsparty.netlify.app/00_Installations-Anleitung/#B6">Installation: Bei Claude anmelden</a>).</p>
+
+<h2>Klappt nicht?</h2>
+<table>
+<tr><td>Claudian antwortet nicht</td><td>Obsidian ganz schließen und neu öffnen</td></tr>
+<tr><td>Claudian findet Claude nicht</td><td><a href="https://obsidian-installationsparty.netlify.app/00_Installations-Anleitung/#B7">Installation: Claudian findet Claude nicht</a></td></tr>
+<tr><td>Notiz aus Versehen geändert</td><td><b>Einstellungen → Dateiwiederherstellung → Anzeigen</b> (Notiz <a href="https://github.com/P3nny/obsidian-installationsparty/blob/main/Beispiel-Wissensnetz/Ressourcen/Dateiwiederherstellung.md">Dateiwiederherstellung</a>)</td></tr>
+</table>
+
+<div class="warn">
+<h2>Gut zu wissen</h2>
+<p><b>Safe</b> fragt vor vielen Befehlen. Notizen ändert Claudian direkt.</p>
+<p>Der Workshop-Ordner hat eine Regel, die vor dem Löschen fragt. Für einen eigenen Vault den versteckten Ordner <code>.claude</code> mit hineinkopieren.</p>
+<p>Was Claude liest, wird zu Anthropic übertragen. Keine Passwörter und keine Kundendaten in den Vault.</p>
+</div>
+<div class="lk reihe" aria-hidden="true"><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span></div>
+</body>
+</html>

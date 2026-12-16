@@ -10,7 +10,7 @@ Vier Bewegungen — probier jede einmal aus.
 
 ## 1. Verdichten: aus roh wird strukturiert
 
-Drei getrennte Prompts, damit du jede Fähigkeit einzeln siehst. Nimm dafür `Beispiel-Wissensnetz/Rohnotiz-Telefonat-Lotos.md`.
+Drei getrennte Prompts, damit du jede Fähigkeit einzeln siehst. Nimm dafür `Beispiel-Wissensnetz/Inbox/Rohnotiz-Telefonat-Lotos.md`.
 
 | Prompt an Claudian | Was du beobachten sollst |
 |---|---|
@@ -26,7 +26,7 @@ Drei getrennte Prompts, damit du jede Fähigkeit einzeln siehst. Nimm dafür `Be
 
 Ein 2000-Wörter-Artikel im Vault ist noch kein Wissen, sondern nur ein Text, den du jetzt woanders nicht liest. Nimm einen der Clips aus `Clippings/`:
 
-> „Lies den Clip in `Clippings/` über das Second Brain mit Claude Code. Schreib mir eine Zusammenfassung in fünf Sätzen an den Anfang der Notiz — und leg für die zwei, drei zentralen Begriffe daraus je eine eigene kurze Notiz in `Beispiel-Wissensnetz/` an, verlinkt mit dem Clip."
+> „Lies den Clip in `Clippings/` über das Second Brain mit Claude Code. Schreib mir eine Zusammenfassung in fünf Sätzen an den Anfang der Notiz — und leg für die zwei, drei zentralen Begriffe daraus je eine eigene kurze Notiz in `Beispiel-Wissensnetz/Ressourcen/` an, verlinkt mit dem Clip."
 
 **Worauf du achten kannst:** Danach steht in deinem Vault nicht mehr ein Artikel, sondern ein kleines Netz — Quelle, Zusammenfassung, Begriffe. Genau so wächst so ein System: nicht durch mehr Dateien, sondern durch mehr Verbindungen zwischen ihnen.
 
@@ -69,7 +69,7 @@ Damit zahlt jede Frage, die du stellst, aufs Vault ein, statt im Chatverlauf zu 
 
 **Regelmäßig durchputzen lassen.** Was wächst, verwahrlost auch:
 
-> „Prüf alle Notizen im Ordner `notizen`: Wo fehlt `type` oder `status`? Wo widersprechen sich zwei Notizen? Welche zwei Notizen hängen inhaltlich zusammen, sind aber nicht verlinkt?"
+> „Prüf alle Notizen im Ordner `Beispiel-Wissensnetz`: Wo fehlt `type` oder `status`? Wo widersprechen sich zwei Notizen? Welche zwei Notizen hängen inhaltlich zusammen, sind aber nicht verlinkt?"
 
 Die letzte Frage ist die interessanteste — da schlägt die KI Verbindungen vor, auf die du selbst nicht gekommen wärst. Das ist derselbe Effekt, den Luhmann an seinem Zettelkasten geschätzt hat, nur dass hier jemand anders die Karten durchsieht.
 

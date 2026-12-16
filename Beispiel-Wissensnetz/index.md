@@ -4,6 +4,16 @@ type: Index
 
 Überblick über diesen Ordner — bevor du einzelne Dateien öffnest, erst hier schauen, was überhaupt da ist. Genau das ist der Zweck von `index.md` laut [[OKF]]-Spezifikation: „progressive disclosure" statt 25 Dateien nacheinander aufklappen.
 
+## So ist der Ordner sortiert
+
+| Ordner | Was liegt darin? |
+|---|---|
+| `Inbox` | Rohes, noch nicht einsortiert |
+| `Projekte` | hat ein Ziel und ein Ende |
+| `Bereiche` | läuft dauerhaft weiter |
+| `Ressourcen` | Wissen zum Nachschlagen |
+| `Archiv` | fertige Projekte, noch leer |
+
 ## Begriffsnotizen (Konzepte & Werkzeuge)
 
 - [[Obsidian]] — das Tool selbst

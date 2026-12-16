@@ -33,17 +33,17 @@ grep -r "OKF" . --include="*.md" | sort
 **Jetzt eine Nummer größer — eine echte Bestandsaufnahme deines Second Brains:**
 
 ```
-grep -h "^type:" Beispiel-Wissensnetz/*.md | sort | uniq -c | sort -rn
+grep -h "^type:" Beispiel-Wissensnetz/*/*.md | sort | uniq -c | sort -rn
 ```
 
-- `grep -h "^type:" Beispiel-Wissensnetz/*.md` = durchsucht jede Notiz im Ordner nach der Frontmatter-Zeile `type:`, `-h` unterdrückt die Dateinamen in der Ausgabe
+- `grep -h "^type:" Beispiel-Wissensnetz/*/*.md` = durchsucht jede Notiz in den Unterordnern nach der Frontmatter-Zeile `type:`, `-h` unterdrückt die Dateinamen in der Ausgabe
 - `sort` = bringt gleiche Werte nebeneinander — Voraussetzung, damit `uniq` sie erkennt
 - `uniq -c` = zählt, wie oft jeder `type`-Wert vorkommt
 - `sort -rn` = sortiert nach dieser Zahl, absteigend (`r` = reverse, `n` = numerisch)
 
 **Auflösung:** Die Ausgabe zeigt dir z. B. `3 type: Konzept`, `2 type: Tool` — auf einen Blick, welche Notiz-Arten in deinem Vault am häufigsten sind. Kein Plugin, keine KI, vier eingebaute Werkzeuge kombiniert. Genau so durchsuchen und verdichten erfahrene Nutzerinnen riesige Codebasen oder Logdateien in Sekunden, statt jede Datei einzeln zu öffnen.
 
-*Windows-Hinweis: In PowerShell funktioniert die Bestandsaufnahme ähnlich mit `Select-String -Path Beispiel-Wissensnetz\*.md -Pattern "^type:" | Group-Object Line | Sort-Object Count -Descending`. Für die Original-Unix-Befehle empfiehlt sich Git Bash.*
+*Windows-Hinweis: In PowerShell funktioniert die Bestandsaufnahme ähnlich mit `Select-String -Path Beispiel-Wissensnetz\*\*.md -Pattern "^type:" | Group-Object Line | Sort-Object Count -Descending`. Für die Original-Unix-Befehle empfiehlt sich Git Bash.*
 
 ### 2. Aus Einzelbildern ein GIF bauen: dein Pixel-Einhorn wird lebendig (Extra zum Nachlesen)
 

@@ -4,6 +4,10 @@ type: Log
 
 Änderungshistorie für diesen Ordner — chronologisch, neueste zuerst, nach dem `log.md`-Format aus der [[OKF]]-Spezifikation. Anders als `generated`/`verified` im Frontmatter einer einzelnen Notiz erzählt diese Datei die Geschichte des ganzen Ordners. Rekonstruiert aus der echten Git-Historie dieses Repos, kein erfundenes Beispiel.
 
+## 2026-12-17
+
+- **Update**: Notizen auf `Inbox`, `Projekte`, `Bereiche`, `Ressourcen` und `Archiv` verteilt
+
 ## 2026-09-05
 
 - **Creation**: `OKF-Anwendungsfälle.md` — Data-/Knowledge-Use-Cases und Abgrenzung zu RAG

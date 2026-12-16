@@ -9,7 +9,7 @@ sources:
     title: Altes Notion-Wiki, Stand 2024
     author: human:patricia
     last_modified: 2024-11-03T09:15:00Z
-  - resource: ../Beispiel-Wissensnetz/Kundenprojekt-Lotos.md
+  - resource: ../Projekte/Kundenprojekt-Lotos.md
     title: Erfahrungen aus dem Lotos-Kickoff
 generated: { by: claude-sonnet-4-5, at: 2026-08-14T10:22:00Z }
 verified:

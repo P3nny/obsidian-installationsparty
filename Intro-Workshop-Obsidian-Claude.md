@@ -450,6 +450,8 @@ note:
 2. Lasst euch bei größeren Aufgaben **erst den Plan zeigen**
 3. **Lest die Rückfragen** und prüft das Ergebnis
 
+**Was Claude liest, wird zu Anthropic übertragen.** Keine Passwörter und keine Kundendaten in Ordner oder Vault.
+
 note: 
 
 ---
@@ -595,7 +597,7 @@ note: Workshop-Key-Nutzerinnen unter Windows: Key ist seit B6 dauerhaft gesetzt,
 ## Rundgang durch euren Vault
 
 1. Links die Ordner: `01` bis `05` sind die Kapitel von heute
-2. `Beispiel-Wissensnetz/Agentische KI` öffnen, einen Link anklicken
+2. `Beispiel-Wissensnetz/Ressourcen/Agentische KI` öffnen, einen Link anklicken
 3. **Graph-Ansicht**: Strg + G (Mac: Cmd + G)
 4. **Rückverweise** in der rechten Seitenleiste: Wer verlinkt auf diese Notiz?
 5. Claudian öffnen (Symbol in der linken Leiste) und fragen: *„Was steht in diesem Vault?“*
@@ -672,6 +674,23 @@ Ordner `05-ki-second-brain/inbox-uebung`: sechs rohe Notizen und ein **Playbook*
 note: Playbook und Skript: Ein Skript macht jedes Mal genau dasselbe, ein Playbook lässt Claude im Rahmen der Regeln entscheiden. Zweifelsfall ist Newsletter.md: einmalig (Projekt) oder monatlich (Bereich)? Erwartet: Weihnachtsmarkt-Stand und Website neu → Projekte, Buchhaltung → Bereiche, Lebkuchen Grundrezept und Gute Prompts → Ressourcen. Mögliche Links: Rezept und Weihnachtsmarkt, Newsletter und Website. Mehr dazu: [[Playbook]].
 
 ---
+
+<!-- .slide: style="font-size:0.75em" -->
+## Was Obsidian noch kann
+
+- **Folien:** diese Präsentation ist eine Notiz
+- **Canvas:** Whiteboard für Notizen und Ideen
+- **Bases:** Notizen als Tabelle
+- **Vorlagen:** gleicher Aufbau für gleiche Notizen
+- **Kanban:** Aufgaben auf Karten
+- **Sync:** euer Vault auf mehreren Geräten
+- **Cron**: Aufgaben zeitgesteuert ausführen
+
+<medium>Siehe Bonus Power Usecases</medium>
+
+note: Kurz zeigen, höchstens 2 Min., bei Verzug überspringen. Eingebaut: Canvas, Bases, Vorlagen. Externe Erweiterungen: Folien (Advanced Slides), Kanban. Sync: Obsidian Sync ist kostenpflichtig, Alternativen in bonus-sync. Zum Zeigen: diese Datei im Editor, beispiel-canvas.canvas und beispiel-base.base in Beispiel-Wissensnetz. Mehr: bonus-power-usecases-obsidian.
+
+---
 # Zum Schluss
 
 ---
@@ -681,9 +700,9 @@ note: Playbook und Skript: Ein Skript macht jedes Mal genau dasselbe, ein Playbo
 
 - ✔ ihr habt mit Claude eine Webseite gebaut
 - ✔ ihr kennt die Command Line, die Kommandozentrale eures Rechners
-- ✔ Claude arbeitet direkt auf euren Rechnern, und ihr behaltet die Kontrolle
-- ✔ Claude sortiert euer Wissen in Obsidian
-- … und die Netzwerke schmieden wir gleich weiter
+- ✔ ihr wisst wie Claude auf Rechnern arbeitet, und ihr behaltet die Kontrolle
+- ✔ Claude hat euer Wissen in Obsidian sortiert
+- … und die Netzwerke schmieden wir jetzt weiter
 
 note: Rückgriff auf die Ziele-Folie vom Morgen. Kurz fragen: Was davon war am überraschendsten?
 
@@ -738,7 +757,7 @@ note: Bei 10–12 Personen etwa 5 Minuten. Danach offenes Ende.
 <!-- .slide: style="font-size:0.7em" -->
 ## Aus roh wird Wissen
 
-`Beispiel-Wissensnetz/Rohnotiz-Telefonat-Lotos.md` öffnen, dann die Graph-Ansicht: ein einsamer Punkt. In Claudian nacheinander:
+`Beispiel-Wissensnetz/Inbox/Rohnotiz-Telefonat-Lotos.md` öffnen, dann die Graph-Ansicht: ein einsamer Punkt. In Claudian nacheinander:
 
 1. > *„Ergänze in Rohnotiz-Telefonat-Lotos.md ein Frontmatter mit type und status, passend zum Inhalt. Lass den Text unverändert.“*
 2. > *„Welche bestehenden Notizen im Vault passen inhaltlich dazu? Setz passende Links im Text.“*

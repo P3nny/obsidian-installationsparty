@@ -8,7 +8,7 @@ Für genau solche Fragen braucht es nicht zwingend eine KI. Obsidian bringt daf�
 
 ## Rahmenerzählung
 
-Stell dir vor, die fünf Notizen aus dem Ordner `Beispiel-Wissensnetz/` (`Obsidian`, `Zettelkasten`, `Second Brain`, `OKF`, `KI-Workflow`) sind Teil der Wissensbasis einer Solo-Beraterin. Sie nutzt sie, um Konzepte für Kundinnen nachzuschlagen und wiederzuverwenden.
+Stell dir vor, die fünf Notizen aus dem Ordner `Beispiel-Wissensnetz/Ressourcen/` (`Obsidian`, `Zettelkasten`, `Second Brain`, `OKF`, `KI-Workflow`) sind Teil der Wissensbasis einer Solo-Beraterin. Sie nutzt sie, um Konzepte für Kundinnen nachzuschlagen und wiederzuverwenden.
 
 ## Feature 1: Templates — Konsistenz durch Vorlagen pro Notiz-Typ
 

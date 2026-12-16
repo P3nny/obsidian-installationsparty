@@ -59,7 +59,7 @@ Reine Referenz zum Nachschlagen, keine Übung. Enthält alle Befehle aus [Termin
 | Fundstellen sortiert | `grep -r "OKF" . --include="*.md" \| sort` | `Get-ChildItem -Recurse -Filter *.md \| Select-String "OKF"` | `findstr /s /i /n "OKF" *.md` |
 | Dateien nach Namen finden | `find . -iname "*claude*"` | `Get-ChildItem -Recurse -Filter "*claude*"` | `dir /s /b *claude*` |
 | Zuletzt geändert | `ls -lt \| head -5` | `Get-ChildItem -Recurse -Filter *.md \| Sort-Object LastWriteTime -Descending \| Select-Object -First 5 FullName,LastWriteTime` | `dir /o-d /t:w` |
-| Notizen pro Typ zählen | `grep -h "^type:" Beispiel-Wissensnetz/*.md \| sort \| uniq -c \| sort -rn` | `Select-String -Path Beispiel-Wissensnetz\*.md -Pattern "^type:" \| Group-Object Line \| Sort-Object Count -Descending` | – |
+| Notizen pro Typ zählen | `grep -h "^type:" Beispiel-Wissensnetz/*/*.md \| sort \| uniq -c \| sort -rn` | `Select-String -Path Beispiel-Wissensnetz\*\*.md -Pattern "^type:" \| Group-Object Line \| Sort-Object Count -Descending` | – |
 | Sortieren | `sort datei` | `Get-Content datei \| Sort-Object` | `sort datei` |
 | Doppelte entfernen | `sort datei \| uniq` | `Get-Content datei \| Sort-Object -Unique` | – |
 | Spalte aus CSV | `cut -d"," -f2 datei` | `Get-Content datei \| ForEach-Object { ($_ -split ",")[1] }` | – |

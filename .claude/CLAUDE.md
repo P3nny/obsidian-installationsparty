@@ -22,7 +22,7 @@ Die Nummern sind die Reihenfolge am Workshop-Tag.
 | `04-obsidian/` | Obsidian-Grundlagen |
 | `05-ki-second-brain/` | Claude in Obsidian, Inbox-Übung |
 | `bonus-…/` | Sync, Vorlagen und Automatisierung, Git |
-| `Beispiel-Wissensnetz/` | Begriffsnotizen und Übungsmaterial |
+| `Beispiel-Wissensnetz/` | Begriffsnotizen (in `Ressourcen/`) und Übungsmaterial, sortiert wie auf der Folie: Inbox, Projekte, Bereiche, Ressourcen, Archiv |
 | `Clippings/` | gespeicherte Artikel als Beispiele |
 | `Intro-Workshop-Obsidian-Claude.md` | die Folien |
 

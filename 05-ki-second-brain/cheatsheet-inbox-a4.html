@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Der Inbox-Workflow (1 Seite A4)</title>
+<!-- Zum Ausdrucken. Druckfassung: cheatsheet-inbox-a4.pdf. Grafik: helle Fassung von Beispiel-Wissensnetz/bilder/inbox-workflow.svg -->
+<style>
+@page{size:A4;margin:11mm 13mm}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:184mm;font:10pt/1.3 Arial,Helvetica,sans-serif;color:#000;background:#fff}
+h1{font-size:18pt;margin:0}
+h2{font-size:11.5pt;margin:3.6mm 0 1.2mm}
+p{margin:1mm 0}
+table{width:100%;border-collapse:collapse}
+th,td{border:.3mm solid #999;padding:1.05mm 1.8mm;text-align:left;vertical-align:top}
+th{background:#eee}
+td:first-child{width:31%}
+code{font:9.2pt Consolas,"DejaVu Sans Mono",monospace}
+.warn{border:.7mm solid #000;padding:1.5mm 3mm;margin-top:3.6mm}
+.warn h2{margin-top:0}
+svg{display:block;width:150mm;margin:2mm auto}
+td:first-child{width:24%}
+.prompt{border-left:1mm solid #7c5cd6;background:#f4f1fb;padding:1.5mm 3mm}
+/* Lebkuchenfrauen aus 01-claude-im-browser/Workshop-Uhr.html */
+.lk svg{display:block;margin:0;width:100%;height:auto}
+.lk.oben{float:right;width:13mm;margin:1mm 1mm 0 4mm;transform:rotate(8deg)}
+.lk.reihe{display:flex;justify-content:space-between;align-items:flex-end;margin-top:5mm;padding:0 4mm;break-inside:avoid}
+.lk.reihe span{width:14mm}
+.lk.reihe span:nth-child(even){width:10.5mm;transform:rotate(7deg)}
+.lk.reihe span:nth-child(4n+1){transform:rotate(-6deg)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="gb-shape">
+      <line x1="40" y1="68" x2="16" y2="84"/>
+      <line x1="60" y1="68" x2="84" y2="84"/>
+      <line x1="42" y1="106" x2="40" y2="130"/>
+      <line x1="58" y1="106" x2="60" y2="130"/>
+      <polygon points="38,64 62,64 74,108 26,108"/>
+      <circle cx="50" cy="34" r="17"/>
+    </g>
+    <symbol id="gingerbread" viewBox="0 0 100 140">
+      <use href="#gb-shape" fill="#3a2010" stroke="#3a2010" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+      <use href="#gb-shape" fill="#f3dfc3" stroke="#f3dfc3" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Zuckerguss -->
+      <path d="M26.5 106 q4.4 6 8.8 0 t8.8 0 t8.8 0 t8.8 0 t8.8 0" fill="none" stroke="#7a431a" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M43 65 q7 6 14 0" fill="none" stroke="#7a431a" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="16" cy="84" r="3.2" fill="#7a431a"/><circle cx="84" cy="84" r="3.2" fill="#7a431a"/>
+      <circle cx="40" cy="130" r="3.4" fill="#7a431a"/><circle cx="60" cy="130" r="3.4" fill="#7a431a"/>
+      <circle cx="50" cy="77" r="2.8" fill="#b02a2a"/><circle cx="50" cy="89" r="2.8" fill="#2f7d50"/><circle cx="50" cy="99" r="2.8" fill="#b02a2a"/>
+      <circle cx="44" cy="32" r="2.2" fill="#4a2410"/><circle cx="56" cy="32" r="2.2" fill="#4a2410"/>
+      <circle cx="39.5" cy="38" r="3" fill="#e8a0a0" opacity=".8"/><circle cx="60.5" cy="38" r="3" fill="#e8a0a0" opacity=".8"/>
+      <path d="M44 39 Q50 45 56 39" fill="none" stroke="#4a2410" stroke-width="2" stroke-linecap="round"/>
+      <path d="M50 18 L40 11 L40 24 Z M50 18 L60 11 L60 24 Z" fill="#b02a2a"/>
+      <circle cx="50" cy="18" r="3" fill="#a82828"/>
+    </symbol>
+  </defs>
+</svg>
+<div class="lk oben" aria-hidden="true"><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></div>
+<h1>Der Inbox-Workflow</h1>
+<p><b>Die Idee:</b> Ihr schreibt einfach drauflos. Claude schlägt vor, wohin es gehört. Ihr gebt frei.</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <title>Von der Inbox zur sortierten Notiz: Claude schlägt die Ablage vor, ihr gebt frei</title>
+  <defs>
+    <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="22" markerHeight="22" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#7a4a00"/></marker>
+  </defs>
+  <g font-size="24" fill="#333">
+    <text x="110" y="40">1. Reinwerfen</text><text x="350" y="40">2. Sammeln</text><text x="640" y="40">3. Sortieren</text><text x="985" y="40">4. Wiederfinden</text>
+  </g>
+  <g fill="none" stroke="#666" stroke-width="3">
+    <rect x="15" y="100" width="190" height="70" rx="35"/><rect x="15" y="200" width="190" height="70" rx="35"/><rect x="15" y="300" width="190" height="70" rx="35"/>
+  </g>
+  <g font-size="25" fill="#000">
+    <text x="110" y="144">Gedanke</text><text x="110" y="244">Web-Clip</text><text x="110" y="344">Protokoll</text>
+  </g>
+  <rect x="265" y="165" width="170" height="140" rx="14" fill="#ddd2fb" stroke="#7c5cd6" stroke-width="2"/>
+  <text x="350" y="228" font-size="32" font-weight="bold" fill="#1b1233">Inbox</text>
+  <text x="350" y="265" font-size="23" fill="#1b1233">ungeordnet</text>
+  <rect x="530" y="165" width="220" height="140" rx="70" fill="#f6cdb5" stroke="#b5562a" stroke-width="2"/>
+  <text x="640" y="228" font-size="32" font-weight="bold" fill="#2a1208">Claude</text>
+  <text x="640" y="265" font-size="23" fill="#2a1208">schlägt vor</text>
+  <text x="640" y="100" font-size="23" fill="#7a4a00">Regeln: CLAUDE.md</text>
+  <text x="640" y="390" font-size="23" fill="#7a4a00">Ihr gebt frei</text>
+  <g fill="#f3e9d2" stroke="#8a7a55" stroke-width="2">
+    <rect x="850" y="70" width="270" height="95" rx="14"/><rect x="850" y="187" width="270" height="95" rx="14"/><rect x="850" y="304" width="270" height="95" rx="14"/>
+  </g>
+  <rect x="850" y="430" width="270" height="85" rx="14" fill="none" stroke="#8a7a55" stroke-width="3" stroke-dasharray="10 8"/>
+  <g font-size="28" font-weight="bold" fill="#2a1c14">
+    <text x="985" y="112">Projekte</text><text x="985" y="229">Bereiche</text><text x="985" y="346">Ressourcen</text>
+  </g>
+  <g font-size="22" fill="#2a1c14">
+    <text x="985" y="145">haben ein Ende</text><text x="985" y="262">laufen dauerhaft</text><text x="985" y="379">zum Nachschlagen</text>
+  </g>
+  <text x="985" y="482" font-size="28" font-weight="bold" fill="#2a1c14">Archiv</text>
+  <g stroke="#7a4a00" stroke-width="5" fill="none" marker-end="url(#p)">
+    <path d="M211 135 L259 195"/><path d="M211 235 H259"/><path d="M211 335 L259 275"/>
+    <path d="M441 235 H524"/>
+    <path d="M640 112 V159"/><path d="M640 362 V311"/>
+    <path d="M750 212 L844 118"/><path d="M756 235 H844"/><path d="M750 258 L844 351"/>
+    <path d="M1126 118 H1160 V472 H1126"/>
+  </g>
+  <text transform="translate(1185 295) rotate(-90)" font-size="22" fill="#7a4a00">wenn fertig</text>
+</svg>
+
+<h2>Wohin gehört was?</h2>
+<table>
+<tr><th>Ordner</th><th>Frage</th><th>Beispiele</th></tr>
+<tr><td><b>Inbox</b></td><td>alles Neue, ungeordnet</td><td>Gedanke, Web-Clip, Protokoll</td></tr>
+<tr><td><b>Projekte</b></td><td>Hat es ein Ende?</td><td>Website neu machen, Weihnachtsmarkt-Stand</td></tr>
+<tr><td><b>Bereiche</b></td><td>Läuft es dauerhaft weiter?</td><td>Buchhaltung, Kundenpflege</td></tr>
+<tr><td><b>Ressourcen</b></td><td>Will ich es nachschlagen?</td><td>Rezept, Anleitung, gute Prompts</td></tr>
+<tr><td><b>Archiv</b></td><td>Ist das Projekt fertig?</td><td>Weihnachtsmarkt 2026</td></tr>
+</table>
+
+<h2>Einmal einrichten</h2>
+<p>Eigenen Vault in Obsidian öffnen, dann in Claudian:</p>
+<p class="prompt">Leg die Ordner Inbox, Projekte, Bereiche, Ressourcen und Archiv an. Schreib in CLAUDE.md, was wohin gehört.</p>
+
+<h2>So läuft es im Alltag</h2>
+<table>
+<tr><td><b>Jeden Tag</b></td><td>Neue Notiz in <b>Inbox</b>. Nicht sortieren, nicht schön schreiben.</td></tr>
+<tr><td><b>Einmal pro Woche</b></td><td>Inbox sortieren lassen (Prompt unten), Plan lesen, OK geben.</td></tr>
+<tr><td><b>Immer mal</b></td><td>Fragen statt suchen. Gute Antworten als Notiz speichern lassen.</td></tr>
+</table>
+<p class="prompt">Lies alle Notizen in Inbox. Schlag für jede vor, ob sie nach Projekte, Bereiche oder Ressourcen gehört. Zeig mir erst den Plan und warte auf mein OK. Lösche nichts und lass meinen Text unverändert.</p>
+<p><b>Falsch einsortiert?</b> „Das gehört nach Bereiche. Verschieb es und merk dir die Regel in CLAUDE.md.“</p>
+
+<div class="warn">
+<h2>Klein anfangen</h2>
+<p>Fünf Notizen reichen für den Start. Üben könnt ihr im Workshop-Ordner: <b>05-ki-second-brain/inbox-uebung</b></p>
+</div>
+<p><small>Prompts zum Kopieren: <b>inbox-zuhause_prompt.md</b> im selben Ordner</small></p>
+<div class="lk reihe" aria-hidden="true"><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span></div>
+</body>
+</html>
