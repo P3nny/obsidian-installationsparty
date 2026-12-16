@@ -13,7 +13,7 @@ In den 12 Ordnern `2026-01` bis `2026-12` liegen Fotos. Ziel: Aus jedem Ordner w
 3. Das [[Terminal]] in diesem Ordner öffnen: Ordner im Explorer/Finder öffnen → Rechtsklick → **In Terminal öffnen** (Mac: Rechtsklick auf den Ordner → Dienste → **Neues Terminal beim Ordner**). Dann starten:
    - Windows: `powershell -File .\zip.ps1`
    - Bei Fehler: Windows: `powershell -ExecutionPolicy Bypass -File .\zip.ps1`
-   - Mac: `bash zippen.sh`
+   - Mac: `bash zip.sh`
 4. Fehler? Meldung zurück in den Browser kopieren … und wieder von vorn.
 
 ## Runde 2: Mit Claude im Terminal

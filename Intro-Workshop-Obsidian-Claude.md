@@ -299,7 +299,7 @@ note: Live am Beamer vormachen: Terminal per Rechtsklick im Workshop-Ordner öff
 |---|---|
 | <kbd class="key">Tab ⇥</kbd> | ergänzt Ordner- und Dateinamen: `02` tippen, Tab, fertig |
 | <kbd class="key">↑</kbd> | holt den letzten Befehl zurück (Pfeil nach oben) |
-| <kbd class="key">Strg</kbd> + <kbd class="key">C</kbd> | bricht einen laufenden Befehl ab, auch das Terminal gerade arbeitet |
+| <kbd class="key">Strg</kbd> + <kbd class="key">C</kbd> | bricht einen laufenden Befehl ab, auch wenn das Terminal gerade arbeitet |
 
 </grid>
 
@@ -344,7 +344,7 @@ Kopiert den Text aus prompt.txt und fügt ihn bei claude.ai ein:
 
 > Kurzversion: Schreib mir ein PowerShell-Skript namens zip.ps1 /  zip.sh das aus jedem Unterordner eine ZIP-Datei macht. Vorhandene ZIP-Dateien soll es überspringen und am Ende sagen, wie viele neu sind.
 
-Skript als `zip.ps1` / `zip.sh  
+Skript als `zip.ps1` / `zip.sh`  
 in den Ordner `skript-uebung` herunterladen
 
 note: . 
@@ -362,7 +362,7 @@ Macht im Kopf eine Strichliste: Wie oft wechselt ihr das Fenster?
 
 ⏱ 12 Minuten
 
-note: Windows 10 hat kein „In Terminal öffnen“: dort Umschalt + Rechtsklick in den Ordner → „PowerShell-Fenster hier öffnen“. Nicht alle werden fertig, das ist gewollt: Es geht um das Hin und Her. Stolpersteine: (1) Claude bietet das Skript als Download an, dann landet es in „Downloads“ und muss verschoben werden. (2) Windows-Editor speichert als zippen.ps1.txt: beim Speichern Dateityp „Alle Dateien“ wählen. (3) Fragt das Skript nach dem Ordner: einen Punkt eingeben, der heißt „dieser Ordner“. (4) Kaputte Umlaute in der Ausgabe sind harmlos (PowerShell 5 liest die Datei als ANSI). (5) Blockt die IT die Ausführung: Skriptinhalt direkt ins PowerShell-Fenster einfügen.
+note: Windows 10 hat kein „In Terminal öffnen“: dort Umschalt + Rechtsklick in den Ordner → „PowerShell-Fenster hier öffnen“. Nicht alle werden fertig, das ist gewollt: Es geht um das Hin und Her. Stolpersteine: (1) Claude bietet das Skript als Download an, dann landet es in „Downloads“ und muss verschoben werden. (2) Windows-Editor speichert als zip.ps1.txt: beim Speichern Dateityp „Alle Dateien“ wählen. (3) Fragt das Skript nach dem Ordner: einen Punkt eingeben, der heißt „dieser Ordner“. (4) Kaputte Umlaute in der Ausgabe sind harmlos (PowerShell 5 liest die Datei als ANSI). (5) Blockt die IT die Ausführung: Skriptinhalt direkt ins PowerShell-Fenster einfügen.
 
 ---
 

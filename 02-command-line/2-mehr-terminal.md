@@ -43,7 +43,7 @@ grep -h "^type:" Beispiel-Wissensnetz/*.md | sort | uniq -c | sort -rn
 
 **Auflösung:** Die Ausgabe zeigt dir z. B. `3 type: Konzept`, `2 type: Tool` — auf einen Blick, welche Notiz-Arten in deinem Vault am häufigsten sind. Kein Plugin, keine KI, vier eingebaute Werkzeuge kombiniert. Genau so durchsuchen und verdichten erfahrene Nutzerinnen riesige Codebasen oder Logdateien in Sekunden, statt jede Datei einzeln zu öffnen.
 
-*Windows-Hinweis: In PowerShell funktioniert die Bestandsaufnahme ähnlich mit `Select-String -Path notizen\*.md -Pattern "^type:" | Group-Object Line | Sort-Object Count -Descending`. Für die Original-Unix-Befehle empfiehlt sich Git Bash.*
+*Windows-Hinweis: In PowerShell funktioniert die Bestandsaufnahme ähnlich mit `Select-String -Path Beispiel-Wissensnetz\*.md -Pattern "^type:" | Group-Object Line | Sort-Object Count -Descending`. Für die Original-Unix-Befehle empfiehlt sich Git Bash.*
 
 ### 2. Aus Einzelbildern ein GIF bauen: dein Pixel-Einhorn wird lebendig (Extra zum Nachlesen)
 

@@ -1,6 +1,6 @@
 # Anmeldung Obsidian-Installationsparty
 
-_(Entwurf zum Copy-Paste in CryptPad-Formular oder ein vergleichbares Tool. Antwortoptionen 3–5 sind identisch mit dem Profil im Installations-Kurs `installation-interaktiv/kurs.js` – bei Änderungen beide anpassen.)_
+_(Entwurf zum Copy-Paste in CryptPad-Formular oder ein vergleichbares Tool. Antwortoptionen 3–5 sind identisch mit dem Profil im Installations-Kurs `00_Installations-Anleitung/kurs.js` – bei Änderungen beide anpassen.)_
 
 ---
 
