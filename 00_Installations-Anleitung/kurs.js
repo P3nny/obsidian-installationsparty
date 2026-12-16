@@ -231,7 +231,7 @@ const STEPS = [
       ? "<p>Hast du den Key in Schritt B6 hinterlegt, ist nichts zu tun. Obsidian nur einmal <b>komplett schließen und neu öffnen</b>, damit es den Key sieht.</p>"
       : `<p>Programme aus dem Dock lesen den Key aus dem Terminal nicht. Darum hier noch einmal: <b>Einstellungen → Claudian → Providers → Claude Code → Environment → Custom variables</b>, eintragen (Key statt Platzhalter):</p>${code("ANTHROPIC_API_KEY=HIER-DEN-KEY-EINFÜGEN")}<p><small>Der Key liegt dann in deinem Vault. Entfernen: ${note("Claude wieder entfernen")}.</small></p>`) : ""}
     <h3>Gleich danach: auf „Safe“ stellen</h3>
-    <p>Claudian startet im <b>YOLO-Modus</b> und führt alles ohne Nachfrage aus. Schalter <b>unten rechts im Claudian-Chat</b> auf <b>Safe</b> stellen – dann fragt Claude vor jeder Änderung.</p>
+    <p>Claudian startet im <b>YOLO-Modus</b> und führt alles ohne Nachfrage aus. Schalter <b>unten rechts im Claudian-Chat</b> auf <b>Safe</b> stellen – dann fragt Claude vor dem Löschen und vor vielen Befehlen. Notizen legt es ohne Rückfrage an und ändert sie auch so.</p>
     <h3>Sicherheitsnetz</h3>
     <p><b>Einstellungen → Obsidian-Erweiterungen → Dateiwiederherstellung</b> einschalten. Wie du damit eine alte Fassung zurückholst: ${note("Dateiwiederherstellung")}.</p>
     ${fold("Antworten wirken schwach?", "<p>In Claudian <code>/model</code> eintippen und <b>Sonnet</b> mit Effort <b>Medium</b> wählen – läuft sehr zuverlässig.</p>")}` },

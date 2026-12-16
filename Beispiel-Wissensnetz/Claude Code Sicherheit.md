@@ -17,7 +17,7 @@ Die echten Risiken liegen woanders – und gegen alle hilft dasselbe:
 | **Versteckte Anweisungen** in Texten, die Claude liest (Webseiten, Web-Clips, fremde Dateien) | Claude versucht, „eingeschmuggelte“ Befehle auszuführen | Rückfragen lesen, im Zweifel **Nein**; Claudian im **Safe-Modus** |
 | **Erweiterungen aus unbekannter Quelle** (Plugins, MCP-Server) | Fremder Code bekommt Zugriff | Nur installieren, was du kennst und brauchst |
 
-Eingebaute Bremsen: Claude Code fragt vor dem Bearbeiten von Dateien und vor Befehlen nach, Internet-Befehle wie `curl` brauchen immer deine Zustimmung, und beim ersten Start in einem Ordner fragt es, ob du ihm vertraust. Anthropic sagt aber selbst: Kein System ist komplett immun.
+Eingebaute Bremsen: Claude Code fragt im Terminal vor dem Bearbeiten von Dateien und vor Befehlen nach. Claudian ändert Notizen im Safe-Modus direkt und fragt vor dem Löschen und vor vielen Befehlen. Internet-Befehle wie `curl` brauchen immer deine Zustimmung, und beim ersten Start in einem Ordner fragt es, ob du ihm vertraust. Anthropic sagt aber selbst: Kein System ist komplett immun.
 
 ## Kann ich mit Claude Code alle meine Daten löschen?
 

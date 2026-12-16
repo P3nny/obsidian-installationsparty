@@ -552,7 +552,7 @@ note: Gleich im Vault der Beweis: „Wann mache ich mit Frau Sarnowski den Kicko
 
 ![[Beispiel-Wissensnetz/bilder/claude-zusammenspiel.svg|900]]
 
-note: claude.ai = im Browser, Free reicht. Claude Code = im Terminal, arbeitet in einem Ordner. Claudian = Plugin in Obsidian, arbeitet im ganzen Vault und nutzt im Hintergrund Claude Code, darum installieren wir beides. Claudian ist ein Community-Plugin, kein offizielles Anthropic-Produkt, Oberfläche auf Englisch. Zwei Modi: Safe (fragt vor jeder Änderung, wie mittags Claude Code) und YOLO (macht einfach). Schalter unten rechts im Chat, gleich nach der Installation auf Safe stellen.
+note: claude.ai = im Browser, Free reicht. Claude Code = im Terminal, arbeitet in einem Ordner. Claudian = Plugin in Obsidian, arbeitet im ganzen Vault und nutzt im Hintergrund Claude Code, darum installieren wir beides. Claudian ist ein Community-Plugin, kein offizielles Anthropic-Produkt, Oberfläche auf Englisch. Zwei Modi: Safe (fragt vor dem Löschen und vor vielen Befehlen, Notizen ändert es direkt) und YOLO (macht einfach). Schalter unten rechts im Chat, gleich nach der Installation auf Safe stellen.
 
 ---
 
@@ -746,7 +746,7 @@ note: Bei 10–12 Personen etwa 5 Minuten. Danach offenes Ende.
 
 Graph-Ansicht nochmal öffnen: Der Punkt hängt jetzt am Netz. ⏱ 15 Minuten
 
-note: Details: 05-ki-second-brain/2-wissen-reinholen.md und 3-verdichten-und-wiederfinden.md. Safe-Modus: Claudian fragt vor jeder Änderung, das ist gewollt. Bei 2 sollte es Kundenprojekt-Lotos und Arbeitspräferenzen finden. Bei 3: Die Angebots-Idee hat mit dem Telefonat nichts zu tun. Das ist Luhmanns Prinzip, ein Gedanke pro Notiz, nur automatisiert.
+note: Details: 05-ki-second-brain/2-wissen-reinholen.md und 3-verdichten-und-wiederfinden.md. Safe-Modus: Claudian ändert Notizen direkt und fragt vor dem Löschen. Bei 2 sollte es Kundenprojekt-Lotos und Arbeitspräferenzen finden. Bei 3: Die Angebots-Idee hat mit dem Telefonat nichts zu tun. Das ist Luhmanns Prinzip, ein Gedanke pro Notiz, nur automatisiert.
 ---
 ---
 

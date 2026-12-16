@@ -39,7 +39,7 @@ Claude ist bei solchen Aufgaben zuverlässig, aber „KI-Ergebnis überfliegen" 
 - **Text unverändert?** Deine ursprünglichen Worte sollten noch da sein
 - **Keine erfundenen Links:** Zeigen die `[[...]]`-Links auf Notizen, die es wirklich gibt?
 
-*Claudian fragt vor schreibenden Zugriffen nach. Trotzdem gilt: Bevor du eine KI auf einen gewachsenen Vault loslässt, ist ein Backup eine gute Idee — siehe [[Agentische KI]] und das Bonus-Kapitel Git.*
+*Im Safe-Modus fragt Claudian vor dem Löschen und vor vielen Befehlen. Notizen ändert es direkt. Eine alte Fassung holst du mit der [[Dateiwiederherstellung]] zurück. Und bevor du eine KI auf einen gewachsenen Vault loslässt, ist ein Backup eine gute Idee — siehe [[Agentische KI]] und das Bonus-Kapitel Git.*
 
 ## 3. Wiederfinden: der Chat mit dem eigenen Notizbuch
 
