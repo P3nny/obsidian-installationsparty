@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Der Inbox-Workflow (1 Seite A4)</title>
-<!-- Zum Ausdrucken. Druckfassung: cheatsheet-inbox-a4.pdf. Grafik: helle Fassung von Beispiel-Wissensnetz/bilder/inbox-workflow.svg -->
+<!-- Zum Ausdrucken. Druckfassung: cheat-sheet-inbox-a4.pdf. Grafik: helle Fassung von Beispiel-Wissensnetz/bilder/inbox-workflow.svg -->
 <style>
 @page{size:A4;margin:11mm 13mm}
 *{box-sizing:border-box}
@@ -21,12 +21,13 @@ code{font:9.2pt Consolas,"DejaVu Sans Mono",monospace}
 svg{display:block;width:150mm;margin:2mm auto}
 td:first-child{width:24%}
 .prompt{border-left:1mm solid #7c5cd6;background:#f4f1fb;padding:1.5mm 3mm}
+.kopf{text-align:center;font-size:7.5pt;letter-spacing:.05em;color:#444;white-space:nowrap;margin:0 0 2mm;padding-bottom:1.2mm;border-bottom:.2mm solid #999}
 /* Lebkuchenfrauen aus 01-claude-im-browser/Workshop-Uhr.html */
 .lk svg{display:block;margin:0;width:100%;height:auto}
 .lk.oben{float:right;width:13mm;margin:1mm 1mm 0 4mm;transform:rotate(8deg)}
-.lk.reihe{display:flex;justify-content:space-between;align-items:flex-end;margin-top:5mm;padding:0 4mm;break-inside:avoid}
-.lk.reihe span{width:14mm}
-.lk.reihe span:nth-child(even){width:10.5mm;transform:rotate(7deg)}
+.lk.reihe{display:flex;justify-content:space-between;align-items:flex-end;margin-top:3mm;padding:0 4mm;break-inside:avoid}
+.lk.reihe span{width:11mm}
+.lk.reihe span:nth-child(even){width:8.5mm;transform:rotate(7deg)}
 .lk.reihe span:nth-child(4n+1){transform:rotate(-6deg)}
 </style>
 </head>
@@ -58,6 +59,7 @@ td:first-child{width:24%}
     </symbol>
   </defs>
 </svg>
+<p class="kopf"><b>LEBKUCHEN UND LLMs</b> · PATRICIA ENNENBACH · Technologie- und Gründerzentrum Ilmenau (TGZ) · 18.12.2026</p>
 <div class="lk oben" aria-hidden="true"><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></div>
 <h1>Der Inbox-Workflow</h1>
 <p><b>Die Idee:</b> Ihr schreibt einfach drauflos. Claude schlägt vor, wohin es gehört. Ihr gebt frei.</p>

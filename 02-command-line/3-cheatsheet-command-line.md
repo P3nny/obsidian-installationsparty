@@ -1,6 +1,6 @@
 # Cheatsheet Command Line
 
-Reine Referenz zum Nachschlagen, keine Übung. Enthält alle Befehle aus [Terminal lernen](1-terminal-lernen.html) und [[2-mehr-terminal|Mehr Terminal]]. Zum Ausdrucken: [Auswahl auf einer A4-Seite](cheatsheet-a4.pdf).
+Reine Referenz zum Nachschlagen, keine Übung. Enthält alle Befehle aus [Terminal lernen](1-terminal-lernen.html) und [[2-mehr-terminal|Mehr Terminal]]. Zum Ausdrucken: [Auswahl auf einer A4-Seite](cheat-sheet-command-line-a4.pdf).
 
 ## Tasten
 

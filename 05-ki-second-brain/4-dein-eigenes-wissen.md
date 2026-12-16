@@ -51,7 +51,7 @@ Fang klein an, fünf Notizen reichen. Struktur entsteht unterwegs. Bewährt hat 
 | Archiv | fertige Projekte |
 | Tagesnotizen | am Ende einer Sitzung: „Fass zusammen, was wir heute geschafft haben, als Tagesnotiz.“ |
 
-Zum Ausdrucken: [Der Inbox-Workflow](cheatsheet-inbox-a4.pdf) und [Obsidian und Claudian zu Hause](../04-obsidian/cheatsheet-obsidian-a4.pdf).
+Zum Ausdrucken: [Der Inbox-Workflow](cheat-sheet-inbox-a4.pdf) und [Obsidian und Claudian zu Hause](../04-obsidian/cheat-sheet-obsidian-a4.pdf).
 
 Schreib die Ordner und ihren Zweck in deine `CLAUDE.md`. Dann weiß Claude, wo was liegt, ohne jedes Mal alles durchsuchen zu müssen. Und legt Claude etwas falsch ab: „Merk dir in CLAUDE.md, dass …“
 
