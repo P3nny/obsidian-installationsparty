@@ -1,0 +1,3 @@
+Ich möchte ein Skript, das aus jedem Unterordner des aktuellen Ordners eine ZIP-Datei macht. Wenn es die ZIP-Datei schon gibt, soll es sie überspringen. Am Ende soll es sagen, wie viele ZIP-Dateien neu sind.
+
+Frag mich zuerst, welches Betriebssystem ich habe (Windows, Mac oder Linux). Schreib danach das passende Skript: zip.ps1 für Windows (PowerShell), zip.sh für Mac und Linux (Bash). Kommentiere den Code so, dass auch Einsteigerinnen ihn verstehen. Erkläre kurz, wie ich das Skript starte.

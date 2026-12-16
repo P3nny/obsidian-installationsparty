@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <g fill="#b9692f" stroke="#7a3f14" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Körper: Kopf, Arme, Rock, Beine -->
+    <circle cx="150" cy="75" r="50"/>
+    <path d="M120 120 L40 150 Q22 170 48 185 L115 175 L100 250 L45 350 Q40 380 75 380 L120 375 L150 305 L180 375 L225 380 Q260 380 255 350 L200 250 L185 175 L252 185 Q278 170 260 150 L180 120 Z"/>
+  </g>
+  <!-- Rock -->
+  <path d="M112 215 Q150 235 188 215 L215 300 Q150 325 85 300 Z" fill="#f4a6c0" stroke="#c2587f" stroke-width="4"/>
+  <!-- Zuckerguss: Haare, Schleife, Rock-Rand, Knöpfe -->
+  <path d="M105 55 Q150 15 195 55 Q180 40 150 38 Q120 40 105 55Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  <g fill="#fff">
+    <path d="M150 112 L128 100 L128 124 Z M150 112 L172 100 L172 124 Z" fill="#e0457b"/>
+    <circle cx="150" cy="112" r="6" fill="#e0457b"/>
+    <path d="M50 160 Q60 172 70 164 Q80 176 90 168" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <path d="M250 160 Q240 172 230 164 Q220 176 210 168" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <path d="M90 300 Q150 328 210 300" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 12"/>
+    <path d="M62 350 L100 350 M200 350 L238 350" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"/>
+  </g>
+  <circle cx="150" cy="150" r="7" fill="#c0392b"/><circle cx="150" cy="185" r="7" fill="#2e8b57"/>
+  <!-- Gesicht -->
+  <circle cx="132" cy="72" r="5" fill="#3b2012"/><circle cx="168" cy="72" r="5" fill="#3b2012"/>
+  <path d="M130 90 Q150 108 170 90" fill="none" stroke="#3b2012" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="118" cy="88" r="7" fill="#f4a6c0" opacity=".8"/><circle cx="182" cy="88" r="7" fill="#f4a6c0" opacity=".8"/>
+</svg>

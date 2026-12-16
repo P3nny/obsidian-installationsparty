@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workshop-Uhr</title>
+<meta name="claude:search" content="Eine Countdown-Uhr für Workshops mit Schnellwahl für 1, 12, 15 und 30 Minuten, Pause und Reset. Im Hintergrund fällt Schnee, am unteren Rand tanzen Lebkuchenfrauen. Weihnachtlich, dunkelblau, für Beamer geeignet. Auch: Timer, Stoppuhr, Weihnachts-Timer.">
+<style>
+:root{--ink:#fff6e5;--brown:#c27b3c;--deep:#7a431a;--red:#d63f3f;--green:#2f8f5b}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:"Fredoka",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:linear-gradient(180deg,#0b1736 0%,#1a2f63 55%,#2c4a86 100%);overflow:hidden}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap">
+</head>
+<body>
+
+<!-- Hintergrund: Sterne -->
+<style>
+.stars{position:fixed;inset:0;z-index:0;background-image:
+radial-gradient(1.5px 1.5px at 12% 18%,#fff9 50%,transparent 51%),
+radial-gradient(1.5px 1.5px at 78% 12%,#fff9 50%,transparent 51%),
+radial-gradient(1px 1px at 40% 8%,#fff8 50%,transparent 51%),
+radial-gradient(1px 1px at 90% 38%,#fff8 50%,transparent 51%),
+radial-gradient(1.5px 1.5px at 24% 42%,#fff7 50%,transparent 51%),
+radial-gradient(1px 1px at 60% 30%,#fff8 50%,transparent 51%)}
+</style>
+<div class="stars" aria-hidden="true"></div>
+
+<!-- Lebkuchenfrau als wiederverwendbares Symbol -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="gb-shape">
+      <line x1="40" y1="68" x2="16" y2="84"/>
+      <line x1="60" y1="68" x2="84" y2="84"/>
+      <line x1="42" y1="106" x2="40" y2="130"/>
+      <line x1="58" y1="106" x2="60" y2="130"/>
+      <polygon points="38,64 62,64 74,108 26,108"/>
+      <circle cx="50" cy="34" r="17"/>
+    </g>
+    <symbol id="gingerbread" viewBox="0 0 100 140">
+      <use href="#gb-shape" fill="#7a431a" stroke="#7a431a" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+      <use href="#gb-shape" fill="#c98a4b" stroke="#c98a4b" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Zuckerguss -->
+      <path d="M26.5 106 q4.4 6 8.8 0 t8.8 0 t8.8 0 t8.8 0 t8.8 0" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M43 65 q7 6 14 0" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="16" cy="84" r="3.2" fill="#fff"/><circle cx="84" cy="84" r="3.2" fill="#fff"/>
+      <circle cx="40" cy="130" r="3.4" fill="#fff"/><circle cx="60" cy="130" r="3.4" fill="#fff"/>
+      <circle cx="50" cy="77" r="2.8" fill="#d63f3f"/><circle cx="50" cy="89" r="2.8" fill="#2f8f5b"/><circle cx="50" cy="99" r="2.8" fill="#d63f3f"/>
+      <circle cx="44" cy="32" r="2.2" fill="#4a2410"/><circle cx="56" cy="32" r="2.2" fill="#4a2410"/>
+      <circle cx="39.5" cy="38" r="3" fill="#ff9aa8" opacity=".8"/><circle cx="60.5" cy="38" r="3" fill="#ff9aa8" opacity=".8"/>
+      <path d="M44 39 Q50 45 56 39" fill="none" stroke="#4a2410" stroke-width="2" stroke-linecap="round"/>
+      <path d="M50 18 L40 11 L40 24 Z M50 18 L60 11 L60 24 Z" fill="#d63f3f"/>
+      <circle cx="50" cy="18" r="3" fill="#a82828"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- Lebkuchenfrauen -->
+<style>
+.gb-row{position:fixed;left:0;right:0;bottom:0;height:34vh;z-index:1;pointer-events:none}
+.gb{position:absolute;bottom:2.2vh;transform-origin:50% 100%;animation:sway 3.2s ease-in-out infinite;filter:drop-shadow(0 6px 8px #0006)}
+.gb svg{display:block;width:100%;height:auto;aspect-ratio:100/140}
+.gb.flip svg{transform:scaleX(-1)}
+@keyframes sway{0%,100%{transform:rotate(-5deg) translateY(0)}50%{transform:rotate(5deg) translateY(-2.2vh)}}
+.gb:nth-child(1){left:3%;width:clamp(70px,10vw,150px);animation-delay:-.4s}
+.gb:nth-child(2){left:17%;width:clamp(50px,7vw,105px);animation-delay:-1.6s;bottom:4vh;opacity:.9}
+.gb:nth-child(3){left:31%;width:clamp(80px,11vw,165px);animation-delay:-2.4s}
+.gb:nth-child(4){left:48%;width:clamp(55px,7.5vw,110px);animation-delay:-.9s;bottom:4.5vh;opacity:.9}
+.gb:nth-child(5){left:61%;width:clamp(75px,10.5vw,155px);animation-delay:-2s}
+.gb:nth-child(6){left:77%;width:clamp(50px,7vw,105px);animation-delay:-1.2s;bottom:4vh;opacity:.9}
+.gb:nth-child(7){left:88%;width:clamp(70px,9.5vw,145px);animation-delay:-2.8s}
+@media (max-width:640px){.gb:nth-child(2),.gb:nth-child(4),.gb:nth-child(6){display:none}
+.gb:nth-child(3){left:38%}.gb:nth-child(5){left:62%}.gb:nth-child(7){left:84%}}
+.ground{position:fixed;left:0;right:0;bottom:0;height:9vh;z-index:2;pointer-events:none}
+.ground svg{width:100%;height:100%;display:block}
+</style>
+<div class="gb-row" aria-hidden="true">
+  <div class="gb"><svg><use href="#gingerbread"/></svg></div>
+  <div class="gb flip"><svg><use href="#gingerbread"/></svg></div>
+  <div class="gb"><svg><use href="#gingerbread"/></svg></div>
+  <div class="gb flip"><svg><use href="#gingerbread"/></svg></div>
+  <div class="gb flip"><svg><use href="#gingerbread"/></svg></div>
+  <div class="gb"><svg><use href="#gingerbread"/></svg></div>
+  <div class="gb flip"><svg><use href="#gingerbread"/></svg></div>
+</div>
+<div class="ground" aria-hidden="true">
+  <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 50 C120 20 240 70 380 45 S640 15 800 48 S1100 75 1240 40 S1400 30 1440 45 V120 H0Z" fill="#f4f8ff"/><path d="M0 75 C200 55 360 95 560 72 S960 50 1160 78 S1360 70 1440 72 V120 H0Z" fill="#dbe7fb"/></svg>
+</div>
+
+<!-- Schnee -->
+<style>
+#snow{position:fixed;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+</style>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<!-- Uhr -->
+<style>
+main{position:relative;z-index:4;height:100dvh;display:grid;place-items:center;padding:16px 16px 22vh}
+.panel{width:min(94vw,560px);padding:clamp(18px,4vw,34px);border-radius:32px;background:#0b1736b8;border:1.5px solid #ffffff2e;box-shadow:0 20px 60px #0008,inset 0 1px 0 #ffffff22;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);text-align:center;transition:box-shadow .3s}
+h1{margin:0 0 4px;font-size:clamp(1.1rem,3.4vw,1.4rem);font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#ffd9a0}
+h1 span{display:inline-block;margin:0 .3em}
+.dial{position:relative;width:min(70vw,330px);aspect-ratio:1;margin:10px auto 6px}
+.dial svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.track{fill:none;stroke:#ffffff1c;stroke-width:9}
+.bar{fill:none;stroke:#ffb25c;stroke-width:9;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset .25s linear,stroke .3s}
+.readout{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#time{font-size:clamp(3.2rem,15vw,5.6rem);font-weight:600;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:.02em;text-shadow:0 2px 18px #ffb25c55}
+#status{margin-top:8px;font-size:1.05rem;color:#cfdcff;min-height:1.5em}
+.panel.warn #time{color:#ff8f8f;animation:pulse 1s ease-in-out infinite}
+.panel.warn .bar{stroke:#ff6b6b}
+.panel.done{box-shadow:0 0 0 3px #ff6b6b,0 0 60px #ff6b6baa,0 20px 60px #0008;animation:flash .7s ease-in-out infinite alternate}
+.panel.done #time{color:#ffe08a}
+.panel.switch{box-shadow:0 0 0 3px #5fd69a,0 0 60px #5fd69aaa,0 20px 60px #0008;animation:flashg .6s ease-in-out infinite alternate}
+@keyframes flashg{to{box-shadow:0 0 0 3px #b8ffd8,0 0 90px #5fd69acc,0 20px 60px #0008}}
+@keyframes pulse{50%{opacity:.55}}
+@keyframes flash{to{box-shadow:0 0 0 3px #ffd36b,0 0 90px #ffd36bcc,0 20px 60px #0008}}
+.presets{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}
+button{font:inherit;cursor:pointer;border:0;color:inherit}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.preset{padding:14px 4px;border-radius:18px;background:linear-gradient(180deg,#e0a066,#c27b3c);color:#3a1d08;font-weight:600;font-size:clamp(1.05rem,3.6vw,1.35rem);box-shadow:0 5px 0 #7a431a,0 10px 18px #0005;transition:transform .12s,box-shadow .12s}
+.preset small{display:block;font-size:.62em;font-weight:500;opacity:.8}
+.preset:hover{transform:translateY(-2px)}
+.preset:active,.preset[aria-pressed="true"]{transform:translateY(4px);box-shadow:0 1px 0 #7a431a,0 4px 8px #0005}
+.preset[aria-pressed="true"]{background:linear-gradient(180deg,#ffd9a0,#f0b46c)}
+.ctrl{display:flex;justify-content:center;gap:10px;margin-top:20px;flex-wrap:wrap}
+.ctrl button{padding:10px 20px;border-radius:999px;background:#ffffff1a;border:1.5px solid #ffffff3a;font-size:1rem;transition:background .15s}
+.ctrl button:hover:not(:disabled){background:#ffffff33}
+.ctrl button:disabled{opacity:.4;cursor:default}
+#pause{background:var(--green);border-color:#58c58b}
+#pause:hover:not(:disabled){background:#38a56c}
+</style>
+<main>
+  <section class="panel" id="panel">
+    <h1><span aria-hidden="true">❄</span>Workshop-Uhr<span aria-hidden="true">❄</span></h1>
+    <div class="dial">
+      <svg viewBox="0 0 300 300" aria-hidden="true">
+        <circle class="track" cx="150" cy="150" r="138"/>
+        <circle class="bar" id="bar" cx="150" cy="150" r="138" pathLength="100"/>
+        <circle id="mark" cx="12" cy="150" r="9" fill="#fff" stroke="#d63f3f" stroke-width="4" style="display:none"/>
+      </svg>
+      <div class="readout">
+        <div id="time" role="timer" aria-label="Restzeit">00:00</div>
+        <div id="status" aria-live="polite">Wähle eine Dauer</div>
+      </div>
+    </div>
+    <div class="presets" role="group" aria-label="Dauer wählen">
+      <button class="preset" data-min="1" aria-pressed="false">1<small>Min</small></button>
+      <button class="preset" data-min="12" aria-pressed="false">12<small>Min</small></button>
+      <button class="preset" data-min="15" aria-pressed="false">15<small>Min</small></button>
+      <button class="preset" data-min="30" aria-pressed="false">30<small>Min</small></button>
+    </div>
+    <div class="ctrl">
+      <button id="pause" disabled>Pause</button>
+      <button id="reset" disabled>Zurücksetzen</button>
+      <button id="full">Vollbild</button>
+    </div>
+  </section>
+</main>
+
+<script>
+(function(){
+  /* ---------- Uhr ---------- */
+  var panel=document.getElementById('panel'),timeEl=document.getElementById('time'),
+      statusEl=document.getElementById('status'),bar=document.getElementById('bar'),
+      pauseBtn=document.getElementById('pause'),resetBtn=document.getElementById('reset'),
+      fullBtn=document.getElementById('full'),presets=[].slice.call(document.querySelectorAll('.preset'));
+  var total=0,left=0,end=0,running=false,finished=false,timer=null,audio=null;
+  var SWITCH_AT={12:6*60000};           /* Dauer (Min) -> Klingeln nach so viel verstrichener Zeit (ms) */
+  var switchAt=0,switchDone=false,switchTimer=null,mark=document.getElementById('mark');
+
+  function fmt(ms){var s=Math.ceil(ms/1000),m=Math.floor(s/60);s=s%60;return String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+  function render(){
+    if(running)left=Math.max(0,end-Date.now());
+    timeEl.textContent=fmt(left);
+    bar.style.strokeDashoffset=total?100*(1-left/total):100;
+    panel.classList.toggle('warn',total>0&&!finished&&left>0&&left<=10000);
+    panel.classList.toggle('done',finished);
+    document.title=total?(finished?'Zeit ist um! – Workshop-Uhr':fmt(left)+' – Workshop-Uhr'):'Workshop-Uhr';
+    if(running&&switchAt&&!switchDone&&total-left>=switchAt)halfway();
+    if(running&&left<=0)finish();
+  }
+  function halfway(){
+    switchDone=true;bell();
+    panel.classList.add('switch');setStatus('Wechsel! 🔄');
+    clearTimeout(switchTimer);
+    switchTimer=setTimeout(function(){
+      panel.classList.remove('switch');
+      if(running)setStatus('Läuft …');
+    },6000);
+  }
+  function setStatus(t){statusEl.textContent=t}
+  function tick(){render()}
+  function start(min){
+    unlock();clearInterval(timer);
+    total=min*60000;left=total;end=Date.now()+total;running=true;finished=false;
+    switchAt=SWITCH_AT[min]||0;switchDone=false;panel.classList.remove('switch');clearTimeout(switchTimer);
+    mark.style.display=switchAt?'block':'none';
+    presets.forEach(function(b){b.setAttribute('aria-pressed',String(+b.dataset.min===min))});
+    pauseBtn.disabled=false;resetBtn.disabled=false;pauseBtn.textContent='Pause';
+    setStatus(switchAt?'Läuft … Wechsel nach '+switchAt/60000+' Min':'Läuft …');timer=setInterval(tick,200);render();
+  }
+  function pause(){
+    if(finished||!total)return;
+    if(running){running=false;left=Math.max(0,end-Date.now());clearInterval(timer);pauseBtn.textContent='Weiter';setStatus('Pausiert')}
+    else{unlock();end=Date.now()+left;running=true;pauseBtn.textContent='Pause';setStatus('Läuft …');timer=setInterval(tick,200)}
+    render();
+  }
+  function reset(){
+    clearInterval(timer);running=false;finished=false;total=0;left=0;
+    switchAt=0;switchDone=false;clearTimeout(switchTimer);panel.classList.remove('switch');mark.style.display='none';
+    presets.forEach(function(b){b.setAttribute('aria-pressed','false')});
+    pauseBtn.disabled=true;resetBtn.disabled=true;pauseBtn.textContent='Pause';
+    setStatus('Wähle eine Dauer');render();
+  }
+  function finish(){
+    running=false;finished=true;left=0;clearInterval(timer);
+    pauseBtn.disabled=true;setStatus('Zeit ist um! 🔔');render();bell();
+  }
+  /* ---------- Klingel ---------- */
+  function unlock(){
+    try{
+      var AC=window.AudioContext||window.webkitAudioContext;
+      if(!audio&&AC)audio=new AC();
+      if(audio&&audio.state==='suspended')audio.resume();
+    }catch(e){}
+  }
+  function bell(){
+    if(!audio)return;
+    try{
+      var notes=[880,1108.7,1318.5,1108.7,880,1108.7,1318.5],t0=audio.currentTime+.05;
+      notes.forEach(function(f,i){
+        var o=audio.createOscillator(),g=audio.createGain(),t=t0+i*.32;
+        o.type='sine';o.frequency.value=f;
+        g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.28,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+.6);
+        o.connect(g);g.connect(audio.destination);o.start(t);o.stop(t+.65);
+      });
+    }catch(e){}
+  }
+  presets.forEach(function(b){b.addEventListener('click',function(){start(+b.dataset.min)})});
+  pauseBtn.addEventListener('click',pause);
+  resetBtn.addEventListener('click',reset);
+  fullBtn.addEventListener('click',function(){
+    try{
+      if(document.fullscreenElement){document.exitFullscreen()}
+      else{var p=document.documentElement.requestFullscreen();if(p&&p.catch)p.catch(function(){})}
+    }catch(e){}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();pause()}
+  });
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)render()});
+  render();
+
+  /* ---------- Schnee ---------- */
+  var cv=document.getElementById('snow'),ctx=cv.getContext('2d'),flakes=[],W=0,H=0,dpr=1,
+      still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function size(){
+    dpr=Math.min(window.devicePixelRatio||1,2);W=innerWidth;H=innerHeight;
+    cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    var n=Math.min(260,Math.round(W*H/7500));
+    while(flakes.length<n)flakes.push(make(true));
+    flakes.length=n;
+  }
+  function make(anywhere){
+    var r=Math.random()*3+1;
+    return{x:Math.random()*W,y:anywhere?Math.random()*H:-10,r:r,v:.35+r*.32,ph:Math.random()*6.28,sw:.4+Math.random()*.9,a:.45+Math.random()*.5};
+  }
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    for(var i=0;i<flakes.length;i++){
+      var f=flakes[i];
+      ctx.globalAlpha=f.a;ctx.fillStyle='#fff';
+      ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,6.283);ctx.fill();
+      if(still)continue;
+      f.ph+=.012*f.sw;f.y+=f.v;f.x+=Math.sin(f.ph)*.6+.12;
+      if(f.y>H+10||f.x>W+10){flakes[i]=make(false);if(f.x>W+10)flakes[i].x=Math.random()*W}
+    }
+    ctx.globalAlpha=1;
+    if(!still)requestAnimationFrame(draw);
+  }
+  addEventListener('resize',function(){size();if(still)draw()});
+  size();draw();
+})();
+</script>
+</body>
+</html>

@@ -7,7 +7,7 @@ progress: true
 defaultTemplate: "[[Intro-Folien-Vorlage]]"
 ---
 
-![[notizen/bilder/Lebkuchen und LLMs im Gründungszentrum.png|700]]
+![[Beispiel-Wissensnetz/bilder/Lebkuchen und LLMs im Gründungszentrum.png|700]]
 
 note: Browser auf 67%
 
@@ -15,7 +15,7 @@ note: Browser auf 67%
 
 ## Schön, dass ihr dabei seid
 
-![[notizen/bilder/me_twinkle.gif|300]]
+![[Beispiel-Wissensnetz/bilder/me_twinkle.gif|300]]
 
 ---
 
@@ -25,9 +25,27 @@ note: Browser auf 67%
 - kennt ihr die Command Line, die Kommandozentrale eures Rechners
 - arbeitet Claude direkt auf euren Rechnern – und ihr behaltet die Kontrolle
 - sortiert Claude euer Wissen in Obsidian
-- habt ihr die wunderbaren Frauen im Raum kennengelernt und neue Netzwerke geschmiedet
 
-note: .
+note: 
+
+---
+
+<grid drag="100 14" drop="0 7">
+## Außerdem …
+</grid>
+
+<grid drag="48 70" drop="3 25" align="left" style="font-size:0.8em">
+
+- lernt die wunderbaren Frauen im Raum kennen
+- schmiedet neue Netzwerke
+- habt Mut euren eigenen Kopf und Rechner zu benutzen
+- beim Rest hilft euch die KI 
+
+</grid>
+
+<grid drag="46 75" drop="52 22">
+![[Beispiel-Wissensnetz/bilder/Laptop mit Gehirn und Warntext.png]]
+</grid>
 
 ---
 
@@ -51,7 +69,7 @@ note: .
 - Voraussetzungslos: Es ist ok, kein Grundwissen zu haben
 - Gerne per Du
 
-![[notizen/bilder/keine_panik.png|250]]
+![[Beispiel-Wissensnetz/bilder/keine_panik.png|250]]
 
 ---
 
@@ -65,7 +83,8 @@ Falls noch kein Konto: Jetzt eines machen.
 
 <p style="font-size:1.6em; margin-top:1em;"><strong>https://claude.ai/new</strong></p>
 
-note: Wer noch kein Konto hat, legt es jetzt an. Zeige ich im Browser. Handzeichen: Wer hat Pro/Max? Wer nicht, bekommt mittags einen Workshop-Key oder einen der 5 Plätze im Browser (Weg 2). Jetzt schon notieren, wer was braucht.
+note: Wer noch kein Konto hat, legt es jetzt an. Zeige ich im Browser. Handzeichen: Wer hat Pro/Max? Wer nicht, bekommt mittags einen Workshop-Key oder einen der 5 Plätze im Browser (Weg 2). 
+Jetzt schon notieren, wer was braucht.
 
 ---
 
@@ -86,7 +105,7 @@ note: Wer noch kein Konto hat, legt es jetzt an. Zeige ich im Browser. Handzeich
 </grid>
 
 <grid drag="53 75" drop="46 22">
-![[notizen/bilder/claude_einstellungen.png]]
+![[Beispiel-Wissensnetz/bilder/claude_einstellungen.png]]
 </grid>
 
 note: Direktlink Datenschutz: claude.ai/settings/data-privacy-controls. Zeige ich im Browser.
@@ -97,14 +116,9 @@ note: Direktlink Datenschutz: claude.ai/settings/data-privacy-controls. Zeige ic
 ## Kennenlernen mit Claude
 
 1. Öffne **claude.ai/new**
-2. Tippe ein:
+2. Tippe ein, deine Webseite erscheint dann rechts
 
 > Interview mich mit vier Fragen, eine nach der anderen: Name, beruflicher Hintergrund, Erfahrung mit KI, ein Fun Fact. Bau daraus eine kleine Webseite, die mich vorstellt.
-
-3. Rechts erscheint deine Webseite. Gefällt dir etwas nicht? Sag es Claude: „Im Hintergrund soll es schneiden. Farben schwarz und pink.“
-4. Fertig? Herunterladen und im Browser öffnen
-
-⏱ 10 Minuten · Schreib nur, was alle sehen dürfen
 
 note: 
 
@@ -122,28 +136,26 @@ note: Kurz live zeigen, ca. 2 Min. (1) Claude zeigt die Webseite **rechts neben 
 <!-- .slide: style="font-size:0.7em" -->
 ## Kennenlernen mit Claude
 
-1. Öffne **claude.ai/new**
-2. Tippe ein:
+1. Arbeitet zu zweit
+2. Öffne **claude.ai/new**
+3. Tippe ein, lasse deine Nachbarin ausfüllen 
+4.  Webseite erscheint dann rechts
 
 > Interview mich mit vier Fragen, eine nach der anderen: Name, beruflicher Hintergrund, Erfahrung mit KI, ein Fun Fact. Bau daraus eine kleine Webseite, die mich vorstellt.
 
-3. Rechts erscheint deine Webseite. Gefällt dir etwas nicht? Sag es Claude: „Mach es bunter“
-4. Fertig? Herunterladen und im Browser öffnen
+Bonus-Übung: Mach es weihnachtlich: „Im Hintergrund soll es schneiden. Farben schwarz und pink.“
+Fertig? Herunterladen und im Browser öffnen
 
-⏱ 10 Minuten · Schreib nur, was alle sehen dürfen
-
-note: Jede arbeitet mit eigenem Konto, damit am Ende alle ein funktionierendes Free-Konto haben.
+⏱ 6 min pro Person 
 
 ---
 
-## Galerierundgang
+## Gegenseitig vorstellen
 
-1. Laptops offen lassen
-2. 5 Minuten herumgehen und die anderen Seiten anschauen
-3. Runde: Stell dich mit deiner Seite in 1 Minute vor
-4. Hat Dich etwas an Claudes Arbeit überrascht?
+1. Stelle deine Nachbarin und ihre Seite in 1 Minute vor
+2. Hat Dich etwas an Claudes Arbeit überrascht?
 
-note: Nach den 10 Min. Bauzeit. Rundgang 5 Min., Runde ca. 12 Min.
+note: Nach 15 Min. Bauzeit. Runde ca. 15 Min.
 
 ---
 
@@ -164,19 +176,20 @@ note: Quellen: Anthropic, Agent Skills (claude.com/blog/skills) und Claude Docs,
 
 ---
 
-<!-- .slide: style="font-size:0.75em" -->
+<!-- .slide: style="font-size:0.7em" -->
 ## Übung: Tabellen mit Claude
 
+1. Öffne **claude.ai/new**
+2. Tippe ein, deine Webseite erscheint dann rechts
 > Erstelle eine Excel-Tabelle für eine Lebkuchen-Backaktion: Zutaten, Menge, Preis, Summe.
 
-1. Ändern: „Verdopple die Mengen.“
-2. Herunterladen und öffnen
-3. Umwandeln: „Mach daraus ein PDF zum Ausdrucken auf A4.“
-4. Vergleicht mit eurer Nachbarin: Ist eure Tabelle gleich?
+3. Verdopple die Mengen: In claude oder herunterladen und in Excel
+4. Umwandeln: „Mach daraus ein PDF zum Ausdrucken auf A4.“
+5. Vergleicht mit eurer Nachbarin: Ist eure Tabelle gleich?
 
-⏱ 15 Minuten
+⏱ 5 Minuten
 
-note: Ca. 20 Min. mit Nachbesprechung. Herunterladen: Auf die Datei-Karte im Chat klicken → Download-Symbol. Kein Excel installiert? Die Vorschau im Browser reicht, LibreOffice geht auch. Auflösung zu Punkt 4: nächste Folie.
+note: Ca. 10 Min. mit Nachbesprechung
 
 ---
 
@@ -186,7 +199,6 @@ note: Ca. 20 Min. mit Nachbesprechung. Herunterladen: Auf die Datei-Karte im Cha
 Ein Sprachmodell wählt jedes nächste Wort nach **Wahrscheinlichkeit** und würfelt dabei ein Stück weit. Darum unterscheiden sich Zutaten, Mengen, Preise und Spaltennamen von Mal zu Mal.
 
 Daraus folgt:
-
 - **Ergebnisse immer prüfen**
 - **Immer gleiches Ergebnis nötig?** Lasst Claude ein Programm schreiben. Ein Programm macht bei jedem Lauf genau dasselbe.
 
@@ -197,19 +209,29 @@ note: Überleitung zur Skript-Übung: Genau so ein Programm bauen wir gleich.
 <!-- .slide: style="font-size:0.65em" -->
 ## Den eigenen Rechner neu benutzen 1: Command Line
 
-Um besser zu verstehen, wie Claude auf eurem Rechner arbeitet, lernen wir jetzt die **Command Line**, das Terminal, kennen.
+Um besser zu verstehen, wie Claude auf eurem Rechner arbeitet, lernen wir jetzt die **Command Line** / das Terminal kennen:
 
-1. Workshop-Ordner herunterladen: 
+Workshop-Ordner herunterladen: 
 > **github.com/P3nny/obsidian-installationsparty**
 
-2.  → grüner Button **Code** → **Download ZIP**, dann entpacken (Windows: Rechtsklick → Alle extrahieren)
-3. Im Workshop-Ordner `02-command-line` öffnen, dann `1-terminal-lernen.html` doppelklicken (öffnet sich im Browser)
-4. Abschnitte 1–3: System wählen, Terminal öffnen, Spielplatz
+- → grüner Button **Code** 
+- → **Download ZIP**
+- → in **Downloads** speichern  
+- → entpacken (Windows: Rechtsklick → Alle extrahieren)
 
-⏱ 30 Minuten
+note: Odner-Inhalt zeigen, Ordner 00-05 kurz erklären
 
-note: Abschnitt 7 „Befehle einschätzen“ kommt nach der Mittagspause bei Sicherheit (Block 6). Die übrigen Abschnitte sind zum Nachlesen.
+---
+<!-- .slide: style="font-size:0.65em" -->
+## Den eigenen Rechner neu benutzen 1: Command Line
 
+3. Im Workshop-Ordner 
+	- `02-command-line` öffnen
+	-  dann `1-terminal-lernen.html` doppelklicken (öffnet sich im Browser)
+
+⏱ bis Teil 5 einschließlich - 20 Minuten
+
+note: file:///home/p3nny/00_obsidian-installationsparty/00_Installations-Anleitung/index.html#A1 zeigen, da ist screenshot zum Download 
 ---
 
 <grid drag="100 14" drop="0 8" style="font-size:0.7em">
@@ -269,11 +291,15 @@ note: Live am Beamer vormachen: Terminal per Rechtsklick im Workshop-Ordner öff
 
 <grid drag="90 50" drop="5 26" style="font-size:0.65em">
 
+<style>
+.key { display:inline-block; min-width:1.6em; padding:0.15em 0.6em; border:2px solid #aaa; border-bottom-width:5px; border-radius:0.35em; background:#2a2a3a; color:#fff; font-family:inherit; font-weight:bold; text-align:center; }
+</style>
+
 | Taste | Was sie tut |
 |---|---|
-| **Tab** | ergänzt Ordner- und Dateinamen: `02` tippen, Tab, fertig |
-| **Pfeil nach oben** | holt den letzten Befehl zurück |
-| **Strg + C** | bricht einen laufenden Befehl ab, auch wenn Claude gerade arbeitet |
+| <kbd class="key">Tab ⇥</kbd> | ergänzt Ordner- und Dateinamen: `02` tippen, Tab, fertig |
+| <kbd class="key">↑</kbd> | holt den letzten Befehl zurück (Pfeil nach oben) |
+| <kbd class="key">Strg</kbd> + <kbd class="key">C</kbd> | bricht einen laufenden Befehl ab, auch das Terminal gerade arbeitet |
 
 </grid>
 
@@ -284,9 +310,18 @@ Alle Tasten und Befehle: `1-terminal-lernen.html`, Abschnitt 4 · `3-cheatsheet-
 note: Live vormachen: im Terminal `cd 02` + Tab, dann Pfeil nach oben. Strg + C ist der Notausgang, den wir nachmittags bei Claude Code wieder brauchen.
 
 ---
+## Befehle einschätzen
+
+Jetzt bitte in der Terminal Übung folgenden Abschnitt bearbeiten
+
+> 7. Befehle einschätzen 
+
+⏱ 5 Minuten
+
+---
 
 <!-- .slide: style="font-size:0.8em" -->
-## Warum jetzt wieder in den Browser?
+## Zurück in den Browser
 
 Ein Befehl im Terminal ist **weg, sobald das Fenster zu ist**.
 
@@ -303,25 +338,27 @@ note: Brücke vom Spielplatz zur Übung. Der Spielplatz hat gezeigt, wie Befehle
 <!-- .slide: style="font-size:0.65em" -->
 ## Übung: Fotos archivieren
 
-Im Ordner `skript-uebung` liegen 12 Foto-Ordner. Aus jedem soll eine ZIP-Datei werden, mit einem Skript, das nächstes Jahr wieder läuft.
+Im Ordner `skript-uebung` liegen 12 Foto-Ordner. Aus jedem soll eine ZIP-Datei werden, damit ihr sie zu Weihnachten per Mail verschicken könnt. Für die .zip schreibt ihr jetzt ein Skript, das nächstes Jahr wieder läuft.
 
-In claude.ai eintippen:
+Kopiert den Text aus prompt.txt und fügt ihn bei claude.ai ein:
 
-> Schreib mir ein PowerShell-Skript namens zippen.ps1 (Mac: bash-Skript namens zippen.sh), das aus jedem Unterordner eine ZIP-Datei macht. Den Ordner will ich beim Start angeben. Vorhandene ZIP-Dateien soll es überspringen und am Ende sagen, wie viele neu sind.
+> Kurzversion: Schreib mir ein PowerShell-Skript namens zip.ps1 /  zip.sh das aus jedem Unterordner eine ZIP-Datei macht. Vorhandene ZIP-Dateien soll es überspringen und am Ende sagen, wie viele neu sind.
 
-note: Diese Folie nur kurz zeigen, dann weiter: Die nächste Folie bleibt während der Übung stehen.
+Skript als `zip.ps1` / `zip.sh  
+in den Ordner `skript-uebung` herunterladen
+
+note: . 
 
 ---
 
 <!-- .slide: style="font-size:0.68em" -->
 ## Skript starten
 
-1. Skript als `zippen.ps1` (Mac: `zippen.sh`) in den Ordner `skript-uebung` herunterladen
-2. Terminal im Ordner `skript-uebung` öffnen: Ordner im Explorer/Finder öffnen → Rechtsklick → **In Terminal öffnen** (Mac: Rechtsklick auf den Ordner → Dienste → **Neues Terminal beim Ordner**)
-3. Windows: `powershell -ExecutionPolicy Bypass -File .\zippen.ps1`<br>Mac: `bash zippen.sh`
-4. Fehler? Meldung zurück an Claude, und wieder von vorn
+1. Terminal im Ordner `skript-uebung` öffnen: Ordner im Explorer/Finder öffnen → Rechtsklick → **In Terminal öffnen** (Mac: Rechtsklick auf den Ordner → Dienste → **Neues Terminal beim Ordner**)
+2. Windows: `powershell -ExecutionPolicy Bypass -File .\zip.ps1`<br>Mac: `bash zip.sh`
+3. Fehler? Meldung zurück an Claude, und wieder von vorn
 
-Macht eine Strichliste: Wie oft wechselt ihr das Fenster?
+Macht im Kopf eine Strichliste: Wie oft wechselt ihr das Fenster?
 
 ⏱ 12 Minuten
 
@@ -329,60 +366,50 @@ note: Windows 10 hat kein „In Terminal öffnen“: dort Umschalt + Rechtsklick
 
 ---
 
-## Mittagspause
-
-Wie oft habt ihr das Fenster gewechselt?
-
-Nach der Pause erledigt Claude das selbst, direkt auf eurem Rechner.
-
-**Weiter um 12:45**
-
-note: Die Strichlisten kurz per Handzeichen abfragen („Wer hatte mehr als fünf?“). Das ist die Brücke zu Block 6 und zu Runde 2 in Block 8.
+## 5 Minuten Pause
 
 ---
 
 # Claude auf deinem Rechner
 
-note: Blöcke 6–8 nach der Mittagspause: agentische KI, Sicherheit, Claude CLI installieren, Skript-Übung Runde 2
 
 ---
 
 <!-- .slide: style="font-size:0.75em" -->
 ## Chatbot oder Agent?
 
-**Heute Vormittag: Chatbot.** Claude schreibt das Skript. Ihr kopiert, speichert, startet und tragt Fehler zurück. Ihr seid Claudes Hände. (2022–2024)
+**Bislang: Chatbot.** Claude schreibt das Skript. Ihr kopiert, speichert, startet und tragt Fehler zurück. Ihr seid Claudes Hände. (2022–2024)
 
-
-Wie ein Koch, der Rezepte vorliest.
+Claude: Wie ein Koch, der Rezepte vorliest.
 
 **Gleich: Agent.** Claude Code schaut selbst in eure Ordner, schreibt das Skript, startet es, liest die Fehlermeldung und verbessert, bis es läuft. (Seit 2025) 
 
+Claude: Steht als Koch **in der Küche** und benutzt Werkzeuge.
 
-Der Koch **steht in der Küche** und benutzt Werkzeuge.
-
-note: Anknüpfen an die Strichlisten vor der Pause. Hintergrund-Folien (Vorgeschichte, Lösungsheft, MCP, Vibe Coding, Beispiel Webseite) sind ausgeblendet (data-visibility="hidden") und stehen am Ende der Präsentation, für den Online-Workshop wieder einblendbar. Definition für Nachfragen: [[Agentische KI]].
-
----
-
-<!-- .slide: style="font-size:0.68em" -->
-## Erlauben oder nicht?
-
-Claude Code fragt, bevor es einen Befehl ausführt. Was antwortet ihr?
-
-1. `ls`
-2. `Compress-Archive 2026-01 2026-01.zip`
-3. `rm -rf *` (Windows: `Remove-Item -Recurse *`)
-
-Wer unsicher ist: Nein sagen und Claude fragen, was der Befehl tut.
-
-Auch Agenten irren sich: 2025 hat ein KI-Agent trotz Anweisung eine Datenbank gelöscht. Die Rückfrage ist eure Bremse.
-
-<small>Mehr Beispiele für Wartezeiten: `1-terminal-lernen.html`, Abschnitt 7 „Befehle einschätzen“</small>
-
-note: Per Handzeichen abstimmen. Windows-Rechner ohne Git Bash zeigen PowerShell-Befehle, darum steht Remove-Item daneben. Datenbank-Beispiel: Replit, Juli 2025 (Realitätscheck-Folie ist ausgeblendet). (1) liest nur, ja. (2) legt eine ZIP-Datei im Übungsordner an, ja, genau das wollen wir nachher. (3) löscht alles im aktuellen Ordner ohne Rückfrage: Nein! Wer unsicher ist: Nein sagen und Claude fragen, was der Befehl tut.
+note: 
 
 ---
+## Claude Code  
 
+**Claude Code** ist ein KI-gestützter Coding-Assistent, der Dateien liest, sie bearbeitet und Code-Befehle ausführt. 
+Claude Code ist ein **agentisches Coding-Werkzeug**, der nicht nur Code vorschlägt, sondern mehrstufige Aufgaben eigenständig in deinem Projekt erledigt.
+
+---
+## Den eigenen Rechner neu benutzen 2: Claude Code
+
+**Ziel:** Im Terminal `claude` eintippen, und Claude antwortet.
+
+---
+## Sicherheitshinweis
+
+Wir installieren jetzt gleich Claude Code so, dass ihr Claude direkt in eurem Terminal aufrufen könnt.
+
+Ihr wisst jetzt, dass das Terminal sehr viel Macht hat. Damit geht auch große Verantwortung einher. 
+Im sicheren Rahmen sehen wir uns gemeinsam an, was möglich ist.
+
+Wem das zu heikel ist: Wir können Claude Code am Ende des Workshops wieder **löschen**. 
+
+---
 <!-- .slide: style="font-size:0.7em" -->
 ## Sicherheitsnetz
 
@@ -394,47 +421,35 @@ Claude Code läuft **auf eurem Rechner, mit euren Rechten**.
 - **Installationsbefehle nur aus der Anleitung**, Vorsicht mit Foren oder Chats
 - **Keine Passwörter oder Kundendaten** in Ordner oder Chat
 
-Mehr Abschottung: Claude arbeitet auf externen Servern mit Sicherheitsnetz (Harness)
-
-<small>[[Claude Code Sicherheit]] · [[Claude Code Datenfluss]] · [[Claude wieder entfernen]]</small>
+Wenn ihr das dauerhaft und viel nutzen wollt: Claude Code arbeitet sicherer in Virtuellen Maschinen (VM) oder auf externen Servern mit Sicherheitsnetz (Harness). Sprecht mit eurer IT. 
 
 ---
+<!-- .slide: style="font-size:0.68em" -->
+## Erlauben oder nicht?
 
-<!-- .slide: style="font-size:0.62em" -->
-## Den eigenen Rechner neu benutzen 2: Claude Code
+Claude Code fragt, bevor es einen Befehl ausführt. Was antwortet ihr?
 
-**Ziel:** Im Terminal `claude` eintippen, und Claude antwortet.
+1. `ls`
+2. `Compress-Archive 2026-01 2026-01.zip`
+3. `rm -rf *` (Windows: `Remove-Item -Recurse *`)
 
-<split even gap="3">
+Wer unsicher ist: Nein sagen und Claude fragen, was der Befehl tut.
 
-<div>
+---
+## Alternativen
 
-**Weg 1: Auf eurem Rechner installieren**
+- **Umgebung im Browser:** Im Workshop Bescheid sagen – du bekommst Adresse und Zugangsdaten für eine fertig eingerichtete Umgebung (6 Plätze).
+- **Workshop-Key:** Du bekommst einen Key für den Tag per E-Mail. Dann installierst du ganz normal und hinterlegst den Key später.
 
-Anleitung: 
->**obsidian-installationsparty.netlify.app**
+---
+## Installation
 
-Schritte **B4 bis B6**
+>00_obsidian-installationsparty/00_Installations-Anleitung/index.html
 
-Braucht Claude Pro/Max oder einen Workshop-Key. Free reicht hier nicht.
+Für Claude Code (und später Claude in Obsidian) braucht es ein Pro/Max-Abo oder einen API-Key. Das kostenlose claude.ai-Konto reicht nicht. 
 
-</div>
+⏱ 20 Minuten 
 
-<div>
-
-**Weg 2: Fertige Umgebung im Browser**
-
-Kein Abo, Firmenrechner oder die Installation klemmt? Sagt Bescheid, ihr bekommt Adresse und Zugangsdaten.
-
-*5 Plätze*
-
-</div>
-
-</split>
-
-⏱ 30 Minuten · Wartezeit? `1-terminal-lernen.html`, Abschnitt 7
-
-note: Weg 2 = Hetzner-Instanzen (Einrichtung offen, siehe Plan). Zugangsdaten nur per privater Nachricht, eine Person pro Instanz. Wer nach 15 Minuten noch hängt: auf Weg 2 wechseln statt warten. Teil A (Obsidian) und B7 (Claudian) kommen erst in Block 10, im Kurs einfach überspringen.
 ---
 
 <!-- .slide: style="font-size:0.7em" -->
@@ -450,9 +465,14 @@ note: Weg 2 = Hetzner-Instanzen (Einrichtung offen, siehe Plan). Zugangsdaten nu
 5. Rückfragen lesen, wie bei „Erlauben oder nicht?“
 6. Eine ZIP-Datei löschen: „Lass das Skript nochmal laufen.“
 
-Strichliste: Wie oft wechselt ihr diesmal das Fenster? ⏱ 12 Minuten
+ ⏱ 12 Minuten
 
-note: Erwartung zu 6: Nur die fehlende ZIP-Datei wird neu erstellt. Mac/Windows müssen nicht mehr gesagt werden, Claude sieht das System selbst. Wer in Runde 1 nicht fertig wurde, hat nichts zu löschen.
+note: 
+
+---
+## MITTAGSPAUSE 
+
+![[Beispiel-Wissensnetz/bilder/lebkuchenfrau.svg|260]]
 
 ---
 
@@ -560,7 +580,7 @@ note: PDF beschreibt nur Positionen und Schriftgrößen. Dass „Einkaufsliste�
 </grid>
 
 <grid drag="30 50" drop="66 30">
-![[notizen/bilder/vault.png|260]]
+![[Beispiel-Wissensnetz/bilder/vault.png|260]]
 </grid>
 
 note: Gleich im Vault der Beweis: „Wann mache ich mit Frau Sarnowski den Kickoff?“ Die Antwort steht in keiner Notiz allein. Rückgriff auf „Chatbot oder Agent?“: Claude Code braucht einen Ordner, in dem es arbeiten kann. Obsidian liefert den Ordner. Hintergrund für Nachfragen: Karpathy-Kreislauf (sammeln, verdichten, fragen, zurücklegen) und Tom Liu („der Engpass ist die Fleißarbeit nach dem Lesen“), beide in Clippings/ und Kapitel 5, Teil 3.
@@ -640,7 +660,7 @@ note: Workshop-Key-Nutzerinnen unter Windows: Key ist seit B6 dauerhaft gesetzt,
 ## Rundgang durch euren Vault
 
 1. Links die Ordner: `01` bis `05` sind die Kapitel von heute
-2. `notizen/Agentische KI` öffnen, einen Link anklicken
+2. `Beispiel-Wissensnetz/Agentische KI` öffnen, einen Link anklicken
 3. **Graph-Ansicht**: Strg + G (Mac: Cmd + G)
 4. **Rückverweise** in der rechten Seitenleiste: Wer verlinkt auf diese Notiz?
 5. Claudian öffnen (Symbol in der linken Leiste) und fragen: „Was steht in diesem Vault?“
@@ -685,7 +705,7 @@ note: Die Pointe: Claude hat die Regel selbst eingetragen, und beim zweiten Mal 
 <!-- .slide: style="font-size:0.7em" -->
 ## Aus roh wird Wissen
 
-`notizen/Rohnotiz-Telefonat-Lotos.md` öffnen, dann die Graph-Ansicht: ein einsamer Punkt. In Claudian nacheinander:
+`Beispiel-Wissensnetz/Rohnotiz-Telefonat-Lotos.md` öffnen, dann die Graph-Ansicht: ein einsamer Punkt. In Claudian nacheinander:
 
 1. *„Ergänze in Rohnotiz-Telefonat-Lotos.md ein Frontmatter mit type und status, passend zum Inhalt. Lass den Text unverändert.“*
 2. *„Welche bestehenden Notizen im Vault passen inhaltlich dazu? Setz passende Links im Text.“*

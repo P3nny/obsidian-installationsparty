@@ -64,7 +64,7 @@ Installation siehe [[00-installation#Teil B: Claude Code und Claudian|Installati
 
 Ein Second Brain ist kein Lesezeichen-Archiv. Das Wertvollste darin sind die eigenen Gedanken — und die entstehen selten in schöner Form.
 
-**Öffne `notizen/Rohnotiz-Telefonat-Lotos.md`.** So sehen echte Notizen aus: hastig getippt, klein geschrieben, kein Frontmatter, keine Links, mittendrin ein Gedanke, der eigentlich gar nichts mehr mit dem Telefonat zu tun hat.
+**Öffne `Beispiel-Wissensnetz/Rohnotiz-Telefonat-Lotos.md`.** So sehen echte Notizen aus: hastig getippt, klein geschrieben, kein Frontmatter, keine Links, mittendrin ein Gedanke, der eigentlich gar nichts mehr mit dem Telefonat zu tun hat.
 
 **Übung:** Öffne die Graph-Ansicht aus Kapitel 4. Die Rohnotiz hängt als einzelner Punkt völlig ohne Verbindung da — obwohl sie inhaltlich klar zu `Kundenprojekt-Lotos` gehört und ein Termin-Thema anspricht, zu dem es längst eine Notiz gibt.
 

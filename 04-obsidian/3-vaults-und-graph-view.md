@@ -1,6 +1,6 @@
 # Vaults & Graph-Ansicht
 
-Im Ordner **`notizen/`** liegen bereits fertige Notizen in deinem Vault. Fünf davon (`Obsidian.md`, `Zettelkasten.md`, `Second Brain.md`, `OKF.md`, `Second Brain KI-Workflow.md`) sind schon teilweise untereinander verlinkt — die letzten drei Verbindungen baust du in diesem Kapitel selbst auf.
+Im Ordner **`Beispiel-Wissensnetz/`** liegen bereits fertige Notizen in deinem Vault. Fünf davon (`Obsidian.md`, `Zettelkasten.md`, `Second Brain.md`, `OKF.md`, `Second Brain KI-Workflow.md`) sind schon teilweise untereinander verlinkt — die letzten drei Verbindungen baust du in diesem Kapitel selbst auf.
 
 *So sieht ein Link im Rohtext aus: Ganz unten in `Zettelkasten.md` steht `Baut die Grundlage für das Prinzip des [[Second Brain]].` Schau ihn dir kurz an — genauso legst du gleich deine eigenen an.*
 

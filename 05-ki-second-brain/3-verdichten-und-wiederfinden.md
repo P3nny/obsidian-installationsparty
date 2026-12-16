@@ -10,7 +10,7 @@ Vier Bewegungen — probier jede einmal aus.
 
 ## 1. Verdichten: aus roh wird strukturiert
 
-Drei getrennte Prompts, damit du jede Fähigkeit einzeln siehst. Nimm dafür `notizen/Rohnotiz-Telefonat-Lotos.md`.
+Drei getrennte Prompts, damit du jede Fähigkeit einzeln siehst. Nimm dafür `Beispiel-Wissensnetz/Rohnotiz-Telefonat-Lotos.md`.
 
 | Prompt an Claudian | Was du beobachten sollst |
 |---|---|
@@ -26,7 +26,7 @@ Drei getrennte Prompts, damit du jede Fähigkeit einzeln siehst. Nimm dafür `no
 
 Ein 2000-Wörter-Artikel im Vault ist noch kein Wissen, sondern nur ein Text, den du jetzt woanders nicht liest. Nimm einen der Clips aus `Clippings/`:
 
-> „Lies den Clip in `Clippings/` über das Second Brain mit Claude Code. Schreib mir eine Zusammenfassung in fünf Sätzen an den Anfang der Notiz — und leg für die zwei, drei zentralen Begriffe daraus je eine eigene kurze Notiz in `notizen/` an, verlinkt mit dem Clip."
+> „Lies den Clip in `Clippings/` über das Second Brain mit Claude Code. Schreib mir eine Zusammenfassung in fünf Sätzen an den Anfang der Notiz — und leg für die zwei, drei zentralen Begriffe daraus je eine eigene kurze Notiz in `Beispiel-Wissensnetz/` an, verlinkt mit dem Clip."
 
 **Worauf du achten kannst:** Danach steht in deinem Vault nicht mehr ein Artikel, sondern ein kleines Netz — Quelle, Zusammenfassung, Begriffe. Genau so wächst so ein System: nicht durch mehr Dateien, sondern durch mehr Verbindungen zwischen ihnen.
 
@@ -83,7 +83,7 @@ Mehr ist der Kreislauf nicht. Der Unterschied zu einem Ordner voller Dateien lie
 
 ## Bonus: Die Konventionen nicht bei jeder Frage neu erklären
 
-Dir ist wahrscheinlich aufgefallen: Du erklärst Claude in jedem Prompt aufs Neue, was `type` bedeutet oder wo `notizen/` liegt. Das muss nicht sein.
+Dir ist wahrscheinlich aufgefallen: Du erklärst Claude in jedem Prompt aufs Neue, was `type` bedeutet oder wo `Beispiel-Wissensnetz/` liegt. Das muss nicht sein.
 
 Liegt eine Datei namens **`CLAUDE.md`** im Vault-Root, liest Claude Code sie automatisch bei **jeder** Session — ganz ohne Befehl, ganz ohne Prompt. In diesem Vault liegt schon eine: Öffne `CLAUDE.md` im Hauptordner. Sie hat die ganze Zeit im Hintergrund mitgewirkt, ohne dass du sie bemerkt hast.
 

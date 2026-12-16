@@ -1,5 +1,5 @@
 # Installations-Kurs: installation-interaktiv/index.html. Veröffentlicht wird das Repo-Root,
-# damit der Kurs die Bilder aus notizen/bilder/ ohne Kopien nutzen kann.
+# damit der Kurs die Bilder aus Beispiel-Wissensnetz/bilder/ ohne Kopien nutzen kann.
 [build]
   publish = "."
 

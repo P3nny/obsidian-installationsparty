@@ -48,7 +48,7 @@ Dieser Workshop ist aus dem Kurs ["AI Done Right"](https://www.skool.com/aidoner
 
 ## Über die Organisatorin
 
-<img src="notizen/bilder/me_twinkle.gif" width="120" alt="Pixel-Avatar von Patricia">
+<img src="Beispiel-Wissensnetz/bilder/me_twinkle.gif" width="120" alt="Pixel-Avatar von Patricia">
 
 Ich baue mittelfristig ein Angebot als Coachin auf, das Frauen* und TIN*-Personen die Data- und Coding-Literacy vermittelt, die sie brauchen, um bei der KI-Transformation mitzugestalten statt nur zuzuschauen. Diese Installationsparty ist ein erster Schritt davon — niederschwellig, aber fordernd genug, um wirklich etwas mitzunehmen. [Patricia Ennenbach](https://www.linkedin.com/in/patricia-ennenbach/)
 

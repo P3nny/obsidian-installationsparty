@@ -3,7 +3,7 @@
 ## Konventionen
 - Jede Notiz bekommt im Frontmatter mindestens `type` (z. B. Projekt, Konzept, Präferenz).
 - Geprüfte Erkenntnisse zusätzlich `status: draft` oder `status: stable`.
-- Begriffsnotizen liegen in `notizen/`, verknüpft über `[[Wikilinks]]`.
+- Begriffsnotizen liegen in `Beispiel-Wissensnetz/`, verknüpft über `[[Wikilinks]]`.
 
 ## Wie du mir helfen sollst
 - Beim Anlegen neuer Notizen: passenden `type` wählen, mit bestehenden Notizen verlinken, wo es inhaltlich passt.

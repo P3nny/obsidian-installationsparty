@@ -33,10 +33,10 @@ grep -r "OKF" . --include="*.md" | sort
 **Jetzt eine Nummer größer — eine echte Bestandsaufnahme deines Second Brains:**
 
 ```
-grep -h "^type:" notizen/*.md | sort | uniq -c | sort -rn
+grep -h "^type:" Beispiel-Wissensnetz/*.md | sort | uniq -c | sort -rn
 ```
 
-- `grep -h "^type:" notizen/*.md` = durchsucht jede Notiz im Ordner nach der Frontmatter-Zeile `type:`, `-h` unterdrückt die Dateinamen in der Ausgabe
+- `grep -h "^type:" Beispiel-Wissensnetz/*.md` = durchsucht jede Notiz im Ordner nach der Frontmatter-Zeile `type:`, `-h` unterdrückt die Dateinamen in der Ausgabe
 - `sort` = bringt gleiche Werte nebeneinander — Voraussetzung, damit `uniq` sie erkennt
 - `uniq -c` = zählt, wie oft jeder `type`-Wert vorkommt
 - `sort -rn` = sortiert nach dieser Zahl, absteigend (`r` = reverse, `n` = numerisch)
@@ -49,7 +49,7 @@ grep -h "^type:" notizen/*.md | sort | uniq -c | sort -rn
 
 ![[code4girls.png|150]]
 
-Mit dem Werkzeug **ImageMagick** lässt sich aus einer Reihe von Bildern in Sekunden eine Animation basteln. Im Vault liegen unter `notizen/bilder/marie/` schon 24 fertige Frames eines Pixel-Einhorns (`marie_0.png` bis `marie_23.png`) — die baust du jetzt zu einem laufenden GIF zusammen.[^1]
+Mit dem Werkzeug **ImageMagick** lässt sich aus einer Reihe von Bildern in Sekunden eine Animation basteln. Im Vault liegen unter `Beispiel-Wissensnetz/bilder/marie/` schon 24 fertige Frames eines Pixel-Einhorns (`marie_0.png` bis `marie_23.png`) — die baust du jetzt zu einem laufenden GIF zusammen.[^1]
 
 **So soll's am Ende aussehen:**
 
@@ -57,7 +57,7 @@ Mit dem Werkzeug **ImageMagick** lässt sich aus einer Reihe von Bildern in Seku
 
 **Installation:** siehe [[00-installation-bonus#Schritt 11: Werkzeuge für die Spaß-Übungen|Installation, Teil D, Schritt 11]] — dort auch die Variante ohne Adminrechte ([[Ohne Adminrechte]]).
 
-**Übung:** Wechsle zunächst in `/notizen/bilder/marie` (mit `cd` oder im Explorer/Finder auf den Ordner `notizen/bilder/marie` klicken und „Im Terminal öffnen"), dann baue die Animation:
+**Übung:** Wechsle zunächst in `/Beispiel-Wissensnetz/bilder/marie` (mit `cd` oder im Explorer/Finder auf den Ordner `Beispiel-Wissensnetz/bilder/marie` klicken und „Im Terminal öffnen"), dann baue die Animation:
 
 ```
 convert -delay 60 -loop 0 marie_{0..23}.png mariechen.gif
@@ -71,7 +71,7 @@ convert -delay 60 -loop 0 marie_{0..23}.png mariechen.gif
 
 *Windows-Hinweis: `{0..23}` ist eine Bash-Funktion und läuft nur in Git Bash, nicht in PowerShell/cmd — für diese Übung brauchst du also Git Bash ([[00-installation-bonus#Schritt 10: Ein besseres Windows-Terminal|Installation, Schritt 10]]).*
 
-**Auflösung:** Im Ordner `notizen/bilder/marie/` liegt jetzt `mariechen.gif` — einfach in Obsidians Dateiliste anklicken und deinem Einhorn beim Laufen zuschauen.
+**Auflösung:** Im Ordner `Beispiel-Wissensnetz/bilder/marie/` liegt jetzt `mariechen.gif` — einfach in Obsidians Dateiliste anklicken und deinem Einhorn beim Laufen zuschauen.
 
 ### 3. Eine sprechende Kuh: `cowsay` (optional — überspring das gerne, wenn's nicht klappt)
 

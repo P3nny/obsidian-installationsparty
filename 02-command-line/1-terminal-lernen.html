@@ -306,7 +306,7 @@ ol.plain, ul.plain { margin: 0; padding-left: 1.2rem; display: flex; flex-direct
     ]},
     { id: 'vault', title: 'Vault-Übung', items: [
       { t: 'Alle Stellen mit "OKF" finden', why: 'Wechsle vorher in deinen Vault-Ordner. Das Ergebnis wird alphabetisch sortiert.', ps: 'Get-ChildItem -Recurse -Filter *.md | Select-String "OKF"', cmd: 'findstr /s /i /n "OKF" *.md', u: 'grep -r "OKF" . --include="*.md" | sort' },
-      { t: 'Bestandsaufnahme: Wie viele Notizen pro Typ?', why: 'Kombiniert Werkzeuge mit Pipes. Zählt die Zeilen "type:" im Frontmatter und sortiert nach Häufigkeit.', ps: 'Select-String -Path notizen\\*.md -Pattern "^type:" | Group-Object Line | Sort-Object Count -Descending', cmd: null, cmdNa: 'In cmd gibt es dafür keine einfache Kombination. Nimm PowerShell oder Git Bash.', u: 'grep -h "^type:" notizen/*.md | sort | uniq -c | sort -rn', note: 'Das Ergebnis zeigt zum Beispiel "3 type: Konzept". Kein Plugin und keine KI, nur eingebaute Werkzeuge.' }
+      { t: 'Bestandsaufnahme: Wie viele Notizen pro Typ?', why: 'Kombiniert Werkzeuge mit Pipes. Zählt die Zeilen "type:" im Frontmatter und sortiert nach Häufigkeit.', ps: 'Select-String -Path notizen\\*.md -Pattern "^type:" | Group-Object Line | Sort-Object Count -Descending', cmd: null, cmdNa: 'In cmd gibt es dafür keine einfache Kombination. Nimm PowerShell oder Git Bash.', u: 'grep -h "^type:" Beispiel-Wissensnetz/*.md | sort | uniq -c | sort -rn', note: 'Das Ergebnis zeigt zum Beispiel "3 type: Konzept". Kein Plugin und keine KI, nur eingebaute Werkzeuge.' }
     ]},
     { id: 'change', title: 'Ändern', items: [
       { t: 'Ordner anlegen', ps: 'mkdir testordner', cmd: 'mkdir testordner', u: 'mkdir testordner' },

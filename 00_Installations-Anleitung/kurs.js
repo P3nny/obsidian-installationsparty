@@ -2,8 +2,8 @@
 // Inhalte stehen ausschließlich hier (00-installation.md verlinkt nur noch).
 
 const REPO = "https://github.com/P3nny/obsidian-installationsparty";
-const IMG = "../notizen/bilder/";
-const note = (name) => `<a href="${REPO}/blob/main/notizen/${encodeURIComponent(name)}.md" target="_blank" rel="noopener">${name}</a>`;
+const IMG = "../Beispiel-Wissensnetz/bilder/";
+const note = (name) => `<a href="${REPO}/blob/main/Beispiel-Wissensnetz/${encodeURIComponent(name)}.md" target="_blank" rel="noopener">${name}</a>`;
 const KEY = "installationsparty-kurs";
 
 // ---------- Profil ----------

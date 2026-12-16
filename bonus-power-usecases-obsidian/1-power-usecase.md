@@ -8,7 +8,7 @@ Für genau solche Fragen braucht es nicht zwingend eine KI. Obsidian bringt daf�
 
 ## Rahmenerzählung
 
-Stell dir vor, die fünf Notizen aus dem Ordner `notizen/` (`Obsidian`, `Zettelkasten`, `Second Brain`, `OKF`, `KI-Workflow`) sind Teil der Wissensbasis einer Solo-Beraterin. Sie nutzt sie, um Konzepte für Kundinnen nachzuschlagen und wiederzuverwenden.
+Stell dir vor, die fünf Notizen aus dem Ordner `Beispiel-Wissensnetz/` (`Obsidian`, `Zettelkasten`, `Second Brain`, `OKF`, `KI-Workflow`) sind Teil der Wissensbasis einer Solo-Beraterin. Sie nutzt sie, um Konzepte für Kundinnen nachzuschlagen und wiederzuverwenden.
 
 ## Feature 1: Templates — Konsistenz durch Vorlagen pro Notiz-Typ
 
@@ -42,8 +42,8 @@ Es gibt eine Externe Erweiterung namens **„Cron"** (`obsidian-cron`), das Obsi
 
 Zwei weitere native Bordmittel, kurz erwähnt — kein Muss, aber gut zu wissen, dass es sie gibt:
 
-- **Bases** filtert und sortiert Notizen nach Frontmatter-Feldern und zeigt sie als Tabelle — eine kleine Datenbank-Ansicht ganz ohne Plugin. Fertiges Beispiel zum Anschauen: `notizen/beispiel-base.base`.
-- **Canvas** ist ein unendliches Whiteboard: Notizen, Text-Karten und Bilder frei platzieren und mit Pfeilen verbinden. Anders als die Graph-Ansicht (automatisch aus Links berechnet) ist Canvas manuell und räumlich — gut für Brainstorming oder um einen Workflow zu skizzieren. Fertiges Beispiel: `notizen/beispiel-canvas.canvas` — dieselben fünf Notizen wie in der Graph-Ansicht aus Kapitel 3, nur räumlich statt automatisch angeordnet, plus eine Kommentar-Karte.
+- **Bases** filtert und sortiert Notizen nach Frontmatter-Feldern und zeigt sie als Tabelle — eine kleine Datenbank-Ansicht ganz ohne Plugin. Fertiges Beispiel zum Anschauen: `Beispiel-Wissensnetz/beispiel-base.base`.
+- **Canvas** ist ein unendliches Whiteboard: Notizen, Text-Karten und Bilder frei platzieren und mit Pfeilen verbinden. Anders als die Graph-Ansicht (automatisch aus Links berechnet) ist Canvas manuell und räumlich — gut für Brainstorming oder um einen Workflow zu skizzieren. Fertiges Beispiel: `Beispiel-Wissensnetz/beispiel-canvas.canvas` — dieselben fünf Notizen wie in der Graph-Ansicht aus Kapitel 3, nur räumlich statt automatisch angeordnet, plus eine Kommentar-Karte.
 
 ---
 
