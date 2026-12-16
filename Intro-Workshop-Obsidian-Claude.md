@@ -55,8 +55,8 @@ note:
 
 - **10:00** Kennenlernen – mit KI
 - **10:45** Claude im Browser, Terminal
-- **ca. 12:00** Kurze Pause, Mittagessen bestellen
-- **12:05** Claude auf deinem Rechner
+- **ca. 11:50** Kurze Pause, Mittagessen bestellen
+- **12:00** Claude auf deinem Rechner, Obsidian installieren
 - **ca. 12:45** Mittagspause
 - **13:30** Claude schreibt und startet das Skript selbst
 - **13:45** Obsidian: dein Wissensspeicher
@@ -74,6 +74,8 @@ note:
 - Gerne per Du
 
 ![[Beispiel-Wissensnetz/bilder/keine_panik.png|250]]
+
+Wer hat kein Claude pro Abo? Wer darf nichts installieren?
 
 ---
 
@@ -147,19 +149,19 @@ note: Kurz live zeigen, ca. 2 Min. (1) Claude zeigt die Webseite **rechts neben 
 
 > Interview mich mit vier Fragen, eine nach der anderen: Name, beruflicher Hintergrund, Erfahrung mit KI, ein Fun Fact. Bau daraus eine kleine Webseite, die mich vorstellt.
 
-Bonus-Übung: Mach es weihnachtlich: „Im Hintergrund soll es schneiden. Farben schwarz und pink.“
+Bonus-Übung: Mach es weihnachtlich: „Im Hintergrund soll es schneien. Farben schwarz und pink.“
 Fertig? Herunterladen und im Browser öffnen
 
-⏱ 6 min pro Person 
+⏱ 6 min pro Person, dann tauschen
 
 ---
 
 ## Gegenseitig vorstellen
 
-1. Stelle deine Nachbarin und ihre Seite in 1 Minute vor
+1. Stelle deine Nachbarin und ihre Seite in 30 Sekunden vor
 2. Hat Dich etwas an Claudes Arbeit überrascht?
 
-note: Nach 15 Min. Bauzeit. Runde ca. 15 Min.
+note: Nach 15 Min. Bauzeit. Runde ca. 10 Min., Workshop-Uhr: Knopf „30 Sek“.
 
 ---
 
@@ -184,7 +186,7 @@ note: Quellen: Anthropic, Agent Skills (claude.com/blog/skills) und Claude Docs,
 ## Übung: Tabellen mit Claude
 
 1. Öffne **claude.ai/new**
-2. Tippe ein, deine Webseite erscheint dann rechts
+2. Tippe ein, deine Tabelle erscheint dann rechts
 > Erstelle eine Excel-Tabelle für eine Lebkuchen-Backaktion: Zutaten, Menge, Preis, Summe.
 
 3. Verdopple die Mengen: In claude oder herunterladen und in Excel
@@ -219,52 +221,17 @@ note: Überleitung zur Skript-Übung: Genau so ein Programm bauen wir gleich.
 
 Um besser zu verstehen, wie Claude auf eurem Rechner arbeitet, lernen wir jetzt die **Command Line** / das Terminal kennen:
 
-Workshop-Ordner herunterladen: 
-> **github.com/P3nny/obsidian-installationsparty**
+1. **github.com/P3nny/obsidian-installationsparty** → grüner Button **Code** → **Download ZIP** → in **Downloads** speichern
+2. Entpacken: Windows Rechtsklick → **Alle extrahieren**, Mac Doppelklick
+3. `obsidian-installationsparty-main` öffnen. Windows: gibt es zweimal, **den inneren nehmen**
+4. `02-command-line` öffnen, `1-terminal-lernen.html` doppelklicken (öffnet sich im Browser)
 
-- → grüner Button **Code** 
-- → **Download ZIP**
-- → in **Downloads** speichern  
-- → entpacken (Windows: Rechtsklick → Alle extrahieren)
+**Richtig angekommen?** Im Ordner liegen `01-claude-im-browser`, `02-command-line` … Das ist euer Ordner für den ganzen Tag.<br>
+**Steht in der Adresszeile „OneDrive“?** Ordner nach **Downloads** verschieben.
 
-note: Odner-Inhalt zeigen, Ordner 00-05 kurz erklären
+⏱ 25 Minuten, bis Abschnitt 5 einschließlich · **Bonus:** Abschnitt 7 „Befehle einschätzen“
 
----
-<!-- .slide: style="font-size:0.65em" -->
-## Den eigenen Rechner neu benutzen 1: Command Line
-
-3. Im Workshop-Ordner 
-	- `02-command-line` öffnen
-	-  dann `1-terminal-lernen.html` doppelklicken (öffnet sich im Browser)
-
-⏱ bis Teil 5 einschließlich - 25 Minuten
-
-note: file:///home/p3nny/00_obsidian-installationsparty/00_Installations-Anleitung/index.html#A1 zeigen, da ist screenshot zum Download 
----
-
-<grid drag="100 14" drop="0 8" style="font-size:0.7em">
-## Wo liegt was?
-</grid>
-
-<grid drag="90 44" drop="5 22" style="font-size:0.52em">
-
-| | Ordner | |
-|---|---|---|
-| 1 | **Downloads** | dort landet die ZIP |
-| 2 | **obsidian-installationsparty-main** | nach „Alle extrahieren“ |
-| 3 | **obsidian-installationsparty-main** | Windows: noch einmal, **den inneren nehmen** |
-| 4 | **02-command-line** | |
-| 5 | **1-terminal-lernen.html** | doppelklicken, öffnet sich im Browser |
-
-</grid>
-
-<grid drag="90 22" drop="5 72" style="font-size:0.55em">
-**Richtig angekommen?** Im Workshop-Ordner siehst du `01-claude-im-browser`, `02-command-line`, `03-claude-code` … Das ist ab jetzt euer Ordner für den ganzen Tag.
-
-**Steht in der Adresszeile „OneDrive“?** Dann den Ordner nach **Downloads** verschieben.
-</grid>
-
-note: Live am Beamer vormachen, langsam: ZIP laden, im Explorer Downloads öffnen, Rechtsklick → Alle extrahieren → Extrahieren, in den inneren Ordner, 02-command-line, Doppelklick auf 1-terminal-lernen.html. Den Browser-Tab offen lassen. Mac: Doppelklick auf die ZIP reicht, dort gibt es nur einen Ordner. OneDrive: Firmenrechner verschieben Dokumente und Desktop oft dorthin. Dann sperrt OneDrive beim Hochladen Dateien (Claude meldet „Zugriff verweigert“) und Pfade werden zu lang. Downloads liegt fast nie in OneDrive.
+note: Live am Beamer vormachen, langsam: ZIP laden, Downloads öffnen, Alle extrahieren, innerer Ordner, 02-command-line, Doppelklick. Ordner 00–05 kurz erklären. Screenshot zum Download: Kurs, Schritt A1. Browser-Tab offen lassen. OneDrive: Firmenrechner verschieben Dokumente und Desktop oft dorthin. Dann sperrt OneDrive beim Hochladen Dateien (Claude meldet „Zugriff verweigert“) und Pfade werden zu lang.
 
 ---
 
@@ -318,15 +285,6 @@ Alle Tasten und Befehle: `1-terminal-lernen.html`, Abschnitt 4 · `3-cheatsheet-
 note: Live vormachen: im Terminal `cd 02` + Tab, dann Pfeil nach oben. Strg + C ist der Notausgang, den wir nachmittags bei Claude Code wieder brauchen.
 
 ---
-## Befehle einschätzen
-
-Jetzt bitte in der Terminal Übung folgenden Abschnitt bearbeiten
-
-> 7. Befehle einschätzen 
-
-⏱ 5 Minuten
-
----
 
 <!-- .slide: style="font-size:0.8em" -->
 ## Zurück in den Browser
@@ -363,7 +321,8 @@ note: .
 ## Skript starten
 
 1. Terminal im Ordner `skript-uebung` öffnen: Ordner im Explorer/Finder öffnen → Rechtsklick → **In Terminal öffnen** (Mac: Rechtsklick auf den Ordner → Dienste → **Neues Terminal beim Ordner**)
-2. Windows: `powershell -ExecutionPolicy Bypass -File .\zip.ps1`<br>Mac: `bash zip.sh`
+2. Windows: 
+		> `powershell -File .\zip.ps1`<br> Bei Fehler: `powershell -ExecutionPolicy Bypass -File .\zip.ps1`<br>Mac: `bash zip.sh`
 3. Fehler? Meldung zurück an Claude, und wieder von vorn
 
 Macht im Kopf eine Strichliste: Wie oft wechselt ihr das Fenster?
@@ -380,7 +339,7 @@ Jetzt Mittagessen bestellen: **bravo-pizza-ilmenau.de/menue**
 
 Eigenes Essen dabei? Eine Mikrowelle gibt es im Haus.
 
-note: Bestellung ca. 12:00, Essen ca. 12:45. In dieser Pause auch die Workshop-Keys verschicken.
+note: Bestellung ca. 11:50, Essen ca. 12:45. In dieser Pause auch die Workshop-Keys verschicken.
 
 ---
 
@@ -396,38 +355,17 @@ note: Bestellung ca. 12:00, Essen ca. 12:45. In dieser Pause auch die Workshop-K
 
 Claude: Wie ein Koch, der Rezepte vorliest.
 
-**Gleich: Agent.** Claude Code schaut selbst in eure Ordner, schreibt das Skript, startet es, liest die Fehlermeldung und verbessert, bis es läuft. (Seit 2025) 
+**Gleich: Agent.** **Claude Code** läuft in eurem Terminal. Es schaut selbst in eure Ordner, schreibt das Skript, startet es, liest die Fehlermeldung und verbessert, bis es läuft. (Seit 2025) 
 
 Claude: Steht als Koch **in der Küche** und benutzt Werkzeuge.
 
 note: 
 
 ---
-## Claude Code  
-
-**Claude Code** ist ein KI-gestützter Coding-Assistent, der Dateien liest, sie bearbeitet und Code-Befehle ausführt. 
-Claude Code ist ein **agentisches Coding-Werkzeug**, der nicht nur Code vorschlägt, sondern mehrstufige Aufgaben eigenständig in deinem Projekt erledigt.
-
----
-## Den eigenen Rechner neu benutzen 2: Claude Code
-
-**Ziel:** Im Terminal `claude` eintippen, und Claude antwortet.
-
----
-## Sicherheitshinweis
-
-Wir installieren jetzt gleich Claude Code so, dass ihr Claude direkt in eurem Terminal aufrufen könnt.
-
-Ihr wisst jetzt, dass das Terminal sehr viel Macht hat. Damit geht auch große Verantwortung einher. 
-Im sicheren Rahmen sehen wir uns gemeinsam an, was möglich ist.
-
-Wem das zu heikel ist: Wir können Claude Code am Ende des Workshops wieder **löschen**. 
-
----
 <!-- .slide: style="font-size:0.7em" -->
 ## Sicherheitsnetz
 
-Claude Code läuft **auf eurem Rechner, mit euren Rechten**.
+Das Terminal hat viel Macht, und Claude Code läuft darin **mit euren Rechten**. Darum:
 
 - **Nur im Übungs- oder Vault-Ordner starten**, nie im ganzen Benutzerordner
 - **Rückfragen lesen.** Im Zweifel **Nein**, kein „Don't ask again“
@@ -435,7 +373,9 @@ Claude Code läuft **auf eurem Rechner, mit euren Rechten**.
 - **Installationsbefehle nur aus der Anleitung**, Vorsicht mit Foren oder Chats
 - **Keine Passwörter oder Kundendaten** in Ordner oder Chat
 
-Wenn ihr das dauerhaft und viel nutzen wollt: Claude Code arbeitet sicherer in Virtuellen Maschinen (VM) oder auf externen Servern mit Sicherheitsnetz (Harness). Sprecht mit eurer IT. 
+Zu heikel? Am Ende des Workshops können wir Claude Code wieder **löschen**.
+
+<small>Wenn ihr das dauerhaft und viel nutzen wollt: Claude Code arbeitet sicherer in Virtuellen Maschinen (VM) oder auf externen Servern mit Sicherheitsnetz (Harness). Sprecht mit eurer IT.</small>
 
 ---
 <!-- .slide: style="font-size:0.68em" -->
@@ -450,21 +390,27 @@ Claude Code fragt, bevor es einen Befehl ausführt. Was antwortet ihr?
 Wer unsicher ist: Nein sagen und Claude fragen, was der Befehl tut.
 
 ---
-<!-- .slide: style="font-size:0.75em" -->
-## Alternativen
 
-- **Umgebung im Browser:** Im Workshop Bescheid sagen – du bekommst Adresse und Zugangsdaten für eine fertig eingerichtete Umgebung (5 Plätze). Dort gibt es kein Terminal: Runde 2 macht ihr im Chat von **Claudian**.
-- **Workshop-Key:** Du bekommst einen Key für den Tag per E-Mail. Dann installierst du ganz normal und hinterlegst den Key später.
-- **Firmenrechner?** Wenn ihr nicht sicher seid, ob ihr Software installieren dürft: Nehmt heute die Umgebung im Browser und klärt es danach mit eurer IT.
+<!-- .slide: style="font-size:0.65em" -->
+## Den eigenen Rechner neu benutzen 2: Claude Code
 
----
-## Installation
+**Ziel:** Im Terminal `claude` eintippen, und Claude antwortet.
 
->00_obsidian-installationsparty/00_Installations-Anleitung/index.html
+> 00_obsidian-installationsparty/00_Installations-Anleitung/index.html
 
-Für Claude Code (und später Claude in Obsidian) braucht es ein Pro/Max-Abo oder einen API-Key. Das kostenlose claude.ai-Konto reicht nicht. 
+| Euer Zugang | So geht's |
+|---|---|
+| **Pro/Max-Abo** | installieren und anmelden |
+| **Workshop-Key** von mir, per E-Mail | installieren, Key in Schritt B6 hinterlegen |
+| **Umgebung im Browser** (5 Plätze), z. B. für Firmenrechner | Bescheid sagen, nichts installieren. Runde 2 macht ihr dort in **Claudian** |
 
-⏱ 30 Minuten 
+Das kostenlose claude.ai-Konto reicht hier leider nicht.
+
+**Claude antwortet?** Gleich weiter mit Schritt **A2: Obsidian installieren**. Nur installieren, geöffnet wird es am Nachmittag.
+
+⏱ 35 Minuten
+
+note: Wer nicht sicher ist, ob sie Software installieren darf: Umgebung im Browser nehmen und es danach mit der IT klären. Nach 15 Min. noch keine Antwort von Claude: ebenfalls Umgebung im Browser. Wartezeit: Abschnitt 7 „Befehle einschätzen“. Wer A2 nicht mehr schafft, holt es nach der Mittagspause nach.
 
 ---
 ## MITTAGSPAUSE 
@@ -479,12 +425,9 @@ Für Claude Code (und später Claude in Obsidian) braucht es ein Pro/Max-Abo ode
 1. Reste aus Runde 1 im Ordner `skript-uebung` löschen (ZIPs, Skript)
 2. Terminal im Ordner `skript-uebung` öffnen (Rechtsklick → In Terminal öffnen)
 3. `claude` eintippen. „Trust this folder?“ → **Ja**, nur hier
-4. Eintippen:
-
-> Mach aus jedem Foto-Ordner hier eine ZIP-Datei und speichere das als wiederverwendbares Skript. Zeig mir erst den Plan.
-
+4. 📋 `runde2_prompt.txt` öffnen, Prompt 1 kopieren: *„ZIP-Skript schreiben, erst den Plan zeigen“*
 5. Rückfragen lesen, wie bei „Erlauben oder nicht?“
-6. Eine ZIP-Datei löschen: „Lass das Skript nochmal laufen.“
+6. Eine ZIP-Datei löschen, dann Prompt 2: *„Nochmal laufen lassen“*
 
  ⏱ 12 Minuten
 
@@ -509,16 +452,20 @@ note:
 
 ---
 
-<!-- .slide: style="font-size:0.8em" -->
-## Was ist Obsidian?
+<!-- .slide: style="font-size:0.7em" -->
+## Warum Obsidian?
 
-- eine Notizen-App für euer Wissen, kostenlos, auch beruflich
-- Notizen sind [Markdown](2-cheatsheet-markdown): ganz normale Textdateien in einem Ordner auf eurem Rechner, dem **Vault**
-- Notizen verlinken sich untereinander, die **Graph-Ansicht** zeigt die Verbindungen
+Wir sind heute Vormittag tief in eure Rechner und vielleicht auch außerhalb eurer Komfortzone getaucht.
 
-Kennt ihr schon: `Aufgabe.md` aus der Skript-Übung ist Markdown.
+Obsidian ist ein gutes praktisches Beispiel, das man für **Wissens- und Projektmanagement mit KI-Unterstützung** verwenden kann.
 
-note: Brücke zur Skript-Übung: `Aufgabe.md` war schon Markdown. Obsidian ist im Grunde ein komfortabler Editor für einen Ordner voller solcher Dateien. Die frühere zweite Folie „Was ist Obsidian?“ ist ausgeblendet.
+- **Notizen-App**, kostenlos, auch beruflich
+- im Grunde ein komfortabler Editor für einen Ordner Markdown-Dateien, den **Vault**
+- Notizen verlinken sich, die **Graph-Ansicht** zeigt die Verbindungen
+- **KIs arbeiten unter der Haube viel mit Markdown:** in ihren Antworten und in Anweisungen wie `CLAUDE.md`. Eure Notizen können sie direkt lesen und schreiben
+
+note: Markdown = einfacher Text mit ein paar Zeichen für die Formatierung, z. B. # für Überschriften, - für Listen, ** für fett. Den Vergleich mit PDF und Word zeigt die nächste Folie, dort nur kurz stehen bleiben.
+
 ---
 
 <!-- .slide: style="font-size:0.7em" -->
@@ -597,44 +544,13 @@ note: Gleich im Vault der Beweis: „Wann mache ich mit Frau Sarnowski den Kicko
 
 ---
 
-<grid drag="100 14" drop="0 8">
-## Drei Wege zu Claude
-</grid>
-
-<grid drag="90 70" drop="5 26" style="font-size:0.7em">
-
-| | Wo? | Was braucht ihr? |
-|---|---|---|
-| **claude.ai** | im Browser, Chat und Artefakte | Free reicht |
-| **Claude Code** | im Terminal, arbeitet in einem Ordner | Pro/Max oder Key |
-| **Claudian** | in Obsidian, arbeitet im Vault | Claude Code im Hintergrund |
-
-Dahinter steckt jedes Mal dasselbe Modell. Der Unterschied: Wo darf Claude arbeiten?
-
-</grid>
-
-note: Für Einsteigerinnen die größte Verwechslungsgefahr des Tages. Claudians „Safe“-Modus = die Rückfragen, die ihr mittags in Claude Code gesehen habt.
-
----
-
-<!-- .slide: style="font-size:0.75em" -->
-## Claudian: Claude in Obsidian
-
-- **Plugin** in Obsidian (Community-Plugin, kein offizielles Anthropic-Produkt)
-- nutzt im Hintergrund die **Claude Code CLI** → deshalb installieren wir heute beides
-- Chat in der Seitenleiste, sieht deinen **ganzen Vault**
-- Oberfläche auf Englisch
-- Zwei Modi: **Safe** (fragt vor jeder Änderung) · **YOLO** (macht einfach)
-
-→ **Direkt nach der Installation auf „Safe“ stellen** (Installation Teil B, Schritt B7)
-
-note: Schalter unten rechts im Claudian-Chatfenster. Voraussetzung: Pro/Max-Abo oder API-Key, Free reicht nicht.
-
----
-
 ## Wie spielt das zusammen?
 
 ![[Beispiel-Wissensnetz/bilder/claude-zusammenspiel.svg|900]]
+
+Überall dasselbe Modell. Der Unterschied: **Wo darf Claude arbeiten?**
+
+note: claude.ai = im Browser, Free reicht. Claude Code = im Terminal, arbeitet in einem Ordner. Claudian = Plugin in Obsidian, arbeitet im ganzen Vault und nutzt im Hintergrund Claude Code, darum installieren wir beides. Claudian ist ein Community-Plugin, kein offizielles Anthropic-Produkt, Oberfläche auf Englisch. Zwei Modi: Safe (fragt vor jeder Änderung, wie mittags Claude Code) und YOLO (macht einfach). Schalter unten rechts im Chat, gleich nach der Installation auf Safe stellen.
 
 ---
 
@@ -648,11 +564,12 @@ note: Schalter unten rechts im Claudian-Chatfenster. Voraussetzung: Pro/Max-Abo 
 <div>
 
 **Weg 1: Auf eurem Rechner**
+ 
+> **00_obsidian-installationsparty/00_Installations-Anleitung/index.html**
 
-Kurs: **obsidian-installationsparty.netlify.app**
-
-1. Schritte **A2 und A3**: Obsidian installieren, den Workshop-Ordner vom Vormittag als Vault öffnen: den Ordner, in dem `01-claude-im-browser` liegt
-2. Schritt **B7**: Claudian installieren und gleich auf **Safe** stellen
+1. **Obsidian** ist seit dem Vormittag installiert. Noch nicht? Jetzt Schritt A2
+2. Workshop-Ordner vom Vormittag als Vault öffnen
+3. **Claudian installieren** und auf **Safe** stellen
 
 </div>
 
@@ -666,9 +583,9 @@ Obsidian und Claudian sind dort schon eingerichtet. Direkt weiter zum Rundgang.
 
 </split>
 
-⏱ 30 Minuten, danach Rundgang
+⏱ 30 Minuten, wer schon fertig ist, startet in 04-Obsidian
 
-note: Workshop-Key-Nutzerinnen unter Windows: Key ist seit B6 dauerhaft gesetzt, Obsidian nur einmal neu starten. Mac: in B7 „Mit Workshop-Key“ aufklappen, Custom variables in Claudian. A1 ist schon erledigt: Der Vault ist der Ordner vom Vormittag, inklusive ZIP-Dateien und aufgeräumtem Chaos-Ordner.
+note: Workshop-Key-Nutzerinnen unter Windows: Key ist seit B6 dauerhaft gesetzt, Obsidian nur einmal neu starten. Mac: in B7 „Mit Workshop-Key“ aufklappen, Custom variables in Claudian. A1 ist schon erledigt: Der Vault ist der Ordner vom Vormittag.
 
 ---
 
@@ -679,7 +596,9 @@ note: Workshop-Key-Nutzerinnen unter Windows: Key ist seit B6 dauerhaft gesetzt,
 2. `Beispiel-Wissensnetz/Agentische KI` öffnen, einen Link anklicken
 3. **Graph-Ansicht**: Strg + G (Mac: Cmd + G)
 4. **Rückverweise** in der rechten Seitenleiste: Wer verlinkt auf diese Notiz?
-5. Claudian öffnen (Symbol in der linken Leiste) und fragen: „Was steht in diesem Vault?“
+5. Claudian öffnen (Symbol in der linken Leiste) und fragen: *„Was steht in diesem Vault?“*
+
+📋 Ab jetzt liegen alle Prompts als Notiz bereit: **Strg + O** (Mac: Cmd + O), Namen eintippen, z. B. `rundgang_prompt`
 
 ⏱ 10 Minuten
 
@@ -687,51 +606,69 @@ note: Live am Beamer vormachen, alle machen mit. Bei 5 prüfen, ob der Schalter 
 ---
 
 <!-- .slide: style="font-size:0.75em" -->
-## Fragt euren Vault
+## Mit Claudian: Fragt euren Vault
 
-**1.** In Claudian: *„Wann könnte ich mit Frau Sarnowski einen Termin für den Kickoff von Phase 2 machen?“*<br>
+📋 `05-ki-second-brain/vault-fragen_prompt.md`
+
+> Wann passt der Kickoff mit Frau Sarnowski?
+
 Nennt die Antwort einen Zeitraum **und** begründet ihn? Die Antwort steht in keiner Notiz allein.
 
-**2.** Dieselbe Frage an Claudian **und** an claude.ai im Browser: *„Was weißt du über das Kundenprojekt Lotos?“*
+Was wäre bei derselben Frage an claude.ai im Browser?
 
-⏱ 15 Minuten
+⏱ 10 Minuten
 
 note: Details: 05-ki-second-brain/1-plugin-setup-und-chat.md. Übung 1 braucht Kundenprojekt-Lotos.md und Arbeitspräferenzen.md (keine Termine vor 10 Uhr, freitags keine Workshops). Übung 3: claude.ai kennt Lotos nicht, das Projekt ist erfunden. Bonus = Übung 2 „Live-Wachstum“: Das Gedächtnis wächst ohne Training mit.
 
 ---
 
 <!-- .slide: style="font-size:0.7em" -->
-## Euer Second Brain fängt an
+## In Claudian: Wissen über mich
 
-In Claudian nacheinander:
+📋 `05-ki-second-brain/ueber-mich_prompt.md`
 
-1. *„Stell mir drei kurze Fragen zu mir und meiner Arbeit. Leg aus meinen Antworten die Notiz Über mich.md an.“*
-2. *„Schreib mir mit Hilfe von Über mich.md eine kurze Einladung an Kolleginnen zu einem Lebkuchen-Nachmittag.“*
-3. Stört euch etwas? *„Ich mag keine Ausrufezeichen. Merk dir das in Über mich.md.“* Dann `Über mich.md` öffnen und Prompt 2 wiederholen.
+1. *„Stell mir drei Fragen, leg `Über_mich.md` an“*
+2. *„Schreib damit eine Einladung zum Lebkuchen-Nachmittag“*
+3. Stört euch etwas? *„Merk dir das in `Über_mich.md`“*
 
-<small>Nur, was ihr teilen wollt. Mehr dazu: `05-ki-second-brain/4-dein-eigenes-wissen.md`</small>
+Dann `Über_mich.md` öffnen und Prompt 2 wiederholen.
+
+⏱ 10 Minuten
+
+note: Die Pointe: Claude hat die Regel selbst eingetragen, und beim zweiten Mal hält es sich daran. Genauso funktioniert CLAUDE.md im Hauptordner: Claude liest sie bei jedem Start. Kurz öffnen und zeigen. Weg 2 (Browser): Über_mich.md wird am 19.12. mit dem Server gelöscht. Kürzen: nur Prompt 1 und 3.
+
+---
+### Grundregeln festlegen mit CLAUDE.md
+Genauso funktioniert die CLAUDE.md im Hauptordner: Claude liest sie bei jedem Start. <br>
+<small>Mehr dazu: `05-ki-second-brain/4-dein-eigenes-wissen.md`</small>
+---
+## Von der Inbox zur sortierten Notiz
+
+![[Beispiel-Wissensnetz/bilder/inbox-workflow.svg|900]]
+<small>https://www.youtube.com/watch?v=NVUCQ-pzBn4</small>
+
+note: Ihr werft alles ungeordnet in die Inbox, Claude schlägt vor, wohin es gehört, ihr gebt frei. Projekte haben ein Ende und wandern danach ins Archiv, Bereiche laufen dauerhaft, Ressourcen sind zum Nachschlagen. Die Ordner sind ein Vorschlag, kein Muss. Die Regeln stehen in CLAUDE.md. Vorlage: YouTube-Video „So baust du dein zweites Gehirn“ (siehe Quellen), vereinfacht: Dort gibt es zusätzlich Kontext, Daily Notes und Anhänge.
+
+---
+
+<!-- .slide: style="font-size:0.7em" -->
+## Übung: Claude sortiert eure Inbox
+
+Ordner `05-ki-second-brain/inbox-uebung`: sechs rohe Notizen und ein **Playbook**, eine Arbeitsanweisung in normaler Sprache.
+
+1. `inbox-sortieren.md` öffnen: Regeln, Ordner, Schritte
+2. Eine eigene Notiz in `Inbox` anlegen, einfach drauflos
+3. In Claudian (Modus **Safe**): 📋 `inbox-sortieren_prompt.md`, *„Führe das Playbook aus“*
+4. Plan prüfen, Rückfragen beantworten, OK geben
+5. Was liegt jetzt wo? Graph-Ansicht öffnen
+
+**Schon fertig?** Eine Regel im Playbook ändern, neue Notiz in die Inbox, nochmal ausführen
 
 ⏱ 15 Minuten
 
-note: Die Pointe: Claude hat die Regel selbst eingetragen, und beim zweiten Mal hält es sich daran. Genauso funktioniert CLAUDE.md im Hauptordner: Claude liest sie bei jedem Start. Kurz öffnen und zeigen. Weg 2 (Browser): Über mich.md wird am 19.12. mit dem Server gelöscht. Kürzen: nur Prompt 1 und 3.
+note: Playbook und Skript: Ein Skript macht jedes Mal genau dasselbe, ein Playbook lässt Claude im Rahmen der Regeln entscheiden. Zweifelsfall ist Newsletter.md: einmalig (Projekt) oder monatlich (Bereich)? Erwartet: Weihnachtsmarkt-Stand und Website neu → Projekte, Buchhaltung → Bereiche, Lebkuchen Grundrezept und Gute Prompts → Ressourcen. Mögliche Links: Rezept und Weihnachtsmarkt, Newsletter und Website. Mehr dazu: [[Playbook]].
 
 ---
-
-<!-- .slide: data-visibility="hidden" -->
-<!-- .slide: style="font-size:0.7em" -->
-## Aus roh wird Wissen
-
-`Beispiel-Wissensnetz/Rohnotiz-Telefonat-Lotos.md` öffnen, dann die Graph-Ansicht: ein einsamer Punkt. In Claudian nacheinander:
-
-1. *„Ergänze in Rohnotiz-Telefonat-Lotos.md ein Frontmatter mit type und status, passend zum Inhalt. Lass den Text unverändert.“*
-2. *„Welche bestehenden Notizen im Vault passen inhaltlich dazu? Setz passende Links im Text.“*
-3. *„Diese Notiz enthält zwei verschiedene Gedanken. Trenn sie in zwei Notizen und verlinke sie miteinander.“*
-
-Graph-Ansicht nochmal öffnen: Der Punkt hängt jetzt am Netz. ⏱ 15 Minuten
-
-note: Details: 05-ki-second-brain/2-wissen-reinholen.md und 3-verdichten-und-wiederfinden.md. Safe-Modus: Claudian fragt vor jeder Änderung, das ist gewollt. Bei 2 sollte es Kundenprojekt-Lotos und Arbeitspräferenzen finden. Bei 3: Die Angebots-Idee hat mit dem Telefonat nichts zu tun. Das ist Luhmanns Prinzip, ein Gedanke pro Notiz, nur automatisiert.
----
-
 # Zum Schluss
 
 ---
@@ -792,6 +729,21 @@ note: Bei 10–12 Personen etwa 5 Minuten. Danach offenes Ende.
 
 &nbsp;
 
+---
+<!-- .slide: data-visibility="hidden" -->
+<!-- .slide: style="font-size:0.7em" -->
+## Aus roh wird Wissen
+
+`Beispiel-Wissensnetz/Rohnotiz-Telefonat-Lotos.md` öffnen, dann die Graph-Ansicht: ein einsamer Punkt. In Claudian nacheinander:
+
+1. > *„Ergänze in Rohnotiz-Telefonat-Lotos.md ein Frontmatter mit type und status, passend zum Inhalt. Lass den Text unverändert.“*
+2. > *„Welche bestehenden Notizen im Vault passen inhaltlich dazu? Setz passende Links im Text.“*
+3. > *„Diese Notiz enthält zwei verschiedene Gedanken. Trenn sie in zwei Notizen und verlinke sie miteinander.“*
+
+Graph-Ansicht nochmal öffnen: Der Punkt hängt jetzt am Netz. ⏱ 15 Minuten
+
+note: Details: 05-ki-second-brain/2-wissen-reinholen.md und 3-verdichten-und-wiederfinden.md. Safe-Modus: Claudian fragt vor jeder Änderung, das ist gewollt. Bei 2 sollte es Kundenprojekt-Lotos und Arbeitspräferenzen finden. Bei 3: Die Angebots-Idee hat mit dem Telefonat nichts zu tun. Das ist Luhmanns Prinzip, ein Gedanke pro Notiz, nur automatisiert.
+---
 ---
 
 <!-- .slide: data-visibility="hidden" -->
@@ -972,3 +924,189 @@ note: Dafür hole ich etwas aus
 ⏱ 10 Minuten
 
 note: Im Test hat Claude selbst nachgefragt, ob das Protokoll zu Dokumente oder Notizen gehört: genau der Unterschied zum Skript. backup_alt.xyz bleibt liegen und steht im Bericht. Brücke zu Obsidian: Die Datei CLAUDE.md im Vault ist ein Playbook, das Claude bei jedem Start liest (Kapitel 5, Teil 3).
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+<!-- .slide: style="font-size:0.65em" -->
+## Den eigenen Rechner neu benutzen 1: Command Line
+
+Um besser zu verstehen, wie Claude auf eurem Rechner arbeitet, lernen wir jetzt die **Command Line** / das Terminal kennen:
+
+Workshop-Ordner herunterladen: 
+> **github.com/P3nny/obsidian-installationsparty**
+
+- → grüner Button **Code** 
+- → **Download ZIP**
+- → in **Downloads** speichern  
+- → entpacken (Windows: Rechtsklick → Alle extrahieren)
+
+note: Odner-Inhalt zeigen, Ordner 00-05 kurz erklären
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+<!-- .slide: style="font-size:0.65em" -->
+## Den eigenen Rechner neu benutzen 1: Command Line
+
+3. Im Workshop-Ordner 
+	- `02-command-line` öffnen
+	-  dann `1-terminal-lernen.html` doppelklicken (öffnet sich im Browser)
+
+⏱ bis Teil 5 einschließlich - 25 Minuten
+
+note: file:///home/p3nny/00_obsidian-installationsparty/00_Installations-Anleitung/index.html#A1 zeigen, da ist screenshot zum Download 
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+<grid drag="100 14" drop="0 8" style="font-size:0.7em">
+## Wo liegt was?
+</grid>
+
+<grid drag="90 44" drop="5 22" style="font-size:0.52em">
+
+| | Ordner | |
+|---|---|---|
+| 1 | **Downloads** | dort landet die ZIP |
+| 2 | **obsidian-installationsparty-main** | nach „Alle extrahieren“ |
+| 3 | **obsidian-installationsparty-main** | Windows: noch einmal, **den inneren nehmen** |
+| 4 | **02-command-line** | |
+| 5 | **1-terminal-lernen.html** | doppelklicken, öffnet sich im Browser |
+
+</grid>
+
+<grid drag="90 22" drop="5 72" style="font-size:0.55em">
+**Richtig angekommen?** Im Workshop-Ordner siehst du `01-claude-im-browser`, `02-command-line`, `03-claude-code` … Das ist ab jetzt euer Ordner für den ganzen Tag.
+
+**Steht in der Adresszeile „OneDrive“?** Dann den Ordner nach **Downloads** verschieben.
+</grid>
+
+note: Live am Beamer vormachen, langsam: ZIP laden, im Explorer Downloads öffnen, Rechtsklick → Alle extrahieren → Extrahieren, in den inneren Ordner, 02-command-line, Doppelklick auf 1-terminal-lernen.html. Den Browser-Tab offen lassen. Mac: Doppelklick auf die ZIP reicht, dort gibt es nur einen Ordner. OneDrive: Firmenrechner verschieben Dokumente und Desktop oft dorthin. Dann sperrt OneDrive beim Hochladen Dateien (Claude meldet „Zugriff verweigert“) und Pfade werden zu lang. Downloads liegt fast nie in OneDrive.
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+## Befehle einschätzen
+
+Jetzt bitte in der Terminal Übung folgenden Abschnitt bearbeiten
+
+> 7. Befehle einschätzen 
+
+⏱ 5 Minuten
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+## Claude Code  
+
+**Claude Code** ist ein KI-gestützter Coding-Assistent, der Dateien liest, sie bearbeitet und Code-Befehle ausführt. 
+Claude Code ist ein **agentisches Coding-Werkzeug**, der nicht nur Code vorschlägt, sondern mehrstufige Aufgaben eigenständig in deinem Projekt erledigt.
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+## Den eigenen Rechner neu benutzen 2: Claude Code
+
+**Ziel:** Im Terminal `claude` eintippen, und Claude antwortet.
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+## Sicherheitshinweis
+
+Wir installieren jetzt gleich Claude Code so, dass ihr Claude direkt in eurem Terminal aufrufen könnt.
+
+Ihr wisst jetzt, dass das Terminal sehr viel Macht hat. Damit geht auch große Verantwortung einher. 
+Im sicheren Rahmen sehen wir uns gemeinsam an, was möglich ist.
+
+Wem das zu heikel ist: Wir können Claude Code am Ende des Workshops wieder **löschen**. 
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+<!-- .slide: style="font-size:0.75em" -->
+## Alternativen
+
+- **Umgebung im Browser:** Im Workshop Bescheid sagen – du bekommst Adresse und Zugangsdaten für eine fertig eingerichtete Umgebung (5 Plätze). Dort gibt es kein Terminal: Runde 2 macht ihr im Chat von **Claudian**.
+- **Workshop-Key:** Du bekommst einen Key für den Tag per E-Mail. Dann installierst du ganz normal und hinterlegst den Key später.
+- **Firmenrechner?** Wenn ihr nicht sicher seid, ob ihr Software installieren dürft: Nehmt heute die Umgebung im Browser und klärt es danach mit eurer IT.
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+## Installation
+
+>00_obsidian-installationsparty/00_Installations-Anleitung/index.html
+
+Für Claude Code (und später Claude in Obsidian) braucht es ein Pro/Max-Abo oder einen API-Key von mir. Das kostenlose claude.ai-Konto reicht leider nicht. 
+
+⏱ 30 Minuten 
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+<!-- .slide: style="font-size:0.75em" -->
+## Warum Obsidian?
+
+Wir sind heute Vormittag tief in eure Rechner und vielleicht auch außerhalb eurer Komfortzone getaucht.
+
+Obsidian ist ein gutes praktisches Beispiel, das man für **Wissens- und Projektmanagement mit KI-Unterstützung** verwenden kann.
+
+**Und: KIs arbeiten unter der Haube viel mit Markdown**
+
+- Chatbots formatieren ihre Antworten damit: `**fett**` wird zu **fett**
+- Anweisungen für Claude sind Markdown-Dateien, z. B. `CLAUDE.md`
+- Obsidian-Notizen sind auch Markdown: Claude liest und schreibt sie direkt
+
+note: Markdown = einfacher Text mit ein paar Zeichen für die Formatierung, z. B. # für Überschriften und - für Listen. Wie das im Vergleich zu PDF und Word aussieht, zeigt die übernächste Folie.
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+<!-- .slide: style="font-size:0.8em" -->
+## Was ist Obsidian?
+
+- eine Notizen-App für euer Wissen, kostenlos, auch beruflich
+- Notizen sind [Markdown](2-cheatsheet-markdown): ganz normale Textdateien in einem Ordner auf eurem Rechner, dem **Vault**
+- Notizen verlinken sich untereinander, die **Graph-Ansicht** zeigt die Verbindungen
+- Obsidian ist im Grunde ein komfortabler Editor für einen Ordner Markdown-Dateien. 
+
+note:
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+<grid drag="100 14" drop="0 8">
+## Drei Wege zu Claude
+</grid>
+
+<grid drag="90 70" drop="5 26" style="font-size:0.7em">
+
+| | Wo? | Was braucht ihr? |
+|---|---|---|
+| **claude.ai** | im Browser, Chat und Artefakte | Free reicht |
+| **Claude Code** | im Terminal, arbeitet in einem Ordner | Pro/Max oder Key |
+| **Claudian** | in Obsidian, arbeitet im Vault | braucht Claude Code im Hintergrund |
+
+Dahinter steckt jedes Mal dasselbe Modell. Der Unterschied: Wo darf Claude arbeiten?
+
+</grid>
+
+note: Für Einsteigerinnen die größte Verwechslungsgefahr des Tages. Claudians „Safe“-Modus = die Rückfragen, die ihr mittags in Claude Code gesehen habt.
+
+---
+
+<!-- .slide: data-visibility="hidden" -->
+<!-- .slide: style="font-size:0.75em" -->
+## Claudian: Claude in Obsidian
+
+- **Plugin** in Obsidian (Community-Plugin, kein offizielles Anthropic-Produkt)
+- nutzt im Hintergrund die **Claude Code CLI** → deshalb installieren wir heute beides
+- Chat in der Seitenleiste, sieht deinen **ganzen Vault**
+- Oberfläche auf Englisch
+- Zwei Modi: **Safe** (fragt vor jeder Änderung) · **YOLO** (macht einfach)
+
+→ **Direkt nach der Installation auf „Safe“ stellen** (während Installation)
+
+note: Schalter unten rechts im Claudian-Chatfenster. Voraussetzung: Pro/Max-Abo oder API-Key, Free reicht nicht.

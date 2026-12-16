@@ -1,0 +1,8 @@
+1. PROMPT (in Claude Code einfügen)
+
+Mach aus jedem Foto-Ordner hier eine ZIP-Datei und speichere das als wiederverwendbares Skript. Zeig mir erst den Plan.
+
+
+2. PROMPT (nachdem du eine ZIP-Datei gelöscht hast)
+
+Lass das Skript nochmal laufen.

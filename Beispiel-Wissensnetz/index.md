@@ -21,6 +21,7 @@ type: Index
 - [[Commit]] — ein Speicherpunkt in Git
 - [[Repository]] — ein von Git überwachter Ordner
 - [[SOP]] — Standard Operating Procedure, das Konzept
+- [[Playbook]] — Arbeitsanweisung, die Claude abarbeitet
 - [[Django Girls]] — Quelle für Bonus-Command-Line und -Git
 
 ## Übungsmaterial (Kapitel 5, KI-Second-Brain)

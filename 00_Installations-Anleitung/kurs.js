@@ -185,7 +185,17 @@ const STEPS = [
     if (p().ki === "api") return api;
     return `<p>Ohne eigenen Zugang bleibt dieser Schritt offen, bis du im Workshop einen Key bekommst.</p>
       ${fold("Workshop-Key bekommen", workshopKey)}${fold("Doch ein Pro/Max-Abo?", abo)}${fold("Eigenen API-Key anlegen", api)}`; } },
-  { id: "B6b", part: "Claude Code", title: "Übung: Claude macht's selbst", body: () => `
+  { id: "A2", part: "Obsidian", title: "Obsidian installieren", body: () => `
+    <p><small>Was Obsidian ist und warum es gut zu Claude passt: <a href="${REPO}/blob/main/04-obsidian/1-obsidian-grundlagen.md" target="_blank" rel="noopener">Kapitel 4</a>.</small></p>
+    <ol>
+      <li>Auf <a href="https://obsidian.md/download" target="_blank" rel="noopener">obsidian.md/download</a> die Version für <b>${LABELS.os[p().os] || "dein System"}</b> laden.</li>
+      <li>Installieren wie andere Programme auch.</li>
+      <li>Obsidian startet mit einem Startdialog – <b>noch nichts anklicken</b>. Du kannst das Fenster schließen, den Vault öffnest du in Schritt A3.</li>
+    </ol>
+    ${adminHint(win()
+      ? "<p>Der Windows-Installer fragt nach „Für alle Benutzer“ oder „Nur für mich“: <b>Nur für mich</b> wählen – dann braucht es keine Adminrechte.</p><p>Blockt die IT trotzdem: Mentorin fragen, im Workshop gibt es Obsidian im Browser.</p>"
+      : "<p>Klappt die Installation nicht: Mentorin fragen, im Workshop gibt es Obsidian im Browser.</p>")}` },
+  { id: "B6b", part: "Übung", title: "Übung: Claude macht's selbst", body: () => `
     <p>Jetzt arbeitet Claude direkt auf deinem Rechner und fragt vor jedem Befehl nach.</p>
     <ol>
       <li><b>Runde 2</b> der <a href="${REPO}/blob/main/02-command-line/skript-uebung/Aufgabe.md" target="_blank" rel="noopener">Skript-Übung</a>: Terminal im Ordner <code>skript-uebung</code> öffnen, <code>claude</code> starten, dieselbe Aufgabe stellen.</li>
@@ -193,16 +203,6 @@ const STEPS = [
       <li><small>Optional:</small> im Ordner <code>02-command-line/ausblick-uebung</code> <code>claude</code> starten: „Wie viele Notizen liegen hier? Benenne alle .txt-Dateien in .md um. Mach dann eine Sicherung des Ordners mit Datum im Namen, eine Ebene höher.“</li>
     </ol>
     ${hint("Rückfragen", "<p>Lies, was Claude ausführen will. Unsicher? <b>Nein</b> sagen und Claude fragen, was der Befehl tut.</p>")}` },
-  { id: "A2", part: "Obsidian", title: "Obsidian installieren", body: () => `
-    <p><small>Was Obsidian ist und warum es gut zu Claude passt: <a href="${REPO}/blob/main/04-obsidian/1-obsidian-grundlagen.md" target="_blank" rel="noopener">Kapitel 4</a>.</small></p>
-    <ol>
-      <li>Auf <a href="https://obsidian.md/download" target="_blank" rel="noopener">obsidian.md/download</a> die Version für <b>${LABELS.os[p().os] || "dein System"}</b> laden.</li>
-      <li>Installieren wie andere Programme auch.</li>
-      <li>Obsidian startet mit einem Startdialog – <b>noch nichts anklicken</b>, weiter zum nächsten Schritt.</li>
-    </ol>
-    ${adminHint(win()
-      ? "<p>Der Windows-Installer fragt nach „Für alle Benutzer“ oder „Nur für mich“: <b>Nur für mich</b> wählen – dann braucht es keine Adminrechte.</p><p>Blockt die IT trotzdem: Mentorin fragen, im Workshop gibt es Obsidian im Browser.</p>"
-      : "<p>Klappt die Installation nicht: Mentorin fragen, im Workshop gibt es Obsidian im Browser.</p>")}` },
   { id: "A3", part: "Obsidian", title: "Vault in Obsidian öffnen", body: () => `
     <ol>
       <li>Im Startdialog <b>nicht</b> auf „Schnellstart“, sondern auf <b>„Ordner als Vault öffnen“</b>.</li>

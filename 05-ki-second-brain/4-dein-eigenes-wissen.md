@@ -10,9 +10,9 @@ Nimm etwas, das du wirklich mit dir herumträgst: ein Projekt, ein Hobby, ein Fa
 
 Ohne Wissen über dich schreibt Claude allgemein. Gib ihm eine Notiz über dich, und es schreibt in deinem Ton. Drei Prompts in Claudian, nacheinander:
 
-1. „Stell mir drei kurze Fragen zu mir und meiner Arbeit. Leg aus meinen Antworten die Notiz Über mich.md an.“
-2. „Schreib mir mit Hilfe von Über mich.md eine kurze Einladung an Kolleginnen zu einem Lebkuchen-Nachmittag.“
-3. Stört dich etwas an der Einladung? Sag es und lass es festhalten, z. B.: „Ich mag keine Ausrufezeichen. Merk dir das in Über mich.md.“ Öffne danach `Über mich.md` und stell Prompt 2 noch einmal.
+1. „Stell mir drei kurze Fragen zu mir und meiner Arbeit. Leg aus meinen Antworten die Notiz Über_mich.md an.“
+2. „Schreib mir mit Hilfe von Über_mich.md eine kurze Einladung an Kolleginnen zu einem Lebkuchen-Nachmittag.“
+3. Stört dich etwas an der Einladung? Sag es und lass es festhalten, z. B.: „Ich mag keine Ausrufezeichen. Merk dir das in Über_mich.md.“ Öffne danach `Über_mich.md` und stell Prompt 2 noch einmal.
 
 **Worauf du achten kannst:** Die Regel steht jetzt in der Datei, eingetragen von Claude, nicht von dir. Beim zweiten Mal hält es sich daran. Das ist der Motor eines Second Brains: Du sagst „merk dir das“, und der Vault wächst.[^1]
 

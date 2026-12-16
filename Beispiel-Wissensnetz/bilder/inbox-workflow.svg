@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <title>Von der Inbox zur sortierten Notiz: Claude schlägt die Ablage vor, ihr gebt frei</title>
+  <defs>
+    <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="22" markerHeight="22" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ffd27a"/></marker>
+  </defs>
+  <g font-size="24" fill="#c9d1e3">
+    <text x="110" y="40">1. Reinwerfen</text><text x="350" y="40">2. Sammeln</text><text x="640" y="40">3. Sortieren</text><text x="985" y="40">4. Wiederfinden</text>
+  </g>
+  <g fill="none" stroke="#8a93a8" stroke-width="3">
+    <rect x="15" y="100" width="190" height="70" rx="35"/><rect x="15" y="200" width="190" height="70" rx="35"/><rect x="15" y="300" width="190" height="70" rx="35"/>
+  </g>
+  <g font-size="25" fill="#fff">
+    <text x="110" y="144">Gedanke</text><text x="110" y="244">Web-Clip</text><text x="110" y="344">Protokoll</text>
+  </g>
+  <rect x="265" y="165" width="170" height="140" rx="14" fill="#a78bfa"/>
+  <text x="350" y="228" font-size="32" font-weight="bold" fill="#1b1233">Inbox</text>
+  <text x="350" y="265" font-size="23" fill="#1b1233">ungeordnet</text>
+  <rect x="530" y="165" width="220" height="140" rx="70" fill="#e08a5b"/>
+  <text x="640" y="228" font-size="32" font-weight="bold" fill="#2a1208">Claude</text>
+  <text x="640" y="265" font-size="23" fill="#2a1208">schlägt vor</text>
+  <text x="640" y="100" font-size="23" fill="#ffd27a">Regeln: CLAUDE.md</text>
+  <text x="640" y="390" font-size="23" fill="#ffd27a">Ihr gebt frei</text>
+  <g fill="#f3e9d2">
+    <rect x="850" y="70" width="270" height="95" rx="14"/><rect x="850" y="187" width="270" height="95" rx="14"/><rect x="850" y="304" width="270" height="95" rx="14"/>
+  </g>
+  <rect x="850" y="430" width="270" height="85" rx="14" fill="none" stroke="#f3e9d2" stroke-width="3" stroke-dasharray="10 8"/>
+  <g font-size="28" font-weight="bold" fill="#2a1c14">
+    <text x="985" y="112">Projekte</text><text x="985" y="229">Bereiche</text><text x="985" y="346">Ressourcen</text>
+  </g>
+  <g font-size="22" fill="#2a1c14">
+    <text x="985" y="145">haben ein Ende</text><text x="985" y="262">laufen dauerhaft</text><text x="985" y="379">zum Nachschlagen</text>
+  </g>
+  <text x="985" y="482" font-size="28" font-weight="bold" fill="#f3e9d2">Archiv</text>
+  <g stroke="#ffd27a" stroke-width="5" fill="none" marker-end="url(#p)">
+    <path d="M211 135 L259 195"/><path d="M211 235 H259"/><path d="M211 335 L259 275"/>
+    <path d="M441 235 H524"/>
+    <path d="M640 112 V159"/><path d="M640 362 V311"/>
+    <path d="M750 212 L844 118"/><path d="M756 235 H844"/><path d="M750 258 L844 351"/>
+    <path d="M1126 118 H1160 V472 H1126"/>
+  </g>
+  <text transform="translate(1185 295) rotate(-90)" font-size="22" fill="#ffd27a">wenn fertig</text>
+</svg>
