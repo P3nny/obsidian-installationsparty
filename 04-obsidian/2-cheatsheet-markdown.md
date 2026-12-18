@@ -1,6 +1,6 @@
 # Markdown Cheatsheet
 
-Reine Referenz zum Nachschlagen — keine Übung. Die wichtigsten Grundlagen reichen für 95 % dessen, was du im Alltag brauchst.
+Reine Referenz zum Nachschlagen — keine Übung. Die wichtigsten Grundlagen reichen für 95 % dessen, was du im Alltag brauchst. Zum Ausdrucken: [Markdown in Obsidian auf einer A4-Seite](cheat-sheet-markdown-a4.pdf).
 
 | Was                      | Syntax                                     | Ergebnis                |
 | ------------------------ | ------------------------------------------ | ----------------------- |

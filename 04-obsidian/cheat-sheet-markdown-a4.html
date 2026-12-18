@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Markdown in Obsidian (1 Seite A4)</title>
+<!-- Zum Ausdrucken. Druckfassung: cheat-sheet-markdown-a4.pdf -->
+<style>
+@page{size:A4;margin:11mm 13mm}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:184mm;font:10pt/1.3 Arial,Helvetica,sans-serif;color:#000;background:#fff}
+h1{font-size:18pt;margin:0}
+h2{font-size:11.5pt;margin:3.6mm 0 1.2mm}
+p{margin:1mm 0}
+table{width:100%;border-collapse:collapse}
+th,td{border:.3mm solid #999;padding:1.05mm 1.8mm;text-align:left;vertical-align:top}
+th{background:#eee}
+td:first-child{width:38%}
+.box{display:inline-block;width:3mm;height:3mm;border:.3mm solid #000;vertical-align:-.3mm;margin-right:1mm}
+.box.x{background:#000}
+mark{background:#ffe680}
+code{font:9.2pt Consolas,"DejaVu Sans Mono",monospace}
+.warn{border:.7mm solid #000;padding:1.5mm 3mm;margin-top:3.6mm}
+.warn h2{margin-top:0}
+a{color:#1a4fa3;font-weight:bold}
+.kopf{text-align:center;font-size:7.5pt;letter-spacing:.05em;color:#444;white-space:nowrap;margin:0 0 2mm;padding-bottom:1.2mm;border-bottom:.2mm solid #999}
+/* Lebkuchenfrauen aus 01-claude-im-browser/Workshop-Uhr.html */
+.lk svg{display:block;margin:0;width:100%;height:auto}
+.lk.oben{float:right;width:13mm;margin:1mm 1mm 0 4mm;transform:rotate(8deg)}
+.lk.reihe{display:flex;justify-content:space-between;align-items:flex-end;margin-top:3mm;padding:0 4mm;break-inside:avoid}
+.lk.reihe span{width:11mm}
+.lk.reihe span:nth-child(even){width:8.5mm;transform:rotate(7deg)}
+.lk.reihe span:nth-child(4n+1){transform:rotate(-6deg)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="gb-shape">
+      <line x1="40" y1="68" x2="16" y2="84"/>
+      <line x1="60" y1="68" x2="84" y2="84"/>
+      <line x1="42" y1="106" x2="40" y2="130"/>
+      <line x1="58" y1="106" x2="60" y2="130"/>
+      <polygon points="38,64 62,64 74,108 26,108"/>
+      <circle cx="50" cy="34" r="17"/>
+    </g>
+    <symbol id="gingerbread" viewBox="0 0 100 140">
+      <use href="#gb-shape" fill="#3a2010" stroke="#3a2010" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+      <use href="#gb-shape" fill="#f3dfc3" stroke="#f3dfc3" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Zuckerguss -->
+      <path d="M26.5 106 q4.4 6 8.8 0 t8.8 0 t8.8 0 t8.8 0 t8.8 0" fill="none" stroke="#7a431a" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M43 65 q7 6 14 0" fill="none" stroke="#7a431a" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="16" cy="84" r="3.2" fill="#7a431a"/><circle cx="84" cy="84" r="3.2" fill="#7a431a"/>
+      <circle cx="40" cy="130" r="3.4" fill="#7a431a"/><circle cx="60" cy="130" r="3.4" fill="#7a431a"/>
+      <circle cx="50" cy="77" r="2.8" fill="#b02a2a"/><circle cx="50" cy="89" r="2.8" fill="#2f7d50"/><circle cx="50" cy="99" r="2.8" fill="#b02a2a"/>
+      <circle cx="44" cy="32" r="2.2" fill="#4a2410"/><circle cx="56" cy="32" r="2.2" fill="#4a2410"/>
+      <circle cx="39.5" cy="38" r="3" fill="#e8a0a0" opacity=".8"/><circle cx="60.5" cy="38" r="3" fill="#e8a0a0" opacity=".8"/>
+      <path d="M44 39 Q50 45 56 39" fill="none" stroke="#4a2410" stroke-width="2" stroke-linecap="round"/>
+      <path d="M50 18 L40 11 L40 24 Z M50 18 L60 11 L60 24 Z" fill="#b02a2a"/>
+      <circle cx="50" cy="18" r="3" fill="#a82828"/>
+    </symbol>
+  </defs>
+</svg>
+<p class="kopf"><b>LEBKUCHEN UND LLMs</b> · PATRICIA ENNENBACH · Technologie- und Gründerzentrum Ilmenau (TGZ) · 18.12.2026</p>
+<div class="lk oben" aria-hidden="true"><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></div>
+<h1>Markdown in Obsidian</h1>
+<p>Markdown ist normaler Text mit ein paar Zeichen für die Gestaltung. Links steht, was ihr tippt, rechts, was daraus wird. <small>Mac: <b>Cmd</b> statt Strg</small></p>
+
+<h2>1. Text gestalten</h2>
+<table>
+<tr><td><code># Überschrift</code><br><code>## Unterüberschrift</code></td><td>Überschriften, bis <code>######</code>. Leerzeichen nach der Raute nicht vergessen</td></tr>
+<tr><td><code>**fett**</code> · <code>*kursiv*</code></td><td><b>fett</b> · <i>kursiv</i> (auch mit <b>Strg + B</b> und <b>Strg + I</b>)</td></tr>
+<tr><td><code>==markiert==</code> · <code>~~durchgestrichen~~</code></td><td><mark>markiert</mark> · <s>durchgestrichen</s></td></tr>
+</table>
+
+<h2>2. Listen und Checkboxen</h2>
+<table>
+<tr><td><code>- Punkt</code> · <code>1. Punkt</code></td><td>Liste · nummerierte Liste. <b>Tab</b> rückt ein, <b>Umschalt + Tab</b> zurück</td></tr>
+<tr><td><code>- [ ] Lebkuchen backen</code></td><td><span class="box"></span>Lebkuchen backen. Schneller: <b>Strg + L</b> zweimal drücken</td></tr>
+<tr><td><code>- [x] Teig kneten</code></td><td><span class="box x"></span>Teig kneten. Abhaken: aufs Kästchen klicken</td></tr>
+</table>
+
+<h2>3. Links und Bilder</h2>
+<table>
+<tr><td><code>[[Notiz]]</code></td><td>Link zu einer anderen Notiz. Nach <code>[[</code> schlägt Obsidian Namen vor</td></tr>
+<tr><td><code>[[Notiz|anderer Text]]</code><br><code>[[Notiz#Überschrift]]</code></td><td>Link mit eigenem Text · Link direkt zu einem Abschnitt</td></tr>
+<tr><td><code>[Text](https://…)</code></td><td>Link zu einer Webseite</td></tr>
+<tr><td>Bild in die Notiz <b>ziehen</b> oder mit <b>Strg + V</b> einfügen</td><td>Obsidian legt die Bilddatei im Vault ab und schreibt <code>![[bild.png]]</code></td></tr>
+<tr><td><code>![[bild.png|300]]</code></td><td>Bild 300 Pixel breit anzeigen</td></tr>
+<tr><td><code>![Beschreibung](https://…/bild.png)</code></td><td>Bild aus dem Internet anzeigen (liegt nicht im Vault)</td></tr>
+</table>
+<p><small>Wohin neue Bilder kommen: <b>Einstellungen → Dateien und Links → Standardspeicherort für neue Anhänge</b>, z. B. ein Ordner <code>Anhänge</code></small></p>
+
+<h2>4. Mehr Ordnung</h2>
+<table>
+<tr><td><code>&gt; [!tip] Tipp</code></td><td>farbiger Kasten (Callout), nur <code>&gt;</code> ergibt ein Zitat. Statt <code>tip</code> auch <code>note</code>, <code>warning</code>, <code>question</code></td></tr>
+<tr><td><code>| A | B |</code> + <code>|---|---|</code></td><td>Tabelle. Bequemer: <b>Strg + P</b> → „Tabelle einfügen“</td></tr>
+<tr><td><code>#idee</code></td><td>Schlagwort (Tag), anklickbar und durchsuchbar</td></tr>
+<tr><td><code>---</code> <code>type: Projekt</code> <code>---</code><br>(ganz oben in der Notiz)</td><td>Eigenschaften (Frontmatter). Bequemer: <b>Strg + ;</b> fügt eine Eigenschaft ein</td></tr>
+</table>
+
+<div class="warn">
+<h2>Gut zu wissen</h2>
+<p><b>Strg + E</b> wechselt zwischen Bearbeiten und Lesen. So seht ihr, wie die Notiz fertig aussieht.</p>
+<p>Zwischen zwei Absätzen eine <b>Leerzeile</b> lassen. Soll ein Zeichen wie <code>*</code> oder <code>#</code> einfach stehen bleiben, ein <code>\</code> davor setzen.</p>
+<p>Markdown-Dateien öffnet jedes Programm, und Claude liest und schreibt sie gut. Mehr: <a href="https://www.markdownguide.org/cheat-sheet/">markdownguide.org/cheat-sheet</a></p>
+</div>
+<div class="lk reihe" aria-hidden="true"><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span><span><svg viewBox="0 0 100 140"><use href="#gingerbread"/></svg></span></div>
+</body>
+</html>
