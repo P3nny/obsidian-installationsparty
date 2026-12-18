@@ -8,7 +8,7 @@ Im Browser schreibt Claude dir ein Skript, und du kopierst, speicherst und start
 
 - Starte Claude nur in einem eigenen Übungsordner, nie in deinem Home- oder Downloads-Ordner.
 - Lies jede Rückfrage, bevor du sie erlaubst. Kein „immer erlauben“ für Löschbefehle.
-- Keine Modi, in denen Claude ohne Rückfrage arbeitet.
+- Höchstens Accept Edits: Dateien ja, Befehle nur mit Rückfrage. Umschalten mit **Shift + Tab**, unter dem Eingabefeld steht dann `accept edits on`.
 
 ## Übung: Die Skript-Übung, Runde 2
 

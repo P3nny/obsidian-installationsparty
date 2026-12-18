@@ -25,6 +25,7 @@ Die Nummern sind die Reihenfolge am Workshop-Tag.
 | `Beispiel-Wissensnetz/` | Begriffsnotizen (in `Ressourcen/`) und Übungsmaterial, sortiert wie auf der Folie: Inbox, Projekte, Bereiche, Ressourcen, Archiv |
 | `Clippings/` | gespeicherte Artikel als Beispiele |
 | `Intro-Workshop-Obsidian-Claude.md` | die Folien |
+| `.claude/server/` | Browser-Plätze auf Hetzner auf- und abbauen (nicht in ZIP und Vaults) |
 
 Ordner oder Kapitel umbenannt? Alle Verweise mit anpassen: `grep -rn "Kapitel [0-9]"`.
 

@@ -427,12 +427,29 @@ note: Wer nicht sicher ist, ob sie Software installieren darf: Umgebung im Brows
 
 ---
 
+<!-- .slide: style="font-size:0.62em" -->
+#### Modus wechseln: Accept Edits
+
+**Shift + Tab** schaltet den Modus um, auch mitten in der Sitzung. Mehrmals drücken, bis unten der richtige steht.
+
+| Unter dem Eingabefeld steht … | Bedeutung                                                                              |
+| ----------------------------- | -------------------------------------------------------------------------------------- |
+| *auto*                        | **teilw. Standard:** Tut viel selbst, checkt auf Schadcode                             |
+| `⏵⏵ accept edits on`          | **Accept Edits:** Dateien schreiben ohne Rückfrage, **Befehle fragt Claude weiterhin** |
+| `⏸ plan mode on`              | **Plan:** Claude plant nur und ändert nichts                                           |
+
+**Für heute: Accept Edits.** Ihr seht im Chat, welche Dateien Claude schreibt, und entscheidet weiter über jeden Befehl.
+
+note: Shift+Tab reagiert nicht (manche Windows-Terminals)? Alt+M probieren. Steht unten etwas mit „bypass“ oder „auto“: weiterdrücken, diese Modi nutzen wir nicht.
+
+---
+
 <!-- .slide: style="font-size:0.7em" -->
 ## Runde 2: Claude macht's selbst
 
 1. Reste aus Runde 1 im Ordner `skript-uebung` löschen (ZIPs, Skript)
 2. Terminal im Ordner `skript-uebung` öffnen (Rechtsklick → In Terminal öffnen)
-3. `claude` eintippen. „Trust this folder?“ → **Ja**, nur hier
+3. `claude` eintippen. „Trust this folder?“ → **Ja**, nur hier. Dann **Shift + Tab**, bis unten `accept edits on` steht
 4. 📋 `runde2_prompt.txt` öffnen, Prompt 1 kopieren: *„ZIP-Skript schreiben, erst den Plan zeigen“*
 5. Rückfragen lesen, wie bei „Erlauben oder nicht?“
 6. Eine ZIP-Datei löschen, dann Prompt 2: *„Nochmal laufen lassen“*
